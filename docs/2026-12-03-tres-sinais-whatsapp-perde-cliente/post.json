@@ -1,0 +1,82 @@
+{
+  "id": "2026-12-03-tres-sinais-whatsapp-perde-cliente",
+  "publicar_em": "2026-12-03T12:30:00-03:00",
+  "formato": "carrossel",
+  "tema": "noite",
+  "legenda": "3 sinais de que seu WhatsApp pode estar fazendo cliente esperar.\n\nA mensagem chega de noite e só é vista no dia seguinte. A mesma pergunta aparece dez vezes na semana. No fim de semana, ninguém olha o celular da empresa. Se você se reconheceu em um deles, vale olhar com calma.\n\nCom a Origem Digital, a Aurora, atendente de inteligência artificial, se apresenta, responde em segundos, 24 horas por dia, e passa para a sua equipe o que precisa de uma pessoa.\n\nPeça seu diagnóstico gratuito: link na bio ou WhatsApp (11) 93929-9209.\n\nA conversa do post é um exemplo.\n\n#whatsappbusiness #atendimentoaocliente #pequenosnegocios #inteligenciaartificial #dicasdenegocio #empreendedorismo #saopaulo",
+  "cenas": [
+    {
+      "tipo": "frase",
+      "etiqueta": "Dica de atendimento",
+      "texto": "3 sinais de que o cliente *está esperando*",
+      "apoio": "Veja se algum deles é o seu.",
+      "fundo": "biblioteca/noite-celular-cabeceira.jpg"
+    },
+    {
+      "tipo": "objeto",
+      "objeto": "biblioteca/objetos/lua.png",
+      "etiqueta": "Sinal 1",
+      "texto": "A mensagem chega *à noite*",
+      "apoio": "E só é vista no dia seguinte."
+    },
+    {
+      "tipo": "objeto",
+      "objeto": "biblioteca/objetos/balao-conversa.png",
+      "etiqueta": "Sinal 2",
+      "texto": "A mesma pergunta, *toda semana*",
+      "apoio": "Horário, endereço, preço: a equipe repete."
+    },
+    {
+      "tipo": "objeto",
+      "objeto": "biblioteca/objetos/calendario.png",
+      "etiqueta": "Sinal 3",
+      "texto": "No fim de semana, *ninguém olha*",
+      "apoio": "O celular da empresa fica parado."
+    },
+    {
+      "tipo": "conversa",
+      "nome": "Negócio Exemplo",
+      "mensagens": [
+        {
+          "de": "cliente",
+          "texto": "Oi! Vocês abrem domingo?"
+        },
+        {
+          "de": "aurora",
+          "texto": "Oi! Sou a Aurora, atendente de IA. Vou passar sua pergunta para a equipe, que confirma com você em breve."
+        }
+      ]
+    },
+    {
+      "tipo": "comparar",
+      "etiqueta": "A diferença",
+      "esquerda": {
+        "titulo": "Sem a Aurora",
+        "itens": [
+          "Mensagem esperando",
+          "Cliente sem resposta"
+        ]
+      },
+      "direita": {
+        "titulo": "Com a Aurora",
+        "itens": [
+          "Resposta em segundos",
+          "Equipe avisada"
+        ]
+      }
+    }
+  ],
+  "midias": [
+    "https://vito0067.github.io/origem-digital-posts/2026-12-03-tres-sinais-whatsapp-perde-cliente/slide-1.jpg",
+    "https://vito0067.github.io/origem-digital-posts/2026-12-03-tres-sinais-whatsapp-perde-cliente/slide-2.jpg",
+    "https://vito0067.github.io/origem-digital-posts/2026-12-03-tres-sinais-whatsapp-perde-cliente/slide-3.jpg",
+    "https://vito0067.github.io/origem-digital-posts/2026-12-03-tres-sinais-whatsapp-perde-cliente/slide-4.jpg",
+    "https://vito0067.github.io/origem-digital-posts/2026-12-03-tres-sinais-whatsapp-perde-cliente/slide-5.jpg",
+    "https://vito0067.github.io/origem-digital-posts/2026-12-03-tres-sinais-whatsapp-perde-cliente/slide-6.jpg",
+    "https://vito0067.github.io/origem-digital-posts/2026-12-03-tres-sinais-whatsapp-perde-cliente/slide-7.jpg"
+  ],
+  "capa": "https://vito0067.github.io/origem-digital-posts/2026-12-03-tres-sinais-whatsapp-perde-cliente/slide-1.jpg",
+  "previa": "https://vito0067.github.io/origem-digital-posts/2026-12-03-tres-sinais-whatsapp-perde-cliente/",
+  "hash": "e207873f2ec3aa2a",
+  "renderizado_em": "2026-11-30T12:19:20.182Z"
+}
