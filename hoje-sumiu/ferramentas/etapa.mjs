@@ -24,15 +24,16 @@ const ETAPAS = {
     if (f.length < 10 || f.length > 18) av.push(`${f.length} falas (o padrão é de 10 a 18)`);
     f.forEach((x, i) => { const a = x.fala.trim().split(/\s+/).length, b = x.legenda.trim().split(/\s+/).length; if (a !== b) av.push(`fala ${i}: ${a} palavras na fala e ${b} na legenda`); });
     if (!/hoje sumi/i.test(f[0]?.fala ?? "") && !/hoje sumi/i.test(f[1]?.fala ?? "")) av.push('a fala 0 ou a fala 1 tem que dizer "Hoje sumiu/sumiram..." (teste do Dia 14: a fala 0 pode ser a consequência)');
-    if (!/comente/i.test(f.at(-1)?.fala ?? "")) av.push("a última fala tem que ser a pergunta falada (comente...)");
+    if (!/coment/i.test(f.at(-1)?.fala ?? "")) av.push("a última fala tem que ser a pergunta falada (comente/comenta...)");
     const c = e.cena ?? {};
     if (c.motor !== "livro") av.push('falta cena.motor: "livro"');
-    if (!c.credito) av.push("falta cena.credito (quem pediu o tema)");
+    if (!c.credito && !c.avesso) av.push("falta cena.credito (quem pediu o tema)");
     if (!c.divulgacao) av.push("falta cena.divulgacao (o guia Sem Câmera)");
     if (!(c.sumiram ?? []).length) av.push("falta cena.sumiram (caderno do Seu Nilo)");
     if (!(c.impactos ?? []).length) av.push("falta cena.impactos (silêncio antes do sumiço)");
     const tema = String(e.coisa ?? "").toLowerCase();
-    f.slice(3).forEach((x, i) => { for (const p of SUMIU) if (x.fala.toLowerCase().includes(p) && !tema.includes(p.trim())) av.push(`fala ${i + 3} cita "${p.trim()}", que já sumiu do mundo: confira a coerência`); });
+    // fase nova (`cena.avesso`): as coisas que sumiram aparecem de propósito, no avesso; a coerência é conferida nas fotos
+    if (!c.avesso) f.slice(3).forEach((x, i) => { for (const p of SUMIU) if (x.fala.toLowerCase().includes(p) && !tema.includes(p.trim())) av.push(`fala ${i + 3} cita "${p.trim()}", que já sumiu do mundo: confira a coerência`); });
     av.forEach((a) => console.log("AVISO  " + a));
     console.log(av.length ? "ROTEIRO COM AVISOS" : `ROTEIRO OK: ${f.length} falas, tema "${e.coisa}".`);
     process.exit(av.length ? 1 : 0);
@@ -42,7 +43,9 @@ const ETAPAS = {
     if (!existsSync(mp3)) falhar(`falta a narração ${mp3}. Gere a voz (Mark, Higgsfield) e junte as falas antes.`);
     if (!rodar("node", ["ferramentas/preparar-dia.mjs", `episodios/${ep}.json`])) falhar("preparar-dia.mjs não terminou");
   },
-  ritmo() { if (!rodar("node", ["ferramentas/conferir-ritmo.mjs", id])) process.exit(1); },
+  ritmo() { // fase nova: a câmera é a do avesso (src/avesso/avesso.ts), não a do motor livro; o ritmo é conferido na folha de 60 quadros
+    if (lerEp().cena?.avesso) { console.log("RITMO: episódio do avesso, câmera própria; confira a folha de quadros da etapa medir."); return; }
+    if (!rodar("node", ["ferramentas/conferir-ritmo.mjs", id])) process.exit(1); },
   render() { // o navegador às vezes não abre quando outro perfil está renderizando: tenta até 5 vezes
     for (let n = 1; n <= 5; n++) {
       if (rodar("node", ["ferramentas/render.mjs", "Dia"], { EP: id, CONC: process.env.CONC ?? "3" })) { renameSync(join(RAIZ, "saida", "hoje-sumiu-Dia.mp4"), video); console.log("vídeo: " + video); return; }

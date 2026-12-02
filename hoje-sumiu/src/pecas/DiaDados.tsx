@@ -6,6 +6,8 @@ import * as THREE from "three";
 import { CONFIG, sm } from "../mundo-papel";
 import { AMAR, AZUL, CAVEAT, CENARIOS, CINZA, Cena3D, Comentario, Contador, Etiqueta, LILITA, Legenda, LinhaDia, NAVY, Tomada, V, adesivo, camBase, lim, sai, volta } from "../Dia";
 import { Spec, montaCena } from "./objetos";
+// fase nova, "O Avesso" (aprovada em 18/11/2026): com `cena.avesso`, a cena 3D é a do avesso (src/avesso) e não a do livro
+import { AvessoCena3D } from "../avesso/AvessoCena3D";
 // motor 3D v2 (só quando o episódio tem `cena.motor: "v2"`): câmera calma, luz "papel-quente" e pulso de luz no impacto
 import { cameraV2 } from "../../motor/camera-calma.mjs";
 import { CLIMAS, montarLuz } from "../../motor/index.mjs";
@@ -150,6 +152,68 @@ const Transicoes: React.FC<{ t: number; lista: Spec[] }> = ({ t, lista }) => <>{
   return <AbsoluteFill key={i} style={{ background: `linear-gradient(${110 + q * 40}deg, transparent ${q * 120 - 40}%, rgba(255,200,110,.75) ${q * 120 - 15}%, rgba(255,240,200,.85) ${q * 120}%, transparent ${q * 120 + 25}%)`, mixBlendMode: "screen", opacity: Math.sin(q * Math.PI) }} />;
 })}</>;
 
+// ---------------------------------------------------------------- fase nova (O Avesso): peças da edição
+// lembrança rápida do dia anterior: `lembranca: { em, ate, rotulo, linhas }`. A tela escurece, o caderno aparece e a borracha esfrega a última linha.
+const Lembranca: React.FC<{ t: number; d: Spec }> = ({ t, d }) => {
+  if (t < d.em - 0.05 || t > d.ate + 0.3) return null;
+  const e = sm((t - d.em) / 0.25) * (1 - sm((t - d.ate) / 0.3)), ap = lim((t - d.em - 0.6) / Math.max(0.6, d.ate - d.em - 0.9)), bx = Math.sin((t - d.em) * 9) * 120, L: string[] = d.linhas ?? [];
+  return <AbsoluteFill style={{ opacity: e }}>
+    <AbsoluteFill style={{ background: "rgba(14,13,20,.66)" }} />
+    <div style={{ position: "absolute", top: 380, width: "100%", display: "flex", justifyContent: "center" }}><div style={{ background: AMAR, color: NAVY, fontFamily: LILITA, fontSize: 56, lineHeight: 1, padding: "12px 30px 7px", borderRadius: 12, border: "6px solid #fffdf6", transform: "rotate(-2deg)" }}>{d.rotulo ?? "ONTEM"}</div></div>
+    <div style={{ position: "absolute", left: 110, right: 110, top: 480, transform: "rotate(-2deg)", background: "#fffdf6", borderRadius: 14, padding: "26px 30px 30px 86px", boxShadow: "0 16px 0 rgba(0,0,0,.3)", backgroundImage: "repeating-linear-gradient(transparent 0 80px, #bcd8f2 80px 84px)", backgroundPositionY: "20px" }}>
+      <div style={{ position: "absolute", left: 52, top: 0, bottom: 0, width: 5, background: "#f2b8c6" }} />
+      {L.map((x, i) => <div key={x} style={{ fontFamily: CAVEAT, fontSize: 92, lineHeight: "84px", color: i === L.length - 1 ? "#23304f" : "#6b7079", opacity: i === L.length - 1 ? 1 - 0.85 * ap : 1 }}>{x}</div>)}
+    </div>
+    <div style={{ position: "absolute", left: 360 + bx, top: 470 + 84 * Math.max(0, L.length - 1) + 40, width: 280, height: 140, transform: `rotate(-9deg) scale(${volta((t - d.em - 0.35) / 0.3)})` }}>
+      <div style={{ position: "absolute", inset: 0, background: "#ff9ec2", borderRadius: 24, border: "8px solid #fffdf6", boxShadow: "0 12px 0 rgba(0,0,0,.3)" }} />
+      <div style={{ position: "absolute", left: 0, top: 0, bottom: 0, width: 140, background: "#fffdf6", borderRadius: "24px 0 0 24px", display: "flex", alignItems: "center", justifyContent: "center", fontFamily: LILITA, fontSize: 54, color: "#59616f" }}>NILO</div>
+    </div>
+  </AbsoluteFill>;
+};
+// tela dividida: `avesso.divisoes: [{ em, ate, cima: "dia"|"noite", baixo: "apaga"|"acende", rotuloCima, rotuloBaixo }]`. Em cima o mundo de cima, embaixo o avesso.
+const Divisao: React.FC<{ t: number; w: Spec }> = ({ t, w }) => {
+  const k = sm((t - w.em - 0.15) / Math.min(2.6, Math.max(0.8, w.ate - w.em - 0.6))), e = volta((t - w.em) / 0.3);
+  const chip = (txt: string, top: number, bg: string, cor: string, r: number) => <div style={{ position: "absolute", top, width: "100%", display: "flex", justifyContent: "center" }}><div style={{ background: bg, color: cor, fontFamily: LILITA, fontSize: 54, lineHeight: 1, padding: "12px 28px 7px", borderRadius: 12, border: "6px solid #fffdf6", transform: `rotate(${r}deg) scale(${e})`, boxShadow: "0 8px 0 rgba(0,0,0,.35)" }}>{txt}</div></div>;
+  return <AbsoluteFill>
+    {w.cima === "dia" ? <>
+      <div style={{ position: "absolute", left: 0, right: 0, top: 0, height: 960, background: `linear-gradient(180deg, rgba(255,214,140,${0.62 * k}) 0%, rgba(255,236,190,${0.4 * k}) 70%, rgba(255,236,190,${0.25 * k}) 100%)`, mixBlendMode: "screen" }} />
+      <div style={{ position: "absolute", left: 150, top: 900 - 330 * k, width: 190, height: 190, borderRadius: 190, background: "radial-gradient(circle, #fff6c8 0%, #ffd23f 55%, #ffb526 100%)", boxShadow: `0 0 ${60 + 120 * k}px rgba(255,200,80,${0.8 * k})`, opacity: k }} />
+    </> : <div style={{ position: "absolute", left: 0, right: 0, top: 0, height: 960, background: "rgba(10,14,40,.32)" }} />}
+    {w.baixo === "apaga" ? <div style={{ position: "absolute", left: 0, right: 0, top: 960, bottom: 0, background: `rgba(6,6,12,${0.78 * k})` }} />
+      : <div style={{ position: "absolute", left: 0, right: 0, top: 960, bottom: 0, background: `rgba(255,214,140,${0.22 * k})`, mixBlendMode: "screen" }} />}
+    <div style={{ position: "absolute", left: -20, right: -20, top: 951, height: 18, background: "#fffdf6", transform: "rotate(-0.6deg)", boxShadow: "0 6px 14px rgba(0,0,0,.45)" }} />
+    {w.rotuloCima && chip(w.rotuloCima, 840, w.cima === "dia" ? AMAR : "#4a4e5a", w.cima === "dia" ? NAVY : "#fffdf6", -2)}
+    {w.rotuloBaixo && chip(w.rotuloBaixo, 1000, w.baixo === "apaga" ? "#4a4e5a" : AMAR, w.baixo === "apaga" ? "#fffdf6" : NAVY, 2)}
+  </AbsoluteFill>;
+};
+// cartão do voto da fase nova: `cartaoVoto: { achou }`, a partir do começo da última fala. Fundo escurece só em cima (no estudo a parte de baixo ficava preta).
+const CartaoVoto: React.FC<{ t: number; em: number; d: Spec }> = ({ t, em, d }) => {
+  const q = t - em; if (q < 0) return null;
+  const e = (a: number, dur = 0.3) => volta((q - a) / dur), vis = (a: number) => (q >= a ? 1 : 0);
+  const Opcao: React.FC<{ a: number; txt: string; sub: string; bg: string; cor: string; r: number; seta: string }> = ({ a, txt, sub, bg, cor: c, r, seta }) => (
+    <div style={{ width: 400, background: bg, color: c, borderRadius: 18, border: "8px solid #fffdf6", padding: "16px 0 10px", textAlign: "center", transform: `rotate(${r}deg) scale(${e(a) * (1 + 0.03 * Math.sin((q - a) * 3.2))})`, opacity: vis(a), boxShadow: "0 12px 0 rgba(10,12,22,.45)" }}>
+      <div style={{ fontSize: 100, lineHeight: 1 }}>{txt}</div>
+      <div style={{ fontSize: 36, lineHeight: 1.1, opacity: 0.9, marginTop: 4 }}>{seta} {sub}</div>
+    </div>);
+  return <AbsoluteFill style={{ fontFamily: LILITA }}>
+    <div style={{ position: "absolute", left: 0, right: 0, top: 0, height: 780, background: "linear-gradient(180deg, rgba(14,15,22,.78) 0%, rgba(14,15,22,.66) 70%, rgba(14,15,22,0) 100%)", opacity: lim(q / 0.4) }} />
+    <div style={{ position: "absolute", left: 0, right: 0, top: 1300, height: 420, background: "radial-gradient(ellipse at 50% 40%, rgba(14,15,22,.5) 0%, rgba(14,15,22,0) 70%)", opacity: lim(q / 0.4) }} />
+    <div style={{ position: "absolute", top: 388, left: 0, right: 0, display: "flex", justifyContent: "center" }}>
+      <div style={{ background: AMAR, color: NAVY, fontSize: 50, lineHeight: 1, padding: "12px 28px 7px", borderRadius: 10, border: "6px solid #fffdf6", transform: `rotate(-2deg) scale(${e(0.05)})`, opacity: vis(0.05), boxShadow: "0 7px 0 rgba(10,12,22,.4)" }}>{d.achou}</div>
+    </div>
+    <div style={{ position: "absolute", top: 478, left: 0, right: 0, textAlign: "center", fontSize: 122, lineHeight: 1, color: NAVY, ...adesivo(22, 11), transform: `rotate(-1.5deg) scale(${e(0.25, 0.34)})`, opacity: vis(0.25), whiteSpace: "nowrap" }}>VOLTA <span style={{ color: "#e8a23a" }}>OU</span> FICA?</div>
+    <div style={{ position: "absolute", top: 1290, left: 70, width: 940, display: "flex", justifyContent: "space-between" }}>
+      <Opcao a={0.75} txt="VOLTA" sub="para o mundo" bg={AMAR} cor={NAVY} r={-2.5} seta="↑" />
+      <Opcao a={1.05} txt="FICA" sub="no avesso" bg="#4a4e5a" cor="#fffdf6" r={2} seta="↓" />
+    </div>
+    <div style={{ position: "absolute", top: 1515, left: 0, right: 0, display: "flex", justifyContent: "center" }}>
+      <div style={{ background: "#fffdf6", color: NAVY, fontSize: 58, lineHeight: 1, padding: "14px 32px 9px", borderRadius: 14, transform: `rotate(1deg) scale(${e(1.5)}) translateY(${Math.sin(q * 5) * 5}px)`, opacity: vis(1.5), boxShadow: "0 9px 0 rgba(10,12,22,.45)", display: "flex", alignItems: "center", gap: 18 }}>COMENTA AQUI
+        <span style={{ width: 0, height: 0, borderLeft: "20px solid transparent", borderRight: "20px solid transparent", borderTop: `28px solid ${NAVY}`, marginTop: -6 }} /></div>
+    </div>
+    <div style={{ position: "absolute", top: 1612, left: 0, right: 0, textAlign: "center", fontSize: 30, color: "rgba(255,253,246,.85)", opacity: lim((q - 1.7) / 0.4), letterSpacing: 1 }}>Ficção criada com IA</div>
+  </AbsoluteFill>;
+};
+
 // virada de página (motor "livro"): uma folha maior que a tela atravessa da direita para a esquerda em 0,56 s.
 // No instante `em` ela cobre a tela inteira: é ali, escondida, que a cena troca. A borda da frente tem a sombra da dobra.
 const Pagina: React.FC<{ t: number; em: number }> = ({ t, em }) => {
@@ -185,7 +249,9 @@ export const DiaDados: React.FC<{ linha: LinhaDados }> = ({ linha: l }) => {
     if (d.somemPredios !== undefined) w.tetos.forEach((p: any) => { const dt = d.somemPredios + Math.hypot(p.x, p.z + 6) * 0.05, k = 1 - sm((q - dt) / 0.5); p.g.scale.y = k >= 1 ? 1 : Math.max(0.02, Math.cos((1 - k) * Math.PI / 2)); p.g.visible = k > 0.02; });
     if (d.somemCarros !== undefined) w.carros.forEach((c: any, i: number) => { const k = 1 - sm((q - d.somemCarros - (i % 13) * 0.08) / 0.35); if (k < 1) { c.raiz.scale.multiplyScalar(Math.max(0.002, k)); c.raiz.visible = c.raiz.visible && k > 0.01; } }); }; };
   const T = useMemo(() => tomadas(l), [l]);
-  const V2 = useMemo(() => (d.motor === "v2" || d.motor === "livro" ? cameraV2(l) : null), [l]);
+  const V2 = useMemo(() => (!d.avesso && (d.motor === "v2" || d.motor === "livro") ? cameraV2(l) : null), [l]);
+  // fase nova: tela dividida nas janelas de `avesso.divisoes`
+  const divAtual: Spec | undefined = d.avesso ? (d.avesso.divisoes ?? []).find((w: Spec) => t >= w.em && t < w.ate) : undefined;
   // motor "livro": a troca de plano é VIRAR A PÁGINA (não corte seco) e as peças andam de dois em dois quadros (stop motion)
   const viras: number[] = d.motor === "livro" && V2 ? V2.viradas : [];
   const tStop = d.motor === "livro" ? Math.floor(f / 2) * 2 / 30 : t;
@@ -221,18 +287,24 @@ export const DiaDados: React.FC<{ linha: LinhaDados }> = ({ linha: l }) => {
         <feComposite in="cinzaSo" in2="SourceGraphic" operator="over" />
       </filter></svg>}
       {/* visual "livro" (Dia 11 v2): cores mais vivas e quentes, luz de sol vindo de cima à esquerda e bordas escurecidas, como um livro iluminado na mesa */}
-      <AbsoluteFill style={d.visual === "livro" ? { filter: `saturate(${1.28 - 0.5 * escuro}) contrast(1.08) brightness(${1.03 - 0.62 * escuro})` } : undefined}><Cena3D t={tStop} c={cam} m={m} k={f} /></AbsoluteFill>
+      {d.avesso ? <AbsoluteFill style={{ background: "#1b1d24" }}><AvessoCena3D t={t} k={f} cfg={d.avesso} div={divAtual ? 1 : 0} /></AbsoluteFill>
+        : <AbsoluteFill style={d.visual === "livro" ? { filter: `saturate(${1.28 - 0.5 * escuro}) contrast(1.08) brightness(${1.03 - 0.62 * escuro})` } : undefined}><Cena3D t={tStop} c={cam} m={m} k={f} /></AbsoluteFill>}
+      {divAtual && <Divisao t={t} w={divAtual} />}
       {d.visual === "livro" && <AbsoluteFill style={{ background: "linear-gradient(155deg, rgba(255,214,130,.34) 0%, rgba(255,214,130,0) 42%, rgba(40,30,90,.20) 100%)", mixBlendMode: "soft-light" }} />}
       {d.visual === "livro" && <AbsoluteFill style={{ background: "radial-gradient(ellipse at 50% 44%, transparent 52%, rgba(40,22,8,.36) 100%)" }} />}
       {viras.map((ini: number, i: number) => <Pagina key={i} t={t} em={ini} />)}
-      <div style={{ position: "absolute", left: 0, right: 0, top: 0, height: 520, backdropFilter: "blur(7px)", WebkitMaskImage: "linear-gradient(to bottom, black 20%, transparent)", maskImage: "linear-gradient(to bottom, black 20%, transparent)", opacity: cam.foco }} />
-      <div style={{ position: "absolute", left: 0, right: 0, bottom: 0, height: 520, backdropFilter: "blur(7px)", WebkitMaskImage: "linear-gradient(to top, black 20%, transparent)", maskImage: "linear-gradient(to top, black 20%, transparent)", opacity: cam.foco }} />
+      <div style={{ position: "absolute", left: 0, right: 0, top: 0, height: 520, backdropFilter: "blur(7px)", WebkitMaskImage: "linear-gradient(to bottom, black 20%, transparent)", maskImage: "linear-gradient(to bottom, black 20%, transparent)", opacity: d.avesso ? 0 : cam.foco }} />
+      <div style={{ position: "absolute", left: 0, right: 0, bottom: 0, height: 520, backdropFilter: "blur(7px)", WebkitMaskImage: "linear-gradient(to top, black 20%, transparent)", maskImage: "linear-gradient(to top, black 20%, transparent)", opacity: d.avesso ? 0 : cam.foco }} />
       <AbsoluteFill style={{ background: "radial-gradient(ellipse at 50% 46%, transparent 58%, rgba(70,40,10,.2) 100%)" }} />
       {d.visual !== "livro" && (d.noite ?? []).map((n: Spec, i: number) => { const k = sm((t - n.em) / 0.5) * (1 - sm((t - n.ate) / 0.5)); return k > 0 ? <AbsoluteFill key={"n" + i} style={{ background: "radial-gradient(ellipse at 50% 40%, rgba(30,40,110,.35), rgba(12,18,60,.78))", opacity: k * (n.forca ?? 0.8) }} /> : null; })}
       {calor > 0 && <AbsoluteFill style={{ background: "radial-gradient(ellipse at 70% 10%, rgba(255,150,40,.9), rgba(255,130,30,.45) 70%)", opacity: calor }} />}
       <div style={{ position: "absolute", top: 138, width: "100%", display: "flex", flexDirection: "column", alignItems: "center", gap: 6, fontFamily: LILITA }}>
         <div style={{ background: AMAR, color: NAVY, fontSize: 84, lineHeight: 1, padding: "12px 42px 6px", borderRadius: 12, transform: "rotate(-2deg)", boxShadow: "0 8px 0 rgba(22,35,63,.3)", border: "7px solid #fffdf6" }}>DIA {l.dia}</div>
-        <div style={{ background: "#fffdf6", color: NAVY, fontSize: 38, lineHeight: 1, padding: "11px 24px 8px", borderRadius: 10, transform: "rotate(1deg)", boxShadow: "0 6px 0 rgba(22,35,63,.25)" }}>{coisas(virou ? l.dia : l.dia - 1)}</div>
+        {/* `cabecalho: { antes, depois, destaque, pulsos }` (fase nova): troca a linha de baixo na virada e pulsa nos tempos de `pulsos` */}
+        {d.cabecalho ? (() => { const h = d.cabecalho, p = Math.max(0, ...((h.pulsos ?? []) as number[]).map((x) => (t >= x ? 0.16 * Math.exp(-(t - x) * 4) * Math.abs(Math.cos((t - x) * 9)) : 0))), txt: string = virou ? h.depois : h.antes, i = h.destaque && virou ? txt.indexOf(h.destaque) : -1;
+          return <div style={{ background: "#fffdf6", color: NAVY, fontSize: 38, lineHeight: 1, padding: "11px 24px 8px", borderRadius: 10, transform: `rotate(1deg) scale(${(virou ? volta((t - m.onda - 0.15) / 0.3) : 1) * (1 + p)})`, boxShadow: "0 6px 0 rgba(22,35,63,.25)", whiteSpace: "nowrap" }}>
+            {i < 0 ? txt : <>{txt.slice(0, i)}<span style={{ backgroundImage: `linear-gradient(${AMAR}, ${AMAR})`, backgroundRepeat: "no-repeat", backgroundPosition: "0 80%", backgroundSize: "100% 48%" }}>{h.destaque}</span>{txt.slice(i + h.destaque.length)}</>}</div>; })()
+          : <div style={{ background: "#fffdf6", color: NAVY, fontSize: 38, lineHeight: 1, padding: "11px 24px 8px", borderRadius: 10, transform: "rotate(1deg)", boxShadow: "0 6px 0 rgba(22,35,63,.25)" }}>{coisas(virou ? l.dia : l.dia - 1)}</div>}
       </div>
       {gancho > 0 && <div style={{ position: "absolute", top: 440, width: "100%", textAlign: "center", fontFamily: LILITA, opacity: gancho, transform: `scale(${d.motor === "livro" ? 1 : volta(t / 0.3)})` /* livro: o título já está inteiro no quadro 0 (capa e primeiro segundo) */ }}>
         <div style={{ fontSize: 118, color: NAVY, lineHeight: 1, ...adesivo(20, 10), transform: "rotate(-3deg)" }}>HOJE SUMIU</div>
@@ -242,6 +314,8 @@ export const DiaDados: React.FC<{ linha: LinhaDados }> = ({ linha: l }) => {
       {(d.selos ?? []).map((s: Spec, i: number) => <Selo key={i} t={t} s={s} />)}
       {(d.etiquetas ?? []).map((e: Spec) => { if (t < e.em || t > e.ate + 0.2) return null; const p = P(e.pos); return <Etiqueta key={e.txt + e.em} txt={e.txt} x={p.x} y={p.y} t={t} em={e.em} ate={e.ate} cor={cor(e.cor) ?? AZUL} r={e.r ?? -2} />; })}
       {d.divulgacao && <Divulgacao t={t} d={d.divulgacao} />}
+      {d.lembranca && <Lembranca t={t} d={d.lembranca} />}
+      {fimCard && d.cartaoVoto && <CartaoVoto t={t} em={m.comenta - 0.05} d={d.cartaoVoto} />}
       {([] as Spec[]).concat(d.contador ?? [], d.contadores ?? []).map((k: Spec, i: number) => <Contador key={"c" + i} rot={k.rot} num={k.de !== undefined ? Math.round(k.de + (k.para - k.de) * sm((t - k.em - 0.2) / (k.conta ?? 1.5))).toLocaleString("pt-BR") + (k.suf ?? "") : k.num} t={t} em={k.em} ate={k.ate} />)}
       {d.abertura && <Abertura t={t} d={{ dia: l.dia, ...d.abertura }} ate={d.abertura.ate ?? m.onda - 0.1} />}
       <Transicoes t={t} lista={d.transicoes ?? []} />
@@ -258,17 +332,17 @@ export const DiaDados: React.FC<{ linha: LinhaDados }> = ({ linha: l }) => {
       </div>}
       {d.semInterrogacao ? null : t >= m.interrogacao - 0.1 && !fimCard && <div style={{ position: "absolute", top: 390, width: "100%", textAlign: "center", fontFamily: LILITA, fontSize: 118, lineHeight: 1.02, color: NAVY, ...adesivo(20, 10), transform: `rotate(-2deg) scale(${volta((t - m.interrogacao + 0.1) / 0.3)})` }}>AMANHÃ SOME<br />OUTRA COISA</div>}
       {fimCard && d.opcoes && <Opcoes t={t} d={d} em={m.comenta} />}
-      {fimCard && !d.opcoes && <div style={{ position: "absolute", top: 360, left: 60, right: 60, display: "flex", flexDirection: "column", gap: 20 }}>
+      {fimCard && !d.opcoes && !d.cartaoVoto && <div style={{ position: "absolute", top: 360, left: 60, right: 60, display: "flex", flexDirection: "column", gap: 20 }}>
         <div style={{ textAlign: "center", fontFamily: LILITA, fontSize: 124, lineHeight: 1, color: NAVY, ...adesivo(20, 10), transform: `rotate(-2deg) scale(${volta((t - m.comenta) / 0.28)})` }}>{(d.fimTitulo ?? ["O QUE SOME", "AMANHÃ?"])[0]}<br /><span style={{ color: AZUL }}>{(d.fimTitulo ?? ["O QUE SOME", "AMANHÃ?"])[1]}</span></div>
         <div style={{ height: 8 }} />
         {((d.exemplos ?? ["o boleto", "as chaves", "o despertador"]) as string[]).map((x, i) => <Comentario key={x} txt={x} t={t} em={m.comenta + 0.55 + i * (d.motor === "livro" ? 1.3 : 0.45)} r={[-2, 1.5, -1][i % 3]} />)}
         <div style={{ alignSelf: "center", fontFamily: LILITA, fontSize: 30, color: "#fff", background: "rgba(22,35,63,.82)", padding: "7px 18px 5px", borderRadius: 10, opacity: lim((t - m.comenta - 1.6) * 4) }}>COMENTÁRIOS DE EXEMPLO · FICÇÃO CRIADA COM IA</div>
       </div>}
-      {fimCard && t > ate - 0.1 && <div style={{ position: "absolute", top: d.opcoes ? 1205 : 1085, width: "100%", display: "flex", flexDirection: "column", alignItems: "center", fontFamily: LILITA, fontSize: d.opcoes ? 84 : 96, color: NAVY, transform: `scale(${volta((t - ate + 0.1) / 0.25)})` }}>
+      {fimCard && !d.cartaoVoto && t > ate - 0.1 && <div style={{ position: "absolute", top: d.opcoes ? 1205 : 1085, width: "100%", display: "flex", flexDirection: "column", alignItems: "center", fontFamily: LILITA, fontSize: d.opcoes ? 84 : 96, color: NAVY, transform: `scale(${volta((t - ate + 0.1) / 0.25)})` }}>
         <div style={{ ...adesivo(18, 8) }}>{d.opcoes ? "COMENTE O NÚMERO" : "COMENTA AQUI"}</div>
         <svg width={d.opcoes ? 120 : 170} height={d.opcoes ? 120 : 170} viewBox="0 0 100 100" style={{ marginTop: 4, transform: `translateY(${Math.sin(t * 7) * 16}px)`, filter: "drop-shadow(0 7px 0 rgba(22,35,63,.4))" }}><path d="M36 8 H64 V50 H86 L50 94 L14 50 H36 Z" fill={AZUL} stroke="#fff" strokeWidth={7} strokeLinejoin="round" /></svg>
       </div>}
-      <Legenda l={l} t={t} onda={m.onda} escondida={t < c[1].inicio || t > ate - 0.1} corAntes={corDia} papel={d.motor === "livro"} />
+      <Legenda l={l} t={t} onda={m.onda} escondida={t < c[1].inicio || t > ate - 0.1} corAntes={corDia} papel={d.motor === "livro"} cartao={!!d.cartaoVoto && t >= m.comenta} />
       <Audio src={staticFile(`${l.id}.wav`)} />
     </AbsoluteFill>
   );

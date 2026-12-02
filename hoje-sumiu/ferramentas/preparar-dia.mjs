@@ -67,7 +67,8 @@ const tp = (i, palavra, n = 0) => { const ach = cenas[i].palavras.filter((p) => 
 
 // ---------- momentos da história (o vídeo e o som usam os mesmos) ----------
 // dia com `cena` no arquivo de dados usa o roteiro padrão; os Dias 1 e 2 têm o seu próprio
-const roteiroDia = await import(ep.cena ? "./dias/padrao.mjs" : `./dias/dia${String(ep.dia).padStart(2, "0")}.mjs`);
+// fase nova (`cena.avesso`): marcas e efeitos próprios, em ./dias/avesso.mjs
+const roteiroDia = await import(ep.cena?.avesso ? "./dias/avesso.mjs" : ep.cena ? "./dias/padrao.mjs" : `./dias/dia${String(ep.dia).padStart(2, "0")}.mjs`);
 const marcas = { dia: ep.dia, ...roteiroDia.marcas({ cenas, tp, ep }) };
 // "@3:porta+0.2" = palavra "porta" da fala 3, mais 0,2 s. Também: @3:inicio, @3:voz, @3:fim e @onda (marca da série).
 const quando = (txt) => {

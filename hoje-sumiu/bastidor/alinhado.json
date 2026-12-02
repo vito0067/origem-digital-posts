@@ -1,0 +1,542 @@
+{
+ "id": "bastidor",
+ "texto": "Nenhuma câmera filmou este vídeo.\n\nO Seu Nilo, o papel, as lanternas: tudo é código, escrito com inteligência artificial.\n\nA voz também é artificial. E cada palavra da legenda aparece no instante exato em que é falada.\n\nDepois, o computador desenha tudo, quadro por quadro. Mil oitocentos e oitenta e um quadros, para um minuto de vídeo.\n\nSem câmera. Sem rosto. Sem aparecer.\n\nO passo a passo inteiro está no guia Sem Câmera.\n\nQuer aprender? Comenta guia, ou toca no link da bio.",
+ "voz": 33.411,
+ "frases": [
+  {
+   "texto": "Nenhuma câmera filmou este vídeo.",
+   "de": 0.0,
+   "ate": 1.88
+  },
+  {
+   "texto": "O Seu Nilo, o papel, as lanternas: tudo é código, escrito com inteligência artificial.",
+   "de": 2.36,
+   "ate": 8.46
+  },
+  {
+   "texto": "A voz também é artificial. E cada palavra da legenda aparece no instante exato em que é falada.",
+   "de": 9.04,
+   "ate": 14.88
+  },
+  {
+   "texto": "Depois, o computador desenha tudo, quadro por quadro. Mil oitocentos e oitenta e um quadros, para um minuto de vídeo.",
+   "de": 15.3,
+   "ate": 23.02
+  },
+  {
+   "texto": "Sem câmera. Sem rosto. Sem aparecer.",
+   "de": 23.42,
+   "ate": 26.06
+  },
+  {
+   "texto": "O passo a passo inteiro está no guia Sem Câmera.",
+   "de": 26.68,
+   "ate": 29.44
+  },
+  {
+   "texto": "Quer aprender? Comenta guia, ou toca no link da bio.",
+   "de": 29.86,
+   "ate": 33.06
+  }
+ ],
+ "palavras": [
+  {
+   "texto": "Nenhuma",
+   "de": 0.0,
+   "ate": 0.3,
+   "frase": 0
+  },
+  {
+   "texto": "câmera",
+   "de": 0.3,
+   "ate": 0.9,
+   "frase": 0
+  },
+  {
+   "texto": "filmou",
+   "de": 0.9,
+   "ate": 1.32,
+   "frase": 0
+  },
+  {
+   "texto": "este",
+   "de": 1.32,
+   "ate": 1.52,
+   "frase": 0
+  },
+  {
+   "texto": "vídeo.",
+   "de": 1.52,
+   "ate": 1.88,
+   "frase": 0
+  },
+  {
+   "texto": "O",
+   "de": 2.36,
+   "ate": 2.5,
+   "frase": 1
+  },
+  {
+   "texto": "Seu",
+   "de": 2.5,
+   "ate": 2.64,
+   "frase": 1
+  },
+  {
+   "texto": "Nilo,",
+   "de": 2.64,
+   "ate": 3.06,
+   "frase": 1
+  },
+  {
+   "texto": "o",
+   "de": 3.4,
+   "ate": 3.42,
+   "frase": 1
+  },
+  {
+   "texto": "papel,",
+   "de": 3.42,
+   "ate": 3.74,
+   "frase": 1
+  },
+  {
+   "texto": "as",
+   "de": 4.24,
+   "ate": 4.38,
+   "frase": 1
+  },
+  {
+   "texto": "lanternas:",
+   "de": 4.38,
+   "ate": 5.06,
+   "frase": 1
+  },
+  {
+   "texto": "tudo",
+   "de": 5.54,
+   "ate": 5.74,
+   "frase": 1
+  },
+  {
+   "texto": "é",
+   "de": 5.74,
+   "ate": 5.92,
+   "frase": 1
+  },
+  {
+   "texto": "código,",
+   "de": 5.92,
+   "ate": 6.38,
+   "frase": 1
+  },
+  {
+   "texto": "escrito",
+   "de": 6.66,
+   "ate": 7.02,
+   "frase": 1
+  },
+  {
+   "texto": "com",
+   "de": 7.02,
+   "ate": 7.26,
+   "frase": 1
+  },
+  {
+   "texto": "inteligência",
+   "de": 7.26,
+   "ate": 7.82,
+   "frase": 1
+  },
+  {
+   "texto": "artificial.",
+   "de": 7.82,
+   "ate": 8.46,
+   "frase": 1
+  },
+  {
+   "texto": "A",
+   "de": 9.04,
+   "ate": 9.14,
+   "frase": 2
+  },
+  {
+   "texto": "voz",
+   "de": 9.14,
+   "ate": 9.42,
+   "frase": 2
+  },
+  {
+   "texto": "também",
+   "de": 9.42,
+   "ate": 9.96,
+   "frase": 2
+  },
+  {
+   "texto": "é",
+   "de": 9.96,
+   "ate": 10.12,
+   "frase": 2
+  },
+  {
+   "texto": "artificial.",
+   "de": 10.12,
+   "ate": 10.6,
+   "frase": 2
+  },
+  {
+   "texto": "E",
+   "de": 11.18,
+   "ate": 11.24,
+   "frase": 2
+  },
+  {
+   "texto": "cada",
+   "de": 11.24,
+   "ate": 11.52,
+   "frase": 2
+  },
+  {
+   "texto": "palavra",
+   "de": 11.52,
+   "ate": 11.94,
+   "frase": 2
+  },
+  {
+   "texto": "da",
+   "de": 11.94,
+   "ate": 12.12,
+   "frase": 2
+  },
+  {
+   "texto": "legenda",
+   "de": 12.12,
+   "ate": 12.56,
+   "frase": 2
+  },
+  {
+   "texto": "aparece",
+   "de": 12.56,
+   "ate": 13.02,
+   "frase": 2
+  },
+  {
+   "texto": "no",
+   "de": 13.02,
+   "ate": 13.26,
+   "frase": 2
+  },
+  {
+   "texto": "instante",
+   "de": 13.26,
+   "ate": 13.58,
+   "frase": 2
+  },
+  {
+   "texto": "exato",
+   "de": 13.58,
+   "ate": 14.2,
+   "frase": 2
+  },
+  {
+   "texto": "em",
+   "de": 14.2,
+   "ate": 14.32,
+   "frase": 2
+  },
+  {
+   "texto": "que",
+   "de": 14.32,
+   "ate": 14.36,
+   "frase": 2
+  },
+  {
+   "texto": "é",
+   "de": 14.36,
+   "ate": 14.48,
+   "frase": 2
+  },
+  {
+   "texto": "falada.",
+   "de": 14.48,
+   "ate": 14.88,
+   "frase": 2
+  },
+  {
+   "texto": "Depois,",
+   "de": 15.3,
+   "ate": 15.68,
+   "frase": 3
+  },
+  {
+   "texto": "o",
+   "de": 16.06,
+   "ate": 16.14,
+   "frase": 3
+  },
+  {
+   "texto": "computador",
+   "de": 16.14,
+   "ate": 16.6,
+   "frase": 3
+  },
+  {
+   "texto": "desenha",
+   "de": 16.6,
+   "ate": 17.02,
+   "frase": 3
+  },
+  {
+   "texto": "tudo,",
+   "de": 17.02,
+   "ate": 17.34,
+   "frase": 3
+  },
+  {
+   "texto": "quadro",
+   "de": 17.72,
+   "ate": 18.12,
+   "frase": 3
+  },
+  {
+   "texto": "por",
+   "de": 18.12,
+   "ate": 18.32,
+   "frase": 3
+  },
+  {
+   "texto": "quadro.",
+   "de": 18.32,
+   "ate": 18.74,
+   "frase": 3
+  },
+  {
+   "texto": "Mil",
+   "de": 18.74,
+   "ate": 19.11,
+   "frase": 3
+  },
+  {
+   "texto": "oitocentos",
+   "de": 19.11,
+   "ate": 19.48,
+   "frase": 3
+  },
+  {
+   "texto": "e",
+   "de": 19.48,
+   "ate": 19.85,
+   "frase": 3
+  },
+  {
+   "texto": "oitenta",
+   "de": 19.85,
+   "ate": 20.22,
+   "frase": 3
+  },
+  {
+   "texto": "e",
+   "de": 20.22,
+   "ate": 20.59,
+   "frase": 3
+  },
+  {
+   "texto": "um",
+   "de": 20.59,
+   "ate": 20.96,
+   "frase": 3
+  },
+  {
+   "texto": "quadros,",
+   "de": 20.96,
+   "ate": 21.52,
+   "frase": 3
+  },
+  {
+   "texto": "para",
+   "de": 21.52,
+   "ate": 21.88,
+   "frase": 3
+  },
+  {
+   "texto": "um",
+   "de": 21.88,
+   "ate": 22.24,
+   "frase": 3
+  },
+  {
+   "texto": "minuto",
+   "de": 22.24,
+   "ate": 22.56,
+   "frase": 3
+  },
+  {
+   "texto": "de",
+   "de": 22.56,
+   "ate": 22.68,
+   "frase": 3
+  },
+  {
+   "texto": "vídeo.",
+   "de": 22.68,
+   "ate": 23.02,
+   "frase": 3
+  },
+  {
+   "texto": "Sem",
+   "de": 23.42,
+   "ate": 23.66,
+   "frase": 4
+  },
+  {
+   "texto": "câmera.",
+   "de": 23.66,
+   "ate": 24.12,
+   "frase": 4
+  },
+  {
+   "texto": "Sem",
+   "de": 24.5,
+   "ate": 24.68,
+   "frase": 4
+  },
+  {
+   "texto": "rosto.",
+   "de": 24.76,
+   "ate": 25.18,
+   "frase": 4
+  },
+  {
+   "texto": "Sem",
+   "de": 25.42,
+   "ate": 25.64,
+   "frase": 4
+  },
+  {
+   "texto": "aparecer.",
+   "de": 25.64,
+   "ate": 26.06,
+   "frase": 4
+  },
+  {
+   "texto": "O",
+   "de": 26.68,
+   "ate": 26.8,
+   "frase": 5
+  },
+  {
+   "texto": "passo",
+   "de": 26.8,
+   "ate": 27.08,
+   "frase": 5
+  },
+  {
+   "texto": "a",
+   "de": 27.08,
+   "ate": 27.22,
+   "frase": 5
+  },
+  {
+   "texto": "passo",
+   "de": 27.22,
+   "ate": 27.46,
+   "frase": 5
+  },
+  {
+   "texto": "inteiro",
+   "de": 27.46,
+   "ate": 27.88,
+   "frase": 5
+  },
+  {
+   "texto": "está",
+   "de": 27.88,
+   "ate": 28.28,
+   "frase": 5
+  },
+  {
+   "texto": "no",
+   "de": 28.28,
+   "ate": 28.42,
+   "frase": 5
+  },
+  {
+   "texto": "guia",
+   "de": 28.42,
+   "ate": 28.72,
+   "frase": 5
+  },
+  {
+   "texto": "Sem",
+   "de": 28.72,
+   "ate": 29.02,
+   "frase": 5
+  },
+  {
+   "texto": "Câmera.",
+   "de": 29.02,
+   "ate": 29.44,
+   "frase": 5
+  },
+  {
+   "texto": "Quer",
+   "de": 29.86,
+   "ate": 30.02,
+   "frase": 6
+  },
+  {
+   "texto": "aprender?",
+   "de": 30.02,
+   "ate": 30.36,
+   "frase": 6
+  },
+  {
+   "texto": "Comenta",
+   "de": 30.86,
+   "ate": 31.22,
+   "frase": 6
+  },
+  {
+   "texto": "guia,",
+   "de": 31.22,
+   "ate": 31.72,
+   "frase": 6
+  },
+  {
+   "texto": "ou",
+   "de": 31.72,
+   "ate": 32.04,
+   "frase": 6
+  },
+  {
+   "texto": "toca",
+   "de": 32.04,
+   "ate": 32.34,
+   "frase": 6
+  },
+  {
+   "texto": "no",
+   "de": 32.34,
+   "ate": 32.5,
+   "frase": 6
+  },
+  {
+   "texto": "link",
+   "de": 32.5,
+   "ate": 32.72,
+   "frase": 6
+  },
+  {
+   "texto": "da",
+   "de": 32.72,
+   "ate": 32.88,
+   "frase": 6
+  },
+  {
+   "texto": "bio.",
+   "de": 32.88,
+   "ate": 33.06,
+   "frase": 6
+  }
+ ]
+}
