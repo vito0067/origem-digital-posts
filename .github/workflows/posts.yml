@@ -20,7 +20,7 @@ concurrency:
 jobs:
   renderizar:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 150  # 07/12/2026: 40 min não bastou para 8 posts (4 Reels) de uma vez; a rodada foi cancelada
     environment:
       name: github-pages
       url: ${{ steps.publicar.outputs.page_url }}

@@ -1,5 +1,6 @@
 // Usado pelo GitHub Actions: renderiza os posts da fila que são novos ou mudaram, e apaga as mídias
 // de posts com mais de 30 dias (o Instagram já guardou a cópia dele). Escreve "novos=id1,id2" para o passo seguinte.
+// 07/12/2026: o limite do job subiu para 150 min (8 posts de uma vez passaram de 40 min e a rodada foi cancelada sem guardar nada).
 import { appendFileSync, existsSync, readFileSync, readdirSync, rmSync } from "node:fs";
 import { join } from "node:path";
 import { RAIZ, atualizarIndice, hashPost, renderizar } from "./renderizar.mjs";
