@@ -1,0 +1,68 @@
+{
+  "id": "2026-12-13-cliente-acorda-antes",
+  "publicar_em": "2026-12-13T19:00:00-03:00",
+  "formato": "reel",
+  "tema": "noite",
+  "legenda": "Seu cliente acorda antes de você.\n\nCinco e quarenta da manhã, a padaria ainda está fechada e alguém manda mensagem querendo encomendar pão de queijo para as nove. Se ninguém responde, ele compra em outro lugar no caminho.\n\nCom a Origem Digital, a Aurora, atendente de inteligência artificial, se apresenta, responde na hora e anota o pedido. Quando a padaria abre, a equipe só confirma.\n\nPeça seu diagnóstico gratuito: link na bio ou WhatsApp (11) 93929-9209.\n\nA conversa do vídeo é um exemplo.\n\n#padaria #confeitaria #encomendas #atendimentoaocliente #whatsappbusiness #inteligenciaartificial #saopaulo",
+  "musica": {
+    "clima": "calmo"
+  },
+  "cenas": [
+    {
+      "tipo": "frase",
+      "etiqueta": "Padaria · 5h40",
+      "texto": "Seu cliente *acorda antes de você.*",
+      "fundo": "biblioteca/noite-padaria-amanhecer-1.mp4",
+      "artefatos": [
+        "biblioteca/objetos/lua.png"
+      ],
+      "fala": "Seu cliente acorda antes de você."
+    },
+    {
+      "tipo": "digitando",
+      "etiqueta": "5h40 · mensagem nova",
+      "texto": "Bom dia! Dá para encomendar 30 pães de queijo para as 9h?",
+      "fundo": "biblioteca/noite-padaria-amanhecer-2.mp4",
+      "fala": "Cinco e quarenta da manhã. Ele quer encomendar pão de queijo para as nove."
+    },
+    {
+      "tipo": "conversa",
+      "nome": "Padaria Exemplo",
+      "fundo": "biblioteca/noite-padaria-amanhecer-3.mp4",
+      "mensagens": [
+        {
+          "de": "cliente",
+          "texto": "Bom dia! Dá para encomendar 30 pães de queijo para as 9h?"
+        },
+        {
+          "de": "aurora",
+          "texto": "Bom dia! Sou a Aurora, atendente de IA da padaria. Anotei seu pedido e a equipe confirma assim que abrir, às 6h."
+        }
+      ],
+      "fala": "A Aurora, atendente de inteligência artificial, responde na hora e anota o pedido."
+    },
+    {
+      "tipo": "frase",
+      "texto": "A padaria abre. *O pedido já está anotado.*",
+      "fundo": "biblioteca/noite-padaria-amanhecer-4.mp4",
+      "artefatos": [
+        "biblioteca/objetos/sino.png"
+      ],
+      "fala": "Quando a padaria abre, o pedido já está lá, anotado."
+    },
+    {
+      "tipo": "palavras",
+      "titulo": "Enquanto você dorme",
+      "palavras": [
+        "Responde.",
+        "Anota.",
+        "*Avisa.*"
+      ],
+      "fundo": "biblioteca/noite-padaria-amanhecer-5.mp4"
+    }
+  ],
+  "narracao": {
+    "audio": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261207_170606_002b8f2f-b9ff-4dbb-a2e2-ef467382e827.mp3"
+  },
+  "falaFinal": "Peça seu diagnóstico gratuito. Link na bio."
+}

@@ -1,0 +1,73 @@
+{
+  "id": "2026-12-20-academia-6h-aula-experimental",
+  "publicar_em": "2026-12-20T19:00:00-03:00",
+  "formato": "reel",
+  "tema": "noite",
+  "legenda": "A academia abre às 6h. O aluno acorda antes.\n\nCinco e quarenta da manhã, ele decide que hoje começa e manda mensagem perguntando se pode fazer uma aula experimental. Se ninguém responde, a vontade passa ou ele procura outra academia.\n\nCom a Origem Digital, a Aurora, atendente de inteligência artificial, se apresenta, responde na hora e deixa a aula experimental marcada. Marcar o horário direto na conversa faz parte do Agente Avançado (atendente com agendamento).\n\nPeça seu diagnóstico gratuito: link na bio ou WhatsApp (11) 93929-9209.\n\nA conversa do vídeo é um exemplo.\n\n#academia #musculacao #treino #atendimentoaocliente #whatsappbusiness #inteligenciaartificial #saopaulo",
+  "musica": {
+    "clima": "animado"
+  },
+  "cenas": [
+    {
+      "tipo": "frase",
+      "etiqueta": "Academia · 5h40",
+      "texto": "A academia abre às 6h. *O aluno acorda antes.*",
+      "fundo": "biblioteca/noite-celular-cabeceira.jpg",
+      "artefatos": [
+        "biblioteca/objetos/lua.png"
+      ],
+      "fala": "A academia abre às seis da manhã. Mas o aluno acorda antes."
+    },
+    {
+      "tipo": "digitando",
+      "etiqueta": "5h40 · mensagem nova",
+      "texto": "Oi! Posso fazer uma aula experimental hoje?",
+      "fundo": "biblioteca/noite-maos-celular.mp4",
+      "fala": "Cinco e quarenta. Ele pergunta se pode fazer uma aula experimental hoje."
+    },
+    {
+      "tipo": "conversa",
+      "nome": "Academia Exemplo",
+      "mensagens": [
+        {
+          "de": "cliente",
+          "texto": "Oi! Posso fazer uma aula experimental hoje?"
+        },
+        {
+          "de": "aurora",
+          "texto": "Oi! Sou a Aurora, atendente de IA da academia. Pode sim! Tenho às 7h ou às 18h. Qual fica melhor?"
+        },
+        {
+          "de": "cliente",
+          "texto": "7h!"
+        },
+        {
+          "de": "aurora",
+          "texto": "Pronto! Sua aula experimental ficou para hoje às 7h. Traga uma garrafinha de água."
+        }
+      ],
+      "fala": "A Aurora, atendente de inteligência artificial, responde na hora e já deixa a aula marcada."
+    },
+    {
+      "tipo": "numero",
+      "valor": 24,
+      "de": 24,
+      "sufixo": "h",
+      "texto": "por dia, *até antes de abrir.*",
+      "artefatos": [
+        "biblioteca/objetos/relogio.png"
+      ],
+      "fala": "Vinte e quatro horas por dia, até antes de a academia abrir."
+    },
+    {
+      "tipo": "frase",
+      "texto": "Às 7h, ele *chega para a aula.*",
+      "fundo": "biblioteca/dia-academia.jpg",
+      "fala": "Às sete, ele chega para a aula."
+    }
+  ],
+  "narracao": {
+    "audio": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261207_170606_7101d9f1-576a-40dc-a58d-8675dc32791b.mp3"
+  },
+  "falaFinal": "Peça seu diagnóstico gratuito. Link na bio."
+}

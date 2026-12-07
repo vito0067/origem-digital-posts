@@ -1,0 +1,59 @@
+{
+  "id": "2026-12-17-checklist-pronto-janeiro",
+  "publicar_em": "2026-12-17T12:30:00-03:00",
+  "formato": "carrossel",
+  "tema": "noite",
+  "legenda": "Seu negócio está pronto para janeiro?\n\nAntes da virada, vale conferir 5 coisas: o site abre bem no celular, o WhatsApp responde fora do horário, o preço está claro, dá para marcar sem vai e vem e o perfil no Google está completo.\n\nSe algum item ficou sem check, a Origem Digital monta o site e a atendente de inteligência artificial que responde 24 horas por dia.\n\nPeça seu diagnóstico gratuito: link na bio ou WhatsApp (11) 93929-9209.\n\nSalve este post para conferir com calma.\n\n#pequenosnegocios #empreendedorismo #marketingdigital #atendimentoaocliente #whatsappbusiness #saopaulo",
+  "cenas": [
+    {
+      "tipo": "frase",
+      "etiqueta": "Checklist",
+      "texto": "Seu negócio está *pronto para janeiro?*",
+      "apoio": "5 itens para conferir ainda em dezembro.",
+      "fundo": "biblioteca/noite-cidade-janela.jpg"
+    },
+    {
+      "tipo": "lista",
+      "etiqueta": "Confira",
+      "titulo": "Os *5 itens*",
+      "itens": [
+        "Site que abre bem no celular",
+        "WhatsApp que responde fora do horário",
+        "Preço claro para o cliente",
+        "Agendamento sem vai e vem",
+        "Perfil completo no Google"
+      ]
+    },
+    {
+      "tipo": "objeto",
+      "objeto": "biblioteca/objetos/celular.png",
+      "etiqueta": "Item 1",
+      "texto": "O site *abre bem no celular?*",
+      "apoio": "Teste agora: abra o seu e tente achar o WhatsApp."
+    },
+    {
+      "tipo": "frase",
+      "etiqueta": "Item 2",
+      "texto": "A mensagem das 22h *tem resposta?*",
+      "apoio": "Uma atendente de IA responde 24 horas por dia.",
+      "fundo": "biblioteca/noite-celular-cabeceira.jpg"
+    },
+    {
+      "tipo": "objeto",
+      "objeto": "biblioteca/objetos/calendario.png",
+      "etiqueta": "Itens 3 e 4",
+      "texto": "Preço claro e *horário fácil de marcar*",
+      "apoio": "Quem entende o preço e acha um horário não precisa perguntar duas vezes."
+    },
+    {
+      "tipo": "frase",
+      "etiqueta": "Item 5",
+      "texto": "O cliente *te acha no Google?*",
+      "apoio": "Endereço, horário e fotos atualizados.",
+      "artefatos": [
+        "biblioteca/objetos/lupa.png",
+        "biblioteca/objetos/estrela.png"
+      ]
+    }
+  ]
+}

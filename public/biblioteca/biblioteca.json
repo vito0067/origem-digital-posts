@@ -156,6 +156,36 @@
       "tipo": "video",
       "tema": "gelo",
       "descricao": "Dona de loja sorri aliviada olhando o celular (vídeo 5 s; pessoa gerada por IA: nunca apresentar como cliente real)"
+    },
+    {
+      "arquivo": "biblioteca/noite-padaria-amanhecer-1.mp4",
+      "tipo": "video",
+      "tema": "noite",
+      "descricao": "Padaria, parte 1 de 5 do vídeo MAGI-2 de 05/12/2026 (sem som): padaria escura de madrugada, celular apagado no balcão (vídeo 5 s; use as 5 partes em ordem para contar a noite virando dia)"
+    },
+    {
+      "arquivo": "biblioteca/noite-padaria-amanhecer-2.mp4",
+      "tipo": "video",
+      "tema": "noite",
+      "descricao": "Padaria, parte 2 de 5 do vídeo MAGI-2 de 05/12/2026 (sem som): celular acende no balcão com mensagens (madrugada) (vídeo 5 s; use as 5 partes em ordem para contar a noite virando dia)"
+    },
+    {
+      "arquivo": "biblioteca/noite-padaria-amanhecer-3.mp4",
+      "tipo": "video",
+      "tema": "noite",
+      "descricao": "Padaria, parte 3 de 5 do vídeo MAGI-2 de 05/12/2026 (sem som): brilho dourado subindo do celular (madrugada virando dia) (vídeo 5 s; use as 5 partes em ordem para contar a noite virando dia)"
+    },
+    {
+      "arquivo": "biblioteca/noite-padaria-amanhecer-4.mp4",
+      "tipo": "video",
+      "tema": "noite",
+      "descricao": "Padaria, parte 4 de 5 do vídeo MAGI-2 de 05/12/2026 (sem som): amanhecer pela janela, vitrine de pães, celular no balcão (vídeo 5 s; use as 5 partes em ordem para contar a noite virando dia)"
+    },
+    {
+      "arquivo": "biblioteca/noite-padaria-amanhecer-5.mp4",
+      "tipo": "video",
+      "tema": "noite",
+      "descricao": "Padaria, parte 5 de 5 do vídeo MAGI-2 de 05/12/2026 (sem som): padaria clara de manhã, luzes acesas, celular e prancheta no balcão (vídeo 5 s; use as 5 partes em ordem para contar a noite virando dia)"
     }
   ],
   "objetos": [

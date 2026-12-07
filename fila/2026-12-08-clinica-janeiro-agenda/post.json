@@ -1,0 +1,70 @@
+{
+  "id": "2026-12-08-clinica-janeiro-agenda",
+  "publicar_em": "2026-12-08T19:30:00-03:00",
+  "formato": "reel",
+  "tema": "gelo",
+  "legenda": "Janeiro chega. A agenda da clínica também.\n\nSão dez da noite e um paciente pergunta se tem horário na primeira semana de janeiro. Ninguém responde. De manhã, ele já marcou em outro lugar.\n\nCom a Origem Digital, a Aurora, atendente de inteligência artificial, se apresenta, responde na hora, mostra os horários livres e deixa a consulta marcada. Marcar o horário direto na conversa faz parte do Agente Avançado (atendente com agendamento).\n\nPeça seu diagnóstico gratuito: link na bio ou WhatsApp (11) 93929-9209.\n\nA conversa do vídeo é um exemplo.\n\n#clinica #consultorio #agendamento #atendimentoaocliente #whatsappbusiness #inteligenciaartificial #saopaulo",
+  "musica": {
+    "clima": "calmo"
+  },
+  "cenas": [
+    {
+      "tipo": "frase",
+      "etiqueta": "Clínicas · janeiro",
+      "texto": "Janeiro chega. *A agenda da clínica também.*",
+      "fundo": "biblioteca/dia-clinica-recepcao.mp4",
+      "artefatos": [
+        "biblioteca/objetos/calendario.png"
+      ],
+      "fala": "Janeiro chega. E a agenda da clínica também."
+    },
+    {
+      "tipo": "digitando",
+      "etiqueta": "22h · mensagem nova",
+      "texto": "Oi! Tem horário na primeira semana de janeiro?",
+      "fala": "Dez da noite. Um paciente pergunta se tem horário na primeira semana de janeiro."
+    },
+    {
+      "tipo": "frase",
+      "etiqueta": "Ninguém responde",
+      "texto": "De manhã, *ele já marcou em outro lugar.*",
+      "fundo": "biblioteca/dia-abstrato-vidro.jpg",
+      "fala": "Ninguém responde. De manhã, ele já marcou em outro lugar."
+    },
+    {
+      "tipo": "conversa",
+      "nome": "Clínica Exemplo",
+      "mensagens": [
+        {
+          "de": "cliente",
+          "texto": "Oi! Tem horário na primeira semana de janeiro?"
+        },
+        {
+          "de": "aurora",
+          "texto": "Oi! Sou a Aurora, atendente de IA da clínica. Tenho terça, dia 5, às 9h ou às 14h. Qual fica melhor?"
+        },
+        {
+          "de": "cliente",
+          "texto": "Às 9h!"
+        },
+        {
+          "de": "aurora",
+          "texto": "Pronto! Sua consulta ficou para terça, dia 5, às 9h. A confirmação chega por aqui."
+        }
+      ],
+      "fala": "Com a Aurora, atendente de inteligência artificial, a resposta chega na hora, com os horários livres, e a consulta já fica marcada."
+    },
+    {
+      "tipo": "frase",
+      "texto": "A agenda de janeiro *começa em dezembro.*",
+      "artefatos": [
+        "biblioteca/objetos/relogio.png"
+      ],
+      "fala": "A agenda de janeiro começa a ser feita agora, em dezembro."
+    }
+  ],
+  "narracao": {
+    "audio": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261207_170606_95fa2918-5c78-4271-bf70-f36c19512f7a.mp3"
+  },
+  "falaFinal": "Peça seu diagnóstico gratuito. Link na bio."
+}

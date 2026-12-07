@@ -1,0 +1,76 @@
+{
+  "id": "2026-12-12-estetica-3-perguntas",
+  "publicar_em": "2026-12-12T10:30:00-03:00",
+  "formato": "carrossel",
+  "tema": "gelo",
+  "legenda": "Antes de marcar, a cliente pergunta 3 coisas.\n\nQuanto custa, se dói e se tem horário. Se a resposta demora, ela continua procurando e marca onde respondeu primeiro.\n\nCom a Origem Digital, o site da clínica já mostra os valores e explica cada procedimento, e a Aurora, atendente de inteligência artificial, responde no WhatsApp e marca o horário. Dúvida sobre o procedimento em si, quem responde é a profissional. Marcar o horário direto na conversa faz parte do Agente Avançado (atendente com agendamento).\n\nPeça seu diagnóstico gratuito: link na bio ou WhatsApp (11) 93929-9209.\n\nA conversa do post é um exemplo.\n\n#esteticafacial #clinicadeestetica #limpezadepele #atendimentoaocliente #whatsappbusiness #inteligenciaartificial #saopaulo",
+  "cenas": [
+    {
+      "tipo": "frase",
+      "etiqueta": "Para clínicas de estética",
+      "texto": "Antes de marcar, a cliente pergunta *3 coisas*",
+      "apoio": "Quanto custa, se dói e se tem horário.",
+      "fundo": "biblioteca/dia-clinica-recepcao.jpg"
+    },
+    {
+      "tipo": "lista",
+      "etiqueta": "No WhatsApp da clínica",
+      "titulo": "As *3 perguntas*",
+      "itens": [
+        "Quanto custa?",
+        "Dói?",
+        "Tem horário esta semana?"
+      ]
+    },
+    {
+      "tipo": "site",
+      "etiqueta": "O site responde",
+      "texto": "O site *já responde* antes da pergunta",
+      "paineis": [
+        "Valores e pagamento",
+        "Como é cada procedimento",
+        "Botão de WhatsApp"
+      ]
+    },
+    {
+      "tipo": "conversa",
+      "nome": "Estética Exemplo",
+      "mensagens": [
+        {
+          "de": "cliente",
+          "texto": "Oi! A limpeza de pele dói? Tem horário sábado?"
+        },
+        {
+          "de": "aurora",
+          "texto": "Oi! Sou a Aurora, atendente de IA da clínica. Sobre dor, quem explica é a profissional. Sábado tenho 10h ou 15h. Qual prefere?"
+        },
+        {
+          "de": "cliente",
+          "texto": "15h!"
+        },
+        {
+          "de": "aurora",
+          "texto": "Pronto! Ficou sábado às 15h. A clínica confirma por aqui."
+        }
+      ]
+    },
+    {
+      "tipo": "comparar",
+      "etiqueta": "Site + atendente",
+      "esquerda": {
+        "titulo": "O site",
+        "itens": [
+          "Mostra os valores",
+          "Explica o procedimento"
+        ]
+      },
+      "direita": {
+        "titulo": "A atendente",
+        "itens": [
+          "Responde em segundos",
+          "Marca o horário"
+        ]
+      }
+    }
+  ]
+}

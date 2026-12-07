@@ -1,0 +1,69 @@
+{
+  "id": "2026-12-10-academia-4-perguntas-janeiro",
+  "publicar_em": "2026-12-10T12:30:00-03:00",
+  "formato": "carrossel",
+  "tema": "noite",
+  "legenda": "Toda academia ouve as mesmas 4 perguntas em janeiro.\n\nQuanto custa, até que horas abre, se dá para fazer aula experimental e qual plano é melhor. Elas chegam de manhã cedo, no almoço e tarde da noite, quando a recepção está ocupada ou fechada.\n\nCom a Origem Digital, a Aurora, atendente de inteligência artificial, se apresenta e responde essas perguntas na hora, 24 horas por dia. O que precisa de uma pessoa, ela passa para a sua equipe.\n\nPeça seu diagnóstico gratuito: link na bio ou WhatsApp (11) 93929-9209.\n\nA conversa do post é um exemplo.\n\n#academia #musculacao #personaltrainer #atendimentoaocliente #whatsappbusiness #inteligenciaartificial #saopaulo",
+  "cenas": [
+    {
+      "tipo": "frase",
+      "etiqueta": "Para academias",
+      "texto": "*4 perguntas* que toda academia recebe em janeiro",
+      "apoio": "E como a atendente responde na hora.",
+      "fundo": "biblioteca/noite-maos-celular.jpg"
+    },
+    {
+      "tipo": "conversa",
+      "nome": "Academia Exemplo",
+      "mensagens": [
+        {
+          "de": "cliente",
+          "texto": "Oi! Quanto custa a mensalidade?"
+        },
+        {
+          "de": "aurora",
+          "texto": "Oi! Sou a Aurora, atendente de IA da academia. Temos plano mensal, trimestral e anual. Te mando o valor de cada um?"
+        }
+      ]
+    },
+    {
+      "tipo": "objeto",
+      "objeto": "biblioteca/objetos/relogio.png",
+      "etiqueta": "Pergunta 2",
+      "texto": "*Até que horas* vocês abrem?",
+      "apoio": "A atendente responde na hora, com os horários de cada dia."
+    },
+    {
+      "tipo": "frase",
+      "etiqueta": "Pergunta 3",
+      "texto": "Posso fazer uma *aula experimental?*",
+      "apoio": "A atendente explica como funciona e anota o melhor dia.",
+      "fundo": "biblioteca/noite-cidade-janela.jpg"
+    },
+    {
+      "tipo": "objeto",
+      "objeto": "biblioteca/objetos/balao-conversa.png",
+      "etiqueta": "Pergunta 4",
+      "texto": "Qual plano é *melhor para mim?*",
+      "apoio": "A atendente pergunta a rotina e mostra os planos que combinam."
+    },
+    {
+      "tipo": "comparar",
+      "etiqueta": "A diferença",
+      "esquerda": {
+        "titulo": "Sem resposta",
+        "itens": [
+          "Pergunta fica esperando",
+          "Aluno procura outra"
+        ]
+      },
+      "direita": {
+        "titulo": "Com a Aurora",
+        "itens": [
+          "Resposta em segundos",
+          "Aula experimental anotada"
+        ]
+      }
+    }
+  ]
+}
