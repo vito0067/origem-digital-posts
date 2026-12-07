@@ -1,0 +1,71 @@
+{
+  "id": "2026-12-19-diagnostico-gratuito-como",
+  "publicar_em": "2026-12-19T10:30:00-03:00",
+  "formato": "carrossel",
+  "tema": "gelo",
+  "legenda": "O que é o diagnóstico gratuito da Origem Digital?\n\nÉ uma conversa de 10 a 15 minutos pelo WhatsApp, com uma pessoa da equipe. A gente pergunta como os clientes te acham, quem responde as mensagens e o que acontece com elas de noite e no fim de semana.\n\nVocê sai sabendo o que já funciona, onde a mensagem trava e por onde começar. Sem custo e sem compromisso.\n\nPeça seu diagnóstico gratuito: link na bio ou WhatsApp (11) 93929-9209.\n\n#pequenosnegocios #empreendedorismo #marketingdigital #atendimentoaocliente #whatsappbusiness #saopaulo",
+  "cenas": [
+    {
+      "tipo": "frase",
+      "etiqueta": "Diagnóstico gratuito",
+      "texto": "O que é o *diagnóstico gratuito?*",
+      "apoio": "Como pedir e o que você recebe.",
+      "fundo": "biblioteca/dia-mesa-trabalho.jpg"
+    },
+    {
+      "tipo": "objeto",
+      "objeto": "biblioteca/objetos/relogio.png",
+      "etiqueta": "O que é",
+      "texto": "Uma conversa de *10 a 15 minutos*",
+      "apoio": "Pelo WhatsApp, com uma pessoa da equipe."
+    },
+    {
+      "tipo": "lista",
+      "etiqueta": "Como pedir",
+      "titulo": "É *simples*",
+      "itens": [
+        "Pelo link da bio",
+        "Pelo WhatsApp (11) 93929-9209",
+        "No site: origemdigitalsite.com.br/diagnostico"
+      ]
+    },
+    {
+      "tipo": "frase",
+      "etiqueta": "O que a gente pergunta",
+      "texto": "Como os clientes te acham *e quem responde?*",
+      "apoio": "E o que acontece com as mensagens de noite.",
+      "fundo": "biblioteca/dia-abstrato-vidro.jpg"
+    },
+    {
+      "tipo": "site",
+      "etiqueta": "O que você recebe",
+      "texto": "O que dá para *melhorar primeiro*",
+      "paineis": [
+        "O que já funciona",
+        "Onde a mensagem trava",
+        "Por onde começar"
+      ]
+    },
+    {
+      "tipo": "frase",
+      "texto": "Sem custo e *sem compromisso.*",
+      "apoio": "Depois você decide se quer seguir.",
+      "artefatos": [
+        "biblioteca/objetos/escudo.png"
+      ]
+    }
+  ],
+  "midias": [
+    "https://vito0067.github.io/origem-digital-posts/2026-12-19-diagnostico-gratuito-como/slide-1.jpg",
+    "https://vito0067.github.io/origem-digital-posts/2026-12-19-diagnostico-gratuito-como/slide-2.jpg",
+    "https://vito0067.github.io/origem-digital-posts/2026-12-19-diagnostico-gratuito-como/slide-3.jpg",
+    "https://vito0067.github.io/origem-digital-posts/2026-12-19-diagnostico-gratuito-como/slide-4.jpg",
+    "https://vito0067.github.io/origem-digital-posts/2026-12-19-diagnostico-gratuito-como/slide-5.jpg",
+    "https://vito0067.github.io/origem-digital-posts/2026-12-19-diagnostico-gratuito-como/slide-6.jpg",
+    "https://vito0067.github.io/origem-digital-posts/2026-12-19-diagnostico-gratuito-como/slide-7.jpg"
+  ],
+  "capa": "https://vito0067.github.io/origem-digital-posts/2026-12-19-diagnostico-gratuito-como/slide-1.jpg",
+  "previa": "https://vito0067.github.io/origem-digital-posts/2026-12-19-diagnostico-gratuito-como/",
+  "hash": "6bd03e823b890fb9",
+  "renderizado_em": "2026-12-07T18:33:02.422Z"
+}
