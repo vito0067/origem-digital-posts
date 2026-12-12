@@ -10,7 +10,9 @@
       "etiqueta": "Sem enrolação",
       "texto": "Atendente de IA: o que faz e *o que não faz*",
       "apoio": "Para você decidir sabendo dos dois lados.",
-      "fundo": "biblioteca/dia-mesa-trabalho.jpg"
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_150318_21062d25-09eb-4791-887f-b22d37383663.png",
+      "veu": "leve",
+      "composicao": "alto"
     },
     {
       "tipo": "lista",
@@ -21,7 +23,9 @@
         "Tira as dúvidas que se repetem",
         "Anota o pedido do cliente",
         "Avisa a sua equipe"
-      ]
+      ],
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_150357_8b22a5a4-d9ba-4106-86a7-3e8e38a7b32e.png",
+      "veu": "leve"
     },
     {
       "tipo": "lista",
@@ -33,7 +37,9 @@
         "Inventar preço ou prazo",
         "Dar orientação técnica",
         "Decidir no lugar da equipe"
-      ]
+      ],
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_150358_824986ec-09ec-4964-8842-d14d846df18a.png",
+      "veu": "leve"
     },
     {
       "tipo": "conversa",
@@ -47,7 +53,9 @@
           "de": "aurora",
           "texto": "Oi! Sou a Aurora, atendente de IA da clínica. Essa dúvida quem responde é a doutora. Já avisei a equipe, que te chama por aqui."
         }
-      ]
+      ],
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_150357_0f345f63-5bdc-405c-bcbe-c85d8ef1793a.png",
+      "veu": "leve"
     },
     {
       "tipo": "comparar",
@@ -65,7 +73,9 @@
           "Resposta em segundos",
           "Equipe cuida do que é delicado"
         ]
-      }
+      },
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_150356_fccea3ec-89f5-4533-be0e-7cab5d93fffa.png",
+      "veu": "leve"
     }
   ]
 }

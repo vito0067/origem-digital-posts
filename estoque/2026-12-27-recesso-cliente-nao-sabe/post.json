@@ -12,15 +12,17 @@
       "tipo": "frase",
       "etiqueta": "27 de dezembro",
       "texto": "Você de recesso. *O cliente não sabe.*",
-      "fundo": "biblioteca/noite-sofa-domingo.mp4",
-      "artefatos": [
-        "biblioteca/objetos/lua.png"
-      ]
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_151457_48318881-25be-4386-b474-52581c4d8f14.mp4",
+      "veu": "leve",
+      "fala": "Vinte e sete de dezembro. Você tá de recesso... mas o cliente não sabe."
     },
     {
       "tipo": "digitando",
       "etiqueta": "Mensagem nova",
-      "texto": "Boa noite! Vocês fazem orçamento para começar em janeiro?"
+      "texto": "Boa noite! Vocês fazem orçamento para começar em janeiro?",
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_145617_ccf38d5b-64bf-4643-95cc-c1dc4293b4ff.png",
+      "veu": "leve",
+      "fala": "Aí ele manda mensagem querendo orçamento pra janeiro."
     },
     {
       "tipo": "conversa",
@@ -34,17 +36,28 @@
           "de": "aurora",
           "texto": "Boa noite! Sou a Aurora, atendente de IA. A equipe volta dia 4. Já anotei seu pedido para ela te chamar na volta."
         }
-      ]
+      ],
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_145619_845b0fff-afa9-413b-ab96-81be4da4883e.png",
+      "veu": "leve",
+      "fala": "Com a Aurora, ele tem resposta na hora. Ela avisa que a equipe volta dia quatro e já anota o pedido."
     },
     {
-      "tipo": "objeto",
-      "objeto": "biblioteca/objetos/calendario.png",
-      "texto": "Na volta, o pedido *já está anotado.*"
+      "tipo": "frase",
+      "texto": "Na volta, o pedido *já está anotado.*",
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_145620_2d764f50-33a1-4119-b778-9f553f56f207.png",
+      "veu": "leve",
+      "fala": "Na volta, o pedido tá lá, anotadinho."
     },
     {
       "tipo": "frase",
       "texto": "Descansar não é *sumir.*",
-      "fundo": "biblioteca/noite-cidade-janela.mp4"
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_145618_7306bad9-7651-4309-977c-a0106ac821fa.png",
+      "veu": "leve",
+      "fala": "Descansar não é sumir."
     }
-  ]
+  ],
+  "narracao": {
+    "audio": "narracoes/2026-12-27-recesso-cliente-nao-sabe.mp3"
+  },
+  "falaFinal": "Pede o seu diagnóstico gratuito. O link tá na bio."
 }

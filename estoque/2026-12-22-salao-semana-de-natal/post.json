@@ -7,20 +7,25 @@
   "musica": {
     "clima": "animado"
   },
+  "narracao": {
+    "audio": "narracoes/2026-12-22-salao-semana-de-natal.mp3"
+  },
   "cenas": [
     {
       "tipo": "frase",
       "etiqueta": "Salão · semana de Natal",
       "texto": "Cadeira cheia. *WhatsApp também.*",
-      "fundo": "biblioteca/dia-salao.jpg",
-      "artefatos": [
-        "biblioteca/objetos/sino.png"
-      ]
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_142426_1098b46d-0956-480a-9215-e9197c93525e.mp4",
+      "fala": "Semana de Natal, né? Cadeira lotada... e o WhatsApp também.",
+      "veu": "leve"
     },
     {
       "tipo": "digitando",
       "etiqueta": "Mensagem nova",
-      "texto": "Oi! Ainda tem horário para escova antes do dia 24?"
+      "texto": "Oi! Ainda tem horário para escova antes do dia 24?",
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_141246_4448a08c-6aba-4fc9-805e-bc119edd07f6.png",
+      "fala": "Aí chega mensagem: uma cliente querendo horário antes do dia vinte e quatro.",
+      "veu": "leve"
     },
     {
       "tipo": "conversa",
@@ -34,7 +39,10 @@
           "de": "aurora",
           "texto": "Oi! Sou a Aurora, atendente de IA do salão. Anotei seu pedido: escova antes do dia 24. A equipe confirma o horário por aqui."
         }
-      ]
+      ],
+      "fala": "Se ninguém responde, ela marca em outro salão. Com a Aurora, ela tem resposta na hora.",
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_143634_ab8991c6-e915-45cb-a352-e9744bd9d9a0.png",
+      "veu": "leve"
     },
     {
       "tipo": "palavras",
@@ -43,14 +51,19 @@
         "Responde.",
         "Anota.",
         "*Avisa.*"
-      ]
+      ],
+      "fala": "A Aurora responde, anota o pedido e avisa a sua equipe.",
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_143634_705d9ae4-66bc-40ef-a239-c768277c3b03.png",
+      "veu": "leve"
     },
     {
       "tipo": "frase",
       "texto": "Ninguém fica *sem resposta.*",
-      "artefatos": [
-        "biblioteca/objetos/balao-conversa.png"
-      ]
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_144055_18a2792a-bcb3-45d5-b9bf-21190f3686ae.png",
+      "foco": "baixo",
+      "fala": "Enquanto você atende, ninguém fica sem resposta.",
+      "veu": "leve"
     }
-  ]
+  ],
+  "falaFinal": "Pede o seu diagnóstico gratuito. O link tá na bio."
 }
