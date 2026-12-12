@@ -1,0 +1,70 @@
+{
+  "id": "2026-12-27-recesso-cliente-nao-sabe",
+  "publicar_em": "2026-12-27T19:00:00-03:00",
+  "formato": "reel",
+  "tema": "noite",
+  "legenda": "Você está de recesso. O cliente não sabe.\n\nEntre o Natal e o Ano-Novo alguém manda mensagem querendo um orçamento para janeiro. Sem resposta, ele não sabe se você fechou por uma semana ou de vez.\n\nCom a Origem Digital, a Aurora, atendente de inteligência artificial, se apresenta, avisa a data de volta, anota o pedido e deixa tudo pronto para a sua equipe retomar.\n\nPeça seu diagnóstico gratuito: link na bio ou WhatsApp (11) 93929-9209.\n\nA conversa do vídeo é um exemplo.\n\n#pequenosnegocios #fimdeano #atendimentoaocliente #whatsappbusiness #saopaulo",
+  "musica": {
+    "clima": "calmo"
+  },
+  "cenas": [
+    {
+      "tipo": "frase",
+      "etiqueta": "27 de dezembro",
+      "texto": "Você de recesso. *O cliente não sabe.*",
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_151457_48318881-25be-4386-b474-52581c4d8f14.mp4",
+      "veu": "leve",
+      "fala": "Vinte e sete de dezembro. Você tá de recesso... mas o cliente não sabe."
+    },
+    {
+      "tipo": "digitando",
+      "etiqueta": "Mensagem nova",
+      "texto": "Boa noite! Vocês fazem orçamento para começar em janeiro?",
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_145617_ccf38d5b-64bf-4643-95cc-c1dc4293b4ff.png",
+      "veu": "leve",
+      "fala": "Aí ele manda mensagem querendo orçamento pra janeiro."
+    },
+    {
+      "tipo": "conversa",
+      "nome": "Empresa Exemplo",
+      "mensagens": [
+        {
+          "de": "cliente",
+          "texto": "Boa noite! Vocês fazem orçamento para começar em janeiro?"
+        },
+        {
+          "de": "aurora",
+          "texto": "Boa noite! Sou a Aurora, atendente de IA. A equipe volta dia 4. Já anotei seu pedido para ela te chamar na volta."
+        }
+      ],
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_145619_845b0fff-afa9-413b-ab96-81be4da4883e.png",
+      "veu": "leve",
+      "fala": "Com a Aurora, ele tem resposta na hora. Ela avisa que a equipe volta dia quatro e já anota o pedido."
+    },
+    {
+      "tipo": "frase",
+      "texto": "Na volta, o pedido *já está anotado.*",
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_145620_2d764f50-33a1-4119-b778-9f553f56f207.png",
+      "veu": "leve",
+      "fala": "Na volta, o pedido tá lá, anotadinho."
+    },
+    {
+      "tipo": "frase",
+      "texto": "Descansar não é *sumir.*",
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_145618_7306bad9-7651-4309-977c-a0106ac821fa.png",
+      "veu": "leve",
+      "fala": "Descansar não é sumir."
+    }
+  ],
+  "narracao": {
+    "audio": "narracoes/2026-12-27-recesso-cliente-nao-sabe.mp3"
+  },
+  "falaFinal": "Pede o seu diagnóstico gratuito. O link tá na bio.",
+  "midias": [
+    "https://vito0067.github.io/origem-digital-posts/2026-12-27-recesso-cliente-nao-sabe/reel.mp4"
+  ],
+  "capa": "https://vito0067.github.io/origem-digital-posts/2026-12-27-recesso-cliente-nao-sabe/capa.jpg",
+  "previa": "https://vito0067.github.io/origem-digital-posts/2026-12-27-recesso-cliente-nao-sabe/",
+  "hash": "10c4b92e58419738",
+  "renderizado_em": "2026-12-12T23:11:58.995Z"
+}
