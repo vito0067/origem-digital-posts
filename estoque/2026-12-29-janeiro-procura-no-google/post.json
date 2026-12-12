@@ -1,0 +1,54 @@
+{
+  "id": "2026-12-29-janeiro-procura-no-google",
+  "publicar_em": "2026-12-29T19:30:00-03:00",
+  "formato": "reel",
+  "tema": "gelo",
+  "legenda": "Em janeiro, muita gente procura um lugar novo. A procura começa no Google.\n\nClínica, academia, salão, oficina: a pessoa digita o serviço e o bairro. Se o seu negócio só existe no Instagram, pode ficar de fora dessa busca.\n\nA Origem Digital faz o site do seu negócio, pensado para o celular, com o que você faz, onde fica, horário e botão de WhatsApp. A primeira versão fica pronta em até 15 dias úteis.\n\nPeça seu diagnóstico gratuito: link na bio ou WhatsApp (11) 93929-9209.\n\n#sitesprofissionais #google #pequenosnegocios #marketingdigital #saopaulo",
+  "musica": {
+    "clima": "animado"
+  },
+  "cenas": [
+    {
+      "tipo": "frase",
+      "etiqueta": "Janeiro",
+      "texto": "O cliente novo *procura no Google.*",
+      "fundo": "biblioteca/dia-dona-celular.mp4",
+      "foco": "cima",
+      "artefatos": [
+        "biblioteca/objetos/lupa.png"
+      ]
+    },
+    {
+      "tipo": "digitando",
+      "etiqueta": "Na busca",
+      "texto": "clínica de estética perto de mim"
+    },
+    {
+      "tipo": "site",
+      "etiqueta": "O que ele quer achar",
+      "texto": "Um site que *responde rápido*",
+      "paineis": [
+        "O que você faz",
+        "Onde fica e horário",
+        "Botão de WhatsApp"
+      ]
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Sem site, *falta*",
+      "riscar": true,
+      "itens": [
+        "Endereço fácil de achar",
+        "Horário atualizado",
+        "Um jeito de chamar"
+      ]
+    },
+    {
+      "tipo": "frase",
+      "texto": "Primeira versão em até *15 dias úteis.*",
+      "artefatos": [
+        "biblioteca/objetos/foguete.png"
+      ]
+    }
+  ]
+}

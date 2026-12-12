@@ -1,0 +1,53 @@
+{
+  "id": "2026-12-31-tres-arrumacoes-antes-de-2027",
+  "publicar_em": "2026-12-31T12:30:00-03:00",
+  "formato": "carrossel",
+  "tema": "noite",
+  "legenda": "3 arrumações no atendimento antes de 2027 começar.\n\nNenhuma precisa de ferramenta nova: conferir o horário que aparece no Google, escrever as respostas das perguntas que mais chegam e combinar quem olha o WhatsApp em cada horário.\n\nQuando isso já não dá conta, a Origem Digital monta o site e a atendente de inteligência artificial que responde 24 horas por dia.\n\nPeça seu diagnóstico gratuito: link na bio ou WhatsApp (11) 93929-9209.\n\n#pequenosnegocios #anonovo #atendimentoaocliente #whatsappbusiness #saopaulo",
+  "cenas": [
+    {
+      "tipo": "frase",
+      "etiqueta": "Último dia do ano",
+      "texto": "*3 arrumações* antes de 2027",
+      "apoio": "Simples, de graça e dá para fazer hoje.",
+      "fundo": "biblioteca/noite-maos-celular.jpg"
+    },
+    {
+      "tipo": "objeto",
+      "objeto": "biblioteca/objetos/relogio.png",
+      "etiqueta": "Arrumação 1",
+      "texto": "Confira o *horário no Google*",
+      "apoio": "Horário errado faz o cliente ir até a porta à toa."
+    },
+    {
+      "tipo": "objeto",
+      "objeto": "biblioteca/objetos/balao-conversa.png",
+      "etiqueta": "Arrumação 2",
+      "texto": "Escreva as *respostas prontas*",
+      "apoio": "Preço, endereço, formas de pagamento, como marcar."
+    },
+    {
+      "tipo": "objeto",
+      "objeto": "biblioteca/objetos/escudo.png",
+      "etiqueta": "Arrumação 3",
+      "texto": "Combine *quem responde*",
+      "apoio": "Em cada horário, uma pessoa cuida do WhatsApp."
+    },
+    {
+      "tipo": "lista",
+      "etiqueta": "Para salvar",
+      "titulo": "Pronto para *2027?*",
+      "itens": [
+        "Horário certo no Google",
+        "Respostas prontas escritas",
+        "Alguém responsável pelo WhatsApp"
+      ]
+    },
+    {
+      "tipo": "frase",
+      "etiqueta": "E depois",
+      "texto": "O que se repete, a atendente de IA *responde.*",
+      "apoio": "24 horas por dia, sempre se apresentando como IA."
+    }
+  ]
+}

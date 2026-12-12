@@ -8,7 +8,7 @@ import { Rolagem } from "../comum/tipo";
 import { Simbolo } from "../comum/pecas";
 import type { Cena } from "./tipos";
 import { preenchido, useTema } from "./tema";
-import { Apoio, Reflexo, Rotulo, Texto, Vidro, posicaoFoco } from "./pecas";
+import { Apoio, Reflexo, Rotulo, SobreFoto, Texto, Vidro, posicaoFoco } from "./pecas";
 import { CenaObjeto, CenaSite } from "./artefatos";
 import { BATIDA, letrasPorLinha, quebrar, tamanhoFrase, tempoDigitar, tempoItens, tempoMensagens, tempoPalavras } from "./tempos";
 
@@ -270,6 +270,7 @@ const CenaNumero: React.FC<P<"numero">> = ({ c, foto }) => {
 const CenaLista: React.FC<P<"lista">> = ({ c, foto }) => {
   const f = useCurrentFrame();
   const t = useTema();
+  const sobreFoto = React.useContext(SobreFoto); // sobre foto o item riscado precisa de mais tinta
   const ts = tempoItens(c.itens.length);
   return (
     <>
@@ -283,7 +284,7 @@ const CenaLista: React.FC<P<"lista">> = ({ c, foto }) => {
             <div key={k} style={{ opacity: !foto && f < q(ts[k]) ? 0 : m, transform: `translateX(${(1 - m) * -70}px)` }}>
               <Vidro raio={30} style={{ display: "flex", alignItems: "center", gap: 26, padding: "26px 32px" }}>
                 <div style={{ position: "relative" }}><Icone tipo={c.riscar ? "nao" : "sim"} /></div>
-                <div style={{ position: "relative", fontFamily: SANS, fontSize: 42, fontWeight: 500, color: c.riscar ? (risco > 0.5 ? t.apagado : t.texto) : t.texto, lineHeight: 1.25 }}>
+                <div style={{ position: "relative", fontFamily: SANS, fontSize: 42, fontWeight: 500, color: c.riscar ? (risco > 0.5 ? (sobreFoto ? t.suave : t.apagado) : t.texto) : t.texto, lineHeight: 1.25 }}>
                   {item}
                   {c.riscar && <span style={{ position: "absolute", left: -6, right: -6, top: "54%", height: 5, borderRadius: 3, background: DEGRADE, transform: `scaleX(${risco})`, transformOrigin: "left center" }} />}
                 </div>

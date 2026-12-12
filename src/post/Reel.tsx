@@ -6,7 +6,7 @@ import { entre, q } from "../comum/tempo";
 import { SEGURO } from "../comum/vertical";
 import type { Post } from "./tipos";
 import { ComTema } from "./tema";
-import { Fundo, Marca, Mundo } from "./pecas";
+import { Fundo, Marca, Mundo, SobreFoto } from "./pecas";
 import { linhaDoTempo, SAIDA } from "./tempos";
 import { Area, CenaQualquer, Final } from "./cenas";
 import { Artefatos } from "./artefatos";
@@ -62,9 +62,9 @@ export const Reel: React.FC<{ post: Post }> = ({ post }) => {
         {post.cenas.map((c, i) => (
           <Sequence key={i} from={q(lt.itens[i].ini)} durationInFrames={q(lt.itens[i].dur)}>
             <Camera dur={lt.itens[i].dur} entra={i === 0 ? { x: 0, y: 0, zoom: true } : mov(i)} sai={mov(i + 1)}>
-              {c.fundo && <Fundo src={c.fundo} dur={lt.itens[i].dur} foco={c.foco} />}
+              {c.fundo && <Fundo src={c.fundo} dur={lt.itens[i].dur} foco={c.foco} veu={c.veu} />}
               {c.artefatos && <Artefatos lista={c.artefatos} foto={false} topo={TOPO} altura={ALTURA} />}
-              <Area topo={TOPO} base={BASE}><CenaQualquer c={c} dur={lt.itens[i].dur} altura={ALTURA} /></Area>
+              <SobreFoto.Provider value={c.veu === "leve"}><Area topo={TOPO} base={c.composicao === "alto" ? BASE + 300 : BASE}><CenaQualquer c={c} dur={lt.itens[i].dur} altura={ALTURA} /></Area></SobreFoto.Provider>
             </Camera>
           </Sequence>
         ))}

@@ -1,0 +1,74 @@
+{
+  "id": "2027-01-05-voltou-das-ferias-whatsapp",
+  "publicar_em": "2027-01-05T19:30:00-03:00",
+  "formato": "reel",
+  "tema": "gelo",
+  "legenda": "Voltou das férias e o WhatsApp está cheio?\n\nMensagem do dia 28, do dia 30, do dia 2. Algumas já nem fazem sentido responder: a pessoa resolveu em outro lugar. Dá para descansar sem deixar a fila crescer.\n\nCom a Origem Digital, a Aurora, atendente de inteligência artificial, responde na hora quem chama e anota o que precisa de você, para a sua equipe retomar na volta.\n\nPeça seu diagnóstico gratuito: link na bio ou WhatsApp (11) 93929-9209.\n\n#pequenosnegocios #ferias #atendimentoaocliente #whatsappbusiness #saopaulo",
+  "musica": {
+    "clima": "animado"
+  },
+  "cenas": [
+    {
+      "tipo": "frase",
+      "etiqueta": "Volta das férias",
+      "texto": "Você descansou. *O WhatsApp não.*",
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_151617_4ca46197-68d3-4f9e-b94e-9cc6388522ff.mp4",
+      "veu": "leve",
+      "fala": "Volta das férias. Você descansou... o WhatsApp não."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Esperando *desde dezembro*",
+      "riscar": true,
+      "itens": [
+        "Pedido de orçamento",
+        "Dúvida sobre horário",
+        "Cliente querendo marcar"
+      ],
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_145808_84d0fc99-0c1b-404d-897f-f351152ddc5d.png",
+      "veu": "leve",
+      "fala": "Tem pedido de orçamento, dúvida de horário, cliente querendo marcar. Tudo esperando desde dezembro."
+    },
+    {
+      "tipo": "palavras",
+      "titulo": "Com a atendente de IA",
+      "palavras": [
+        "Responde.",
+        "Anota.",
+        "*Avisa.*"
+      ],
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_145808_98926362-186a-4d0a-8cbc-37d3ee16b32a.png",
+      "veu": "leve",
+      "fala": "Com a atendente de IA, cada um recebe resposta, o pedido fica anotado e a equipe é avisada."
+    },
+    {
+      "tipo": "comparar",
+      "esquerda": {
+        "titulo": "Sem atendente",
+        "itens": [
+          "Fila de mensagens velhas"
+        ]
+      },
+      "direita": {
+        "titulo": "Com a Aurora",
+        "itens": [
+          "Respondido e anotado"
+        ]
+      },
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_145812_884f0828-585a-4c17-8bee-a53f89794998.png",
+      "veu": "leve",
+      "fala": "Em vez de fila de mensagem velha, tudo respondido e anotado."
+    },
+    {
+      "tipo": "frase",
+      "texto": "Na próxima folga, *descanse de verdade.*",
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_145809_b92ee9e4-ecf9-4cac-843d-a0ef76a9af29.png",
+      "veu": "leve",
+      "fala": "Na próxima folga, descanse de verdade."
+    }
+  ],
+  "narracao": {
+    "audio": "narracoes/2027-01-05-voltou-das-ferias-whatsapp.wav"
+  },
+  "falaFinal": "Pede o seu diagnóstico gratuito. O link tá na bio."
+}

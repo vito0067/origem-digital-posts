@@ -1,0 +1,58 @@
+{
+  "id": "2026-12-24-vai-fechar-avise-antes",
+  "publicar_em": "2026-12-24T12:30:00-03:00",
+  "formato": "carrossel",
+  "tema": "noite",
+  "legenda": "Vai fechar no fim de ano? Avise antes de fechar.\n\nO cliente passa na porta, encontra fechado e não sabe quando você volta. Ou manda mensagem no dia 26 e fica sem resposta até janeiro.\n\nQuatro lugares resolvem isso: o WhatsApp, o Google, o site e o Instagram. Na Origem Digital, o site mostra o horário certo e a atendente de inteligência artificial avisa a data de volta para quem chamar.\n\nPeça seu diagnóstico gratuito: link na bio ou WhatsApp (11) 93929-9209.\n\n#pequenosnegocios #fimdeano #atendimentoaocliente #whatsappbusiness #saopaulo",
+  "cenas": [
+    {
+      "tipo": "frase",
+      "etiqueta": "Fim de ano",
+      "texto": "Vai fechar? *Avise antes.*",
+      "apoio": "4 lugares onde o cliente procura o seu horário.",
+      "fundo": "biblioteca/noite-cidade-janela.jpg"
+    },
+    {
+      "tipo": "objeto",
+      "objeto": "biblioteca/objetos/balao-conversa.png",
+      "etiqueta": "1 · WhatsApp",
+      "texto": "Ligue a *mensagem de ausência*",
+      "apoio": "Diga o dia em que você volta e por onde pedir urgência."
+    },
+    {
+      "tipo": "objeto",
+      "objeto": "biblioteca/objetos/lupa.png",
+      "etiqueta": "2 · Google",
+      "texto": "Marque o *horário especial*",
+      "apoio": "No Perfil da Empresa, para ninguém achar que está aberto."
+    },
+    {
+      "tipo": "site",
+      "etiqueta": "3 · Site",
+      "texto": "Um aviso *logo no começo*",
+      "paineis": [
+        "Fechado de 24 a 1º",
+        "Voltamos dia 2",
+        "Botão de WhatsApp"
+      ]
+    },
+    {
+      "tipo": "objeto",
+      "objeto": "biblioteca/objetos/calendario.png",
+      "etiqueta": "4 · Instagram",
+      "texto": "Fixe um post com *as datas*",
+      "apoio": "E repita nos stories na véspera."
+    },
+    {
+      "tipo": "lista",
+      "etiqueta": "Para salvar",
+      "titulo": "Avisou nos *4 lugares?*",
+      "itens": [
+        "Mensagem de ausência no WhatsApp",
+        "Horário especial no Google",
+        "Aviso no começo do site",
+        "Post fixado no Instagram"
+      ]
+    }
+  ]
+}

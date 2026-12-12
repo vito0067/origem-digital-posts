@@ -1,0 +1,64 @@
+{
+  "id": "2027-01-21-tres-motivos-resposta-demora",
+  "publicar_em": "2027-01-21T12:30:00-03:00",
+  "formato": "carrossel",
+  "tema": "noite",
+  "legenda": "Por que a resposta demora? 3 motivos comuns em pequenos negócios.\n\nQuase nunca é descaso. É um celular só para todo mundo, ninguém com a tarefa de olhar as mensagens e as mesmas perguntas tomando o tempo das conversas que precisam de atenção.\n\nA Origem Digital liga no seu WhatsApp uma atendente de inteligência artificial que responde o que se repete, 24 horas por dia, e deixa a equipe com o que precisa de gente.\n\nPeça seu diagnóstico gratuito: link na bio ou WhatsApp (11) 93929-9209.\n\n#atendimentoaocliente #whatsappbusiness #pequenosnegocios #dicasdenegocio #saopaulo",
+  "cenas": [
+    {
+      "tipo": "frase",
+      "etiqueta": "Atendimento",
+      "texto": "Por que a resposta *demora?*",
+      "apoio": "3 motivos comuns. Nenhum é preguiça.",
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_151125_53f83278-75e8-4ba7-9db2-03447767438b.png",
+      "veu": "leve"
+    },
+    {
+      "tipo": "frase",
+      "etiqueta": "Motivo 1",
+      "texto": "*Um celular* para todo mundo",
+      "apoio": "Quem está com ele está ocupado com outra coisa.",
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_151124_252c52fd-7c7b-41c0-899c-48e0dcbf092f.png",
+      "veu": "leve",
+      "composicao": "alto"
+    },
+    {
+      "tipo": "frase",
+      "etiqueta": "Motivo 2",
+      "texto": "Ninguém *é o responsável*",
+      "apoio": "Todo mundo olha quando dá, então ninguém olha na hora.",
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_151201_c720e308-03f6-415a-beb7-117cec5d068b.png",
+      "veu": "leve",
+      "composicao": "alto"
+    },
+    {
+      "tipo": "frase",
+      "etiqueta": "Motivo 3",
+      "texto": "As *mesmas perguntas* tomam o dia",
+      "apoio": "Horário, endereço e preço na frente de quem quer fechar.",
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_151204_0c1f314f-8d4a-49ab-a252-4965f2f8b97c.png",
+      "veu": "leve",
+      "composicao": "alto"
+    },
+    {
+      "tipo": "comparar",
+      "etiqueta": "O que muda",
+      "esquerda": {
+        "titulo": "Hoje",
+        "itens": [
+          "Responde quando sobra tempo",
+          "Pergunta repetida na frente"
+        ]
+      },
+      "direita": {
+        "titulo": "Com a Aurora",
+        "itens": [
+          "Resposta em segundos",
+          "Equipe no que precisa de gente"
+        ]
+      },
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_151204_959826f8-aaca-46a9-a4fc-bdf4019224f4.png",
+      "veu": "leve"
+    }
+  ]
+}

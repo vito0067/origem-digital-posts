@@ -1,0 +1,52 @@
+{
+  "id": "2027-01-17-chuveiro-queimou-domingo",
+  "publicar_em": "2027-01-17T19:00:00-03:00",
+  "formato": "reel",
+  "tema": "noite",
+  "legenda": "Domingo, nove da noite. O chuveiro queimou.\n\nA pessoa procura um eletricista, acha três e manda mensagem para os três. Quem responde primeiro, nem que seja para combinar a visita de amanhã, sai na frente.\n\nCom a Origem Digital, a Aurora, atendente de inteligência artificial, se apresenta, responde em segundos, anota o problema e o bairro e avisa você.\n\nPeça seu diagnóstico gratuito: link na bio ou WhatsApp (11) 93929-9209.\n\nA conversa do vídeo é um exemplo.\n\n#eletricista #prestadordeservico #atendimentoaocliente #whatsappbusiness #saopaulo",
+  "musica": {
+    "clima": "calmo"
+  },
+  "cenas": [
+    {
+      "tipo": "frase",
+      "etiqueta": "Domingo · 21h",
+      "texto": "O chuveiro *queimou.*",
+      "fundo": "biblioteca/noite-cidade-janela.mp4",
+      "artefatos": [
+        "biblioteca/objetos/raio.png"
+      ]
+    },
+    {
+      "tipo": "digitando",
+      "etiqueta": "Mensagem para 3 eletricistas",
+      "texto": "Boa noite! Meu chuveiro queimou. Consegue vir amanhã cedo?"
+    },
+    {
+      "tipo": "conversa",
+      "nome": "Eletricista Exemplo",
+      "mensagens": [
+        {
+          "de": "cliente",
+          "texto": "Boa noite! Meu chuveiro queimou. Consegue vir amanhã cedo?"
+        },
+        {
+          "de": "aurora",
+          "texto": "Boa noite! Sou a Aurora, atendente de IA. Anotei: chuveiro queimado, visita amanhã cedo. Me passa o bairro? Já aviso o eletricista."
+        }
+      ]
+    },
+    {
+      "tipo": "numero",
+      "valor": 24,
+      "de": 24,
+      "sufixo": "h",
+      "texto": "por dia, até *no domingo.*"
+    },
+    {
+      "tipo": "frase",
+      "texto": "Três receberam a mensagem. *Um respondeu.*",
+      "fundo": "biblioteca/noite-maos-celular.mp4"
+    }
+  ]
+}

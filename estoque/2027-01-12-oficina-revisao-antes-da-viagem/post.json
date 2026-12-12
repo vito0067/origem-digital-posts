@@ -1,0 +1,62 @@
+{
+  "id": "2027-01-12-oficina-revisao-antes-da-viagem",
+  "publicar_em": "2027-01-12T19:30:00-03:00",
+  "formato": "reel",
+  "tema": "gelo",
+  "legenda": "Férias de janeiro: muita gente lembra da revisão na véspera da viagem.\n\nO mecânico está embaixo de um carro, com a mão suja, e o celular toca de novo com a mesma pergunta: dá para revisar antes de sexta?\n\nCom a Origem Digital, a Aurora, atendente de inteligência artificial, se apresenta, responde em segundos, anota o carro e o prazo e passa para a oficina confirmar.\n\nPeça seu diagnóstico gratuito: link na bio ou WhatsApp (11) 93929-9209.\n\nA conversa do vídeo é um exemplo.\n\n#oficinamecanica #revisao #atendimentoaocliente #whatsappbusiness #saopaulo",
+  "musica": {
+    "clima": "animado"
+  },
+  "cenas": [
+    {
+      "tipo": "frase",
+      "etiqueta": "Oficina · janeiro",
+      "texto": "Mão na graxa. *Celular tocando.*",
+      "fundo": "biblioteca/dia-oficina.jpg",
+      "artefatos": [
+        "biblioteca/objetos/relogio.png"
+      ]
+    },
+    {
+      "tipo": "digitando",
+      "etiqueta": "Mensagem nova",
+      "texto": "Bom dia! Dá para fazer a revisão antes de sexta? Vou viajar."
+    },
+    {
+      "tipo": "conversa",
+      "nome": "Oficina Exemplo",
+      "mensagens": [
+        {
+          "de": "cliente",
+          "texto": "Bom dia! Dá para fazer a revisão antes de sexta? Vou viajar."
+        },
+        {
+          "de": "aurora",
+          "texto": "Bom dia! Sou a Aurora, atendente de IA da oficina. Me diz o modelo e o ano do carro? Passo para a equipe confirmar o dia."
+        }
+      ]
+    },
+    {
+      "tipo": "comparar",
+      "esquerda": {
+        "titulo": "Sem resposta",
+        "itens": [
+          "Cliente liga para outra"
+        ]
+      },
+      "direita": {
+        "titulo": "Com a Aurora",
+        "itens": [
+          "Pedido anotado na hora"
+        ]
+      }
+    },
+    {
+      "tipo": "frase",
+      "texto": "Você termina o serviço. *Ela responde.*",
+      "artefatos": [
+        "biblioteca/objetos/balao-conversa.png"
+      ]
+    }
+  ]
+}

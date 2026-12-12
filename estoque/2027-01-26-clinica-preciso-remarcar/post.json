@@ -1,0 +1,57 @@
+{
+  "id": "2027-01-26-clinica-preciso-remarcar",
+  "publicar_em": "2027-01-26T19:30:00-03:00",
+  "formato": "reel",
+  "tema": "gelo",
+  "legenda": "\"Preciso remarcar.\" A mensagem que chega fora de hora.\n\nO paciente lembra às onze da noite que não vai conseguir ir amanhã. Se ninguém vê, o horário fica vazio e outro paciente que queria a vaga fica sem saber.\n\nNo Agente Avançado da Origem Digital (atendente com agendamento), a Aurora, atendente de inteligência artificial, se apresenta, mostra os horários livres e remarca na própria conversa.\n\nPeça seu diagnóstico gratuito: link na bio ou WhatsApp (11) 93929-9209.\n\nA conversa do vídeo é um exemplo.\n\n#clinica #consultorio #agendamento #atendimentoaocliente #saopaulo",
+  "musica": {
+    "clima": "calmo"
+  },
+  "cenas": [
+    {
+      "tipo": "frase",
+      "etiqueta": "Clínica · 23h",
+      "texto": "\"Preciso *remarcar.*\"",
+      "fundo": "biblioteca/dia-clinica-recepcao.mp4",
+      "artefatos": [
+        "biblioteca/objetos/calendario.png"
+      ]
+    },
+    {
+      "tipo": "digitando",
+      "etiqueta": "Mensagem nova",
+      "texto": "Boa noite! Não vou conseguir ir amanhã às 9h. Dá para remarcar?"
+    },
+    {
+      "tipo": "conversa",
+      "nome": "Clínica Exemplo",
+      "mensagens": [
+        {
+          "de": "cliente",
+          "texto": "Não consigo ir amanhã. Dá para remarcar?"
+        },
+        {
+          "de": "aurora",
+          "texto": "Oi! Sou a Aurora, atendente de IA da clínica. Tenho quinta às 9h ou sexta às 14h."
+        },
+        {
+          "de": "cliente",
+          "texto": "Sexta às 14h."
+        },
+        {
+          "de": "aurora",
+          "texto": "Pronto! Remarquei para sexta às 14h."
+        }
+      ]
+    },
+    {
+      "tipo": "objeto",
+      "objeto": "biblioteca/objetos/relogio.png",
+      "texto": "O horário de amanhã *fica livre de novo.*"
+    },
+    {
+      "tipo": "frase",
+      "texto": "Agenda que se ajusta *na conversa.*"
+    }
+  ]
+}

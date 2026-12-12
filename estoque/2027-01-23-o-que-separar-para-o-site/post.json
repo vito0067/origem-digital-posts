@@ -1,0 +1,50 @@
+{
+  "id": "2027-01-23-o-que-separar-para-o-site",
+  "publicar_em": "2027-01-23T10:30:00-03:00",
+  "formato": "carrossel",
+  "tema": "gelo",
+  "legenda": "O que você precisa separar para ter o seu site? Menos do que parece.\n\nMuita gente adia o site achando que precisa de texto pronto, foto profissional e uma semana livre. Na prática são quatro coisas que você já tem no celular ou na cabeça.\n\nCom o material em mãos, a Origem Digital entrega a primeira versão em até 15 dias úteis e ajusta com você.\n\nPeça seu diagnóstico gratuito: link na bio ou WhatsApp (11) 93929-9209.\n\n#sitesprofissionais #pequenosnegocios #marketingdigital #empreendedorismo #saopaulo",
+  "cenas": [
+    {
+      "tipo": "frase",
+      "etiqueta": "Antes de começar",
+      "texto": "O que separar para *o seu site*",
+      "apoio": "4 coisas. Você provavelmente já tem todas.",
+      "fundo": "biblioteca/dia-mesa-trabalho.jpg"
+    },
+    {
+      "tipo": "lista",
+      "etiqueta": "Material",
+      "titulo": "As *4 coisas*",
+      "itens": [
+        "Sua marca (logo, se tiver)",
+        "Fotos do lugar e do trabalho",
+        "Lista dos serviços",
+        "Perguntas que mais chegam"
+      ]
+    },
+    {
+      "tipo": "objeto",
+      "objeto": "biblioteca/objetos/balao-conversa.png",
+      "etiqueta": "A mais importante",
+      "texto": "As *perguntas que mais chegam*",
+      "apoio": "Elas viram o texto do site e as respostas da atendente."
+    },
+    {
+      "tipo": "site",
+      "etiqueta": "O que vira",
+      "texto": "Um site *com a sua cara*",
+      "paineis": [
+        "Seus serviços",
+        "Suas fotos",
+        "Seu WhatsApp"
+      ]
+    },
+    {
+      "tipo": "frase",
+      "etiqueta": "Prazo",
+      "texto": "Primeira versão em até *15 dias úteis*",
+      "apoio": "Contados depois do sinal pago e do material completo."
+    }
+  ]
+}

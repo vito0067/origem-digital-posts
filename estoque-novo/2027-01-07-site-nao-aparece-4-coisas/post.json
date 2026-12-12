@@ -1,0 +1,69 @@
+{
+  "id": "2027-01-07-site-nao-aparece-4-coisas",
+  "publicar_em": "2027-01-07T12:30:00-03:00",
+  "formato": "carrossel",
+  "tema": "noite",
+  "legenda": "Seu site não aparece no Google? Confira estas 4 coisas.\n\nNinguém controla a posição no Google, mas dá para não atrapalhar: ter o Perfil da Empresa preenchido, escrever no site o serviço e o bairro, abrir bem no celular e manter endereço e horário iguais em todo lugar.\n\nOs sites da Origem Digital já saem pensados para o celular, com o que você faz, onde fica e botão de WhatsApp.\n\nPeça seu diagnóstico gratuito: link na bio ou WhatsApp (11) 93929-9209.\n\n#google #sitesprofissionais #pequenosnegocios #marketingdigital #saopaulo",
+  "cenas": [
+    {
+      "tipo": "frase",
+      "etiqueta": "Site e Google",
+      "texto": "Seu site *não aparece?*",
+      "apoio": "4 coisas para conferir antes de desistir dele.",
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_150706_a89f1f13-4ef6-4e70-b09d-42adeaeb96b2.png",
+      "veu": "leve"
+    },
+    {
+      "tipo": "frase",
+      "etiqueta": "1 · Perfil da Empresa",
+      "texto": "Tem perfil *no Google?*",
+      "apoio": "É grátis e é ele que aparece no mapa.",
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_150706_afb529d1-44e8-44d7-b715-1723f40c9f1c.png",
+      "veu": "leve",
+      "composicao": "alto"
+    },
+    {
+      "tipo": "site",
+      "etiqueta": "2 · Texto do site",
+      "texto": "Diz *o que faz e onde?*",
+      "paineis": [
+        "Serviço com nome",
+        "Bairro e cidade",
+        "Horário"
+      ],
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_150741_c62b009c-7cb5-46e8-b0c2-347b4c073d20.png",
+      "veu": "leve"
+    },
+    {
+      "tipo": "frase",
+      "etiqueta": "3 · Celular",
+      "texto": "Abre bem *no celular?*",
+      "apoio": "Quem procura um negócio perto costuma estar com o telefone na mão.",
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_150741_1a3191ee-e082-4c8d-a5f3-15ab07546657.png",
+      "veu": "leve",
+      "composicao": "alto"
+    },
+    {
+      "tipo": "frase",
+      "etiqueta": "4 · Dados iguais",
+      "texto": "Endereço igual *em todo lugar?*",
+      "apoio": "Site, Google e Instagram com o mesmo endereço e telefone.",
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_150740_97057844-04f1-4f3d-85b8-dd6874b86924.png",
+      "veu": "leve",
+      "composicao": "alto"
+    },
+    {
+      "tipo": "lista",
+      "etiqueta": "Para salvar",
+      "titulo": "Os *4 itens*",
+      "itens": [
+        "Perfil da Empresa preenchido",
+        "Serviço e bairro no texto",
+        "Bom no celular",
+        "Mesmos dados em todo lugar"
+      ],
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_150741_e40ea853-9c38-4ae5-b697-238ad97b6529.png",
+      "veu": "leve"
+    }
+  ]
+}

@@ -1,0 +1,176 @@
+// Plano do estilo novo (12/12/2026): uma foto por cena, vídeo curto na abertura dos Reels, falas da voz paulistana.
+const BASE = " Real place in São Paulo, Brazil. No text, no letters, no logos, no faces looking at camera.";
+export const FOTO = (s) => `Candid documentary photo shot on 35mm film: ${s}. Natural light, visible film grain, imperfect framing, lived-in real place, warm tones.${BASE}`;
+export const NOITE = (s) => `Candid night photo shot on 35mm film: ${s}. Low warm tungsten and street light, deep shadows, film grain, imperfect framing, moody and real.${BASE}`;
+export const FLASH = (s) => `Amateur smartphone photo with hard direct flash: ${s}. Strong shadows, slightly overexposed highlights, real textures, casual framing.${BASE}`;
+export const CLARO = (cor, s) => `Bold editorial still life for a magazine: ${s}, placed in the lower half of the frame, on a pale ${cor} seamless paper background. Studio softbox light, crisp soft shadow, tactile paper texture, minimal, the whole upper half is clean empty background. No text, no letters, no logos.`;
+export const ESCURO = (cor, s) => `Bold editorial still life for a magazine: ${s}, placed in the lower half of the frame, on a deep ${cor} seamless paper background. Dramatic single softbox light, crisp shadow, tactile paper texture, minimal, the whole upper half is clean dark empty background. No text, no letters, no logos.`;
+const FIM = "Pede o seu diagnóstico gratuito. O link tá na bio.";
+
+export const PLANO = {
+  "2026-12-24-vai-fechar-avise-antes": { fotos: [
+    NOITE("a small neighborhood shop at night with its metal roll-down door half closed, Christmas string lights in the window, empty sidewalk"),
+    ESCURO("midnight blue", "a vintage brass reception desk bell next to a small orange paper speech bubble"),
+    ESCURO("plum purple", "an old analog wall clock with a tiny red Christmas bow on top"),
+    NOITE("a laptop open on a shop counter at night, its screen glow lighting a cash register and a Christmas ornament"),
+    ESCURO("forest green", "a red push pin holding a small blank paper calendar page"),
+    NOITE("a shop owner's hands locking a glass door with a bunch of keys at night, warm street light reflections") ] },
+  "2026-12-26-atendente-ia-faz-e-nao-faz": { fotos: [
+    CLARO("mint green", "a small vintage tin robot toy standing next to an orange paper speech bubble"),
+    FOTO("a receptionist's hands typing on a smartphone at a bright small clinic reception desk with plants, morning light"),
+    FOTO("a white doctor's coat hanging on a door hook in a bright small clinic office, a stethoscope on the desk"),
+    FLASH("a pharmacy paper bag, a glass of water and a smartphone on a home kitchen table at night"),
+    FOTO("a small bright clinic waiting room, two empty chairs, a water dispenser and a plant") ] },
+  "2026-12-27-recesso-cliente-nao-sabe": {
+    video: { foto: NOITE("an empty small office at night during the holiday recess, a smartphone on the desk lighting up with a notification, a small cardboard Christmas decoration, city lights through the window"), mov: "The smartphone screen lights up and gently vibrates on the desk, slow push-in toward it, city lights twinkle outside. Realistic, subtle motion, no cuts." },
+    fotos: [null,
+      FLASH("a person's hand holding a smartphone on a sofa at night, TV glow in the background, typing a message"),
+      NOITE("a Brazilian beach at dusk, a beach chair and a smartphone face down on a colorful towel, holiday mood"),
+      ESCURO("navy blue", "an open spiral notebook with a pencil and a yellow sticky note"),
+      NOITE("a hammock on a small apartment balcony at night with warm string lights, a plant, relaxed holiday mood") ],
+    falas: ["Vinte e sete de dezembro. Você tá de recesso... mas o cliente não sabe.", "Aí ele manda mensagem querendo orçamento pra janeiro.", "Com a Aurora, ele tem resposta na hora. Ela avisa que a equipe volta dia quatro e já anota o pedido.", "Na volta, o pedido tá lá, anotadinho.", "Descansar não é sumir.", FIM] },
+  "2026-12-29-janeiro-procura-no-google": {
+    video: { foto: FOTO("a young woman seen from behind sitting on a São Paulo city bus holding her smartphone, morning sunlight through the window"), mov: "The bus moves, sunlight and shadows slide across her, slight natural sway, handheld feel. Realistic, no cuts." },
+    fotos: [null,
+      FLASH("close-up of two hands holding a smartphone in a busy café, thumb scrolling, coffee cup on the table"),
+      FOTO("a modern small aesthetic clinic reception, bright and clean, a plant, soft daylight"),
+      FOTO("a person on a sidewalk seen from behind, looking at the phone in front of a closed shop with a faded awning"),
+      CLARO("butter yellow", "small wooden blocks forming a staircase with a tiny paper flag on the top step") ],
+    falas: ["Janeiro chegou. E o cliente novo procura onde? No Google.", "Ele digita: clínica de estética perto de mim.", "O que ele quer achar é um site que responde rápido.", "Sem site, falta endereço fácil, falta horário, falta um jeito de chamar.", "E a primeira versão fica pronta em até quinze dias úteis.", FIM] },
+  "2026-12-31-tres-arrumacoes-antes-de-2027": { fotos: [
+    ESCURO("midnight blue", "a single gold party popper and a few scattered gold confetti pieces"),
+    ESCURO("plum purple", "a small vintage desk clock and a magnifying glass"),
+    ESCURO("deep teal", "a stack of white index cards tied with a thin gold ribbon"),
+    NOITE("two people's hands (no faces) passing a smartphone to each other across a shop counter at night"),
+    ESCURO("deep burgundy", "a paper checklist clipboard with a pencil, three empty checkboxes, no writing"),
+    NOITE("New Year's Eve fireworks seen from a São Paulo apartment window, a smartphone glowing on the windowsill") ] },
+  "2027-01-02-whatsapp-baguncado-4-arrumacoes": { fotos: [
+    FLASH("a messy shop counter covered in sticky notes, receipts, a tangled charger cable and a smartphone, overhead view"),
+    CLARO("peach", "colorful paper price tags and tag labels tied with string"),
+    CLARO("pale lilac", "a small stack of folded paper speech bubbles in different colors"),
+    CLARO("mint green", "a hand-painted ceramic welcome doormat in miniature next to a paper speech bubble"),
+    CLARO("butter yellow", "a small shop storefront miniature model made of paper"),
+    FOTO("a tidy small shop counter in the morning, a smartphone neatly next to a notebook and a pen, plants") ] },
+  "2027-01-03-primeira-segunda-do-ano": {
+    video: { foto: NOITE("a cozy living room on a Sunday night, a person seen from behind on the sofa, a smartphone lighting up on the coffee table next to a glass of water and a fruit bowl"), mov: "The smartphone on the table lights up, the person slowly turns their head toward it, slow push-in. Realistic, subtle, no cuts." },
+    fotos: [null,
+      FLASH("a hand holding a smartphone in bed at night, a nutrition notebook and an apple on the nightstand"),
+      NOITE("a small nutritionist clinic reception at night, closed, lights off except a desk lamp, a scale and a plant"),
+      ESCURO("midnight blue", "an old analog alarm clock showing late night, with a small green apple next to it"),
+      NOITE("running shoes and a water bottle by an apartment door at night, ready for Monday morning") ],
+    falas: ["Domingo, três de janeiro. Amanhã é a primeira segunda do ano.", "Dez da noite, chega mensagem: alguém querendo marcar consulta com a nutricionista.", "A Aurora responde na hora, anota o pedido e a recepção confirma de manhã.", "Ela atende vinte e quatro horas por dia, até no domingo.", "A vontade de começar não espera a segunda.", FIM] },
+  "2027-01-05-voltou-das-ferias-whatsapp": {
+    video: { foto: FOTO("a small shop owner seen from behind coming back from vacation, opening the shop door in the morning, a suitcase next to them, sunlight"), mov: "The person pushes the door open and steps in, morning light spills inside, gentle handheld follow. Realistic, no cuts." },
+    fotos: [null,
+      FLASH("a smartphone on a shop counter with a huge stack of unread notifications glow, surrounded by unopened mail envelopes"),
+      FOTO("a relaxed shop owner's hands holding a coffee cup at the counter while a smartphone rests beside, morning light"),
+      FOTO("a busy small shop in the morning, a customer browsing, the owner in the background, natural light"),
+      CLARO("sky blue", "a pair of sunglasses and a small paper airplane") ],
+    falas: ["Volta das férias. Você descansou... o WhatsApp não.", "Tem pedido de orçamento, dúvida de horário, cliente querendo marcar. Tudo esperando desde dezembro.", "Com a atendente de IA, cada um recebe resposta, o pedido fica anotado e a equipe é avisada.", "Em vez de fila de mensagem velha, tudo respondido e anotado.", "Na próxima folga, descanse de verdade.", FIM] },
+  "2027-01-07-site-nao-aparece-4-coisas": { fotos: [
+    NOITE("a person at a desk at night seen from behind, looking at a laptop screen glow, a small lamp and a coffee mug"),
+    ESCURO("deep teal", "a small paper map pin and a folded paper street map"),
+    NOITE("a laptop on a wooden table at night with a notebook, pen and a cup of tea, screen glow"),
+    ESCURO("plum purple", "a smartphone lying on its side next to a small ruler"),
+    ESCURO("midnight blue", "three identical small paper house shapes in a row"),
+    NOITE("a quiet street of small shops at night in São Paulo, lit signs blurred, a person walking with a phone") ] },
+  "2027-01-09-agenda-no-caderno-ou-na-conversa": { fotos: [
+    CLARO("pale pink", "a paper appointment book open with a pencil and a small sand hourglass"),
+    FLASH("a messy paper appointment notebook full of crossed-out entries next to a ringing smartphone on a studio counter"),
+    FOTO("a small pilates studio in the morning, empty reformer machine, plants, soft daylight"),
+    FOTO("a studio owner's hands writing in an agenda while a tablet sits on the counter, morning light"),
+    CLARO("butter yellow", "an old paper notebook on the left and a smartphone on the right, side by side") ] },
+  "2027-01-10-petshop-ferias-hospedagem": {
+    video: { foto: NOITE("a small neighborhood pet shop at night, closed, a happy dog sleeping in a cozy dog bed by the window, warm lamp light"), mov: "The dog breathes slowly and wags its tail softly while sleeping, a smartphone on the counter lights up, slow push-in. Realistic, no cuts." },
+    fotos: [null,
+      FLASH("a person's hand holding a smartphone at night next to a packed suitcase and a dog leash on the floor"),
+      NOITE("a dog looking out the window of an apartment at night, city lights, a suitcase by the door"),
+      NOITE("a pet shop counter at night with a bag of dog food, a leash and a smartphone glowing"),
+      ESCURO("deep green", "a red dog collar with a small golden tag and a dog biscuit") ],
+    falas: ["O tutor vai viajar. E o pet?", "Nove e meia da noite: alguém querendo hospedagem pro cachorro de quinze a vinte de janeiro.", "A Aurora responde, anota as datas e a equipe confirma a vaga de manhã.", "A loja tá fechada, mas o atendimento não.", "Loja fechada. Pedido anotado.", FIM] },
+  "2027-01-12-oficina-revisao-antes-da-viagem": {
+    video: { foto: FOTO("a small car repair garage in São Paulo, a mechanic seen from behind working under the open hood of a car, a smartphone ringing on a toolbox"), mov: "The mechanic keeps working with a wrench, the smartphone on the toolbox lights up and vibrates, gentle handheld push-in. Realistic, no cuts." },
+    fotos: [null,
+      FLASH("a greasy hand next to a smartphone on a toolbox full of wrenches"),
+      FOTO("a family car packed with luggage on the roof parked in front of a small garage, sunny day"),
+      FOTO("an empty car repair bay with the door half open, a customer walking away down the street"),
+      CLARO("pale sky blue", "a shiny chrome wrench crossed with a small paper speech bubble") ],
+    falas: ["Mão na graxa... e o celular tocando.", "Bom dia, dá pra fazer a revisão antes de sexta? Vou viajar.", "A Aurora responde, pede o modelo e o ano do carro e anota tudo pra você.", "Sem resposta, o cliente liga pra outra oficina. Com a Aurora, o pedido fica anotado na hora.", "Você termina o serviço. Ela responde.", FIM] },
+  "2027-01-14-ia-nao-e-digite-1": { fotos: [
+    NOITE("an old corded office telephone on a desk at night, under a single lamp"),
+    ESCURO("deep burgundy", "a vintage telephone keypad button panel with number buttons"),
+    ESCURO("midnight blue", "two orange paper speech bubbles overlapping"),
+    ESCURO("deep teal", "a small open address book and a fountain pen"),
+    ESCURO("plum purple", "a small brass service bell next to a paper speech bubble"),
+    NOITE("a gift shop at night, wrapped presents on the counter, a smartphone glowing") ] },
+  "2027-01-16-so-instagram-basta": { fotos: [
+    CLARO("peach", "a vintage instant camera next to a small paper house"),
+    FOTO("a person on the street seen from behind searching on a smartphone, small shops in the background, daylight"),
+    FOTO("a laptop open on a bright café table with a cappuccino and a notebook"),
+    CLARO("mint green", "a small brass house key on a red string"),
+    CLARO("butter yellow", "a smartphone and a small paper house standing side by side") ] },
+  "2027-01-17-chuveiro-queimou-domingo": {
+    video: { foto: NOITE("a small bathroom at night, steam fading, an electric shower head on the wall, a towel hanging, a dim light flickering"), mov: "The dim light flickers once and goes out softly, wisps of steam drift, slow push-in toward the shower head. Realistic, no cuts." },
+    fotos: [null,
+      FLASH("a hand holding a smartphone in a dark hallway at night, wet hair visible, a towel on the shoulder"),
+      NOITE("an electrician's toolbox and a coil of wire by an apartment door at night"),
+      ESCURO("midnight blue", "an old analog alarm clock and a small lightning bolt shape cut from yellow paper"),
+      NOITE("three smartphones on a table at night, only one of them lit up with a message") ],
+    falas: ["Domingo, nove da noite. O chuveiro queimou.", "A pessoa manda mensagem pra três eletricistas: consegue vir amanhã cedo?", "A Aurora responde na hora e anota: chuveiro queimado, visita amanhã cedo.", "Ela atende vinte e quatro horas por dia, até no domingo.", "Três receberam a mensagem. Um respondeu.", FIM] },
+  "2027-01-19-quando-a-ia-nao-sabe": {
+    video: { foto: FOTO("a small bright clinic reception in São Paulo, a receptionist seen from behind answering the phone, plants, daylight"), mov: "The receptionist picks up a ringing phone and turns slightly, soft daylight, gentle handheld push-in. Realistic, no cuts." },
+    fotos: [null,
+      FLASH("a health insurance card next to a smartphone and a medical exam request paper, on a kitchen table"),
+      CLARO("pale lilac", "a small brass question mark sculpture"),
+      FOTO("a receptionist's hand passing a smartphone to a doctor in a white coat, bright clinic hallway"),
+      CLARO("mint green", "a paper speech bubble and a small brass service bell side by side") ],
+    falas: ["E quando a IA não sabe a resposta?", "Meu convênio cobre esse exame? Isso a Aurora não confirma: ela avisa a recepção, que responde em seguida.", "Ela não inventa resposta, não finge que é gente e não deixa ninguém sem retorno.", "Ela avisa, anota e encaminha.", "Resposta certa... ou uma pessoa.", FIM] },
+  "2027-01-21-tres-motivos-resposta-demora": { fotos: [
+    NOITE("a single smartphone on a busy shop counter with several hands reaching for it"),
+    ESCURO("deep teal", "one single old smartphone surrounded by many small paper speech bubbles"),
+    ESCURO("midnight blue", "an empty office chair miniature with a small question mark"),
+    ESCURO("plum purple", "a stack of identical orange paper speech bubbles"),
+    NOITE("a small shop at night after closing, the owner seen from behind relaxed, a smartphone quiet on the counter") ] },
+  "2027-01-23-o-que-separar-para-o-site": { fotos: [
+    CLARO("butter yellow", "a neat flat lay of a printed logo card, a few printed photos, a pen and a notebook"),
+    FOTO("a small business owner's hands sorting printed photos of their shop on a wooden table"),
+    CLARO("peach", "a small stack of paper speech bubbles with a pencil on top"),
+    FOTO("a laptop open in a bright small shop showing a colorful page, plants, daylight"),
+    CLARO("mint green", "a paper calendar page with a small red pushpin") ] },
+  "2027-01-24-loja-volta-as-aulas": {
+    video: { foto: NOITE("a small neighborhood school uniform and stationery shop at night, closed, backpacks and notebooks on shelves, a smartphone lighting up on the counter"), mov: "The smartphone lights up, a backpack strap sways slightly, slow push-in along the shelves. Realistic, no cuts." },
+    fotos: [null,
+      FLASH("a mother's hand holding a smartphone at night next to a school supply list and a kid's backpack"),
+      NOITE("folded school uniforms in plastic bags on a shop shelf at night"),
+      NOITE("a parent seen from behind walking past a closed shop at night holding a kid's hand"),
+      ESCURO("deep navy", "a yellow pencil, a small notebook and a red apple") ],
+    falas: ["As aulas voltam... e a lista também.", "Nove da noite: tem o uniforme da escola no tamanho dez?", "A Aurora responde, anota o tamanho e a equipe confere o estoque de manhã.", "Sem resposta, ela passa em outra loja. Com a Aurora, o pedido fica anotado à noite.", "De manhã, a equipe só confirma.", FIM] },
+  "2027-01-26-clinica-preciso-remarcar": {
+    video: { foto: FOTO("a person in bed late at night seen from behind, the soft glow of a smartphone in their hand, a small lamp on, an appointment card on the nightstand"), mov: "The person types on the phone, the lamp light stays warm, gentle slow push-in. Realistic, no cuts." },
+    fotos: [null,
+      FLASH("an appointment reminder card and a smartphone on a nightstand at night"),
+      FOTO("a bright small clinic office with an empty patient chair in the morning"),
+      CLARO("pale lilac", "a vintage alarm clock and a small paper calendar page"),
+      FOTO("a clinic receptionist's hands next to an open agenda and a tablet, morning light") ],
+    falas: ["Onze da noite: preciso remarcar.", "Não vou conseguir ir amanhã às nove. Dá pra remarcar?", "A Aurora oferece quinta às nove ou sexta às catorze, e já marca o horário escolhido.", "E o horário de amanhã fica livre de novo.", "Agenda que se ajusta na conversa.", FIM] },
+  "2027-01-28-como-responder-quanto-custa": { fotos: [
+    ESCURO("deep burgundy", "a vintage price tag on a string next to an orange paper speech bubble"),
+    ESCURO("midnight blue", "an ice cube melting on a small paper speech bubble"),
+    ESCURO("deep teal", "three wooden blocks of increasing size forming steps"),
+    NOITE("a small pilates studio at night, a reformer machine under warm light, a smartphone on a bench"),
+    ESCURO("plum purple", "a golden question mark shape cut from paper") ] },
+  "2027-01-30-janeiro-acabou-3-perguntas": { fotos: [
+    CLARO("butter yellow", "a paper desk calendar flipped to an empty page with a pencil"),
+    CLARO("peach", "a smartphone lying face down with a few paper speech bubbles around it"),
+    CLARO("mint green", "a pile of identical small paper speech bubbles"),
+    CLARO("pale lilac", "an old analog alarm clock and a crescent moon shape cut from paper"),
+    FOTO("a small business owner's hands with a coffee and a notebook reviewing the month at a sunny table") ] },
+  "2027-01-31-fevereiro-comeca-amanha": {
+    video: { foto: NOITE("a quiet São Paulo street at night on a Sunday, small shops closed, a smartphone glowing on a café table outside"), mov: "Slow push-in toward the glowing smartphone, a car passes in the background with light streaks. Realistic, no cuts." },
+    fotos: [null,
+      FLASH("a hand holding a smartphone at night on a sofa, a calendar on the wall"),
+      NOITE("a small shop at night with lights on inside, closed sign hanging, a smartphone glowing on the counter"),
+      ESCURO("midnight blue", "an analog clock with a small paper speech bubble"),
+      NOITE("the first light of dawn over São Paulo seen from a window, a smartphone on the sill") ],
+    falas: ["Domingo, trinta e um de janeiro. Fevereiro começa amanhã. E quem responde hoje?", "Boa noite! Vocês atendem amanhã? A Aurora já responde: sim, a partir das oito.", "A qualquer hora, ela responde, explica e encaminha.", "Vinte e quatro horas por dia, o mês inteiro.", "O cliente chamou. Já foi respondido.", FIM] },
+};

@@ -1,0 +1,56 @@
+{
+  "id": "2027-01-31-fevereiro-comeca-amanha",
+  "publicar_em": "2027-01-31T19:00:00-03:00",
+  "formato": "reel",
+  "tema": "noite",
+  "legenda": "Fevereiro começa amanhã. Quem responde o seu WhatsApp hoje à noite?\n\nÚltimo domingo de janeiro. Alguém decide resolver o que ficou para depois o mês inteiro e manda mensagem agora, enquanto lembra. Amanhã cedo ele já vai estar com a cabeça em outra coisa.\n\nCom a Origem Digital, a Aurora, atendente de inteligência artificial, se apresenta, responde em segundos, 24 horas por dia, e passa para a sua equipe o que precisa de uma pessoa.\n\nPeça seu diagnóstico gratuito: link na bio ou WhatsApp (11) 93929-9209.\n\nA conversa do vídeo é um exemplo.\n\n#pequenosnegocios #atendimentoaocliente #whatsappbusiness #inteligenciaartificial #saopaulo",
+  "musica": {
+    "clima": "calmo"
+  },
+  "cenas": [
+    {
+      "tipo": "frase",
+      "etiqueta": "Domingo · 31 de janeiro",
+      "texto": "Fevereiro começa amanhã. *Quem responde hoje?*",
+      "fundo": "biblioteca/noite-clinica-cidade.mp4",
+      "artefatos": [
+        "biblioteca/objetos/lua.png"
+      ]
+    },
+    {
+      "tipo": "conversa",
+      "nome": "Seu negócio",
+      "mensagens": [
+        {
+          "de": "cliente",
+          "texto": "Boa noite! Vocês atendem amanhã? Quero resolver isso logo."
+        },
+        {
+          "de": "aurora",
+          "texto": "Boa noite! Sou a Aurora, atendente de IA. Atendemos sim, a partir das 8h. Me conta o que você precisa? Já deixo anotado."
+        }
+      ]
+    },
+    {
+      "tipo": "palavras",
+      "titulo": "A qualquer hora",
+      "palavras": [
+        "Responde.",
+        "Explica.",
+        "*Encaminha.*"
+      ]
+    },
+    {
+      "tipo": "numero",
+      "valor": 24,
+      "de": 24,
+      "sufixo": "h",
+      "texto": "por dia, *o mês inteiro.*"
+    },
+    {
+      "tipo": "frase",
+      "texto": "O cliente chamou. *Já foi respondido.*",
+      "fundo": "biblioteca/noite-maos-celular.mp4"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "2027-01-07-site-nao-aparece-4-coisas",
+  "publicar_em": "2027-01-07T12:30:00-03:00",
+  "formato": "carrossel",
+  "tema": "noite",
+  "legenda": "Seu site não aparece no Google? Confira estas 4 coisas.\n\nNinguém controla a posição no Google, mas dá para não atrapalhar: ter o Perfil da Empresa preenchido, escrever no site o serviço e o bairro, abrir bem no celular e manter endereço e horário iguais em todo lugar.\n\nOs sites da Origem Digital já saem pensados para o celular, com o que você faz, onde fica e botão de WhatsApp.\n\nPeça seu diagnóstico gratuito: link na bio ou WhatsApp (11) 93929-9209.\n\n#google #sitesprofissionais #pequenosnegocios #marketingdigital #saopaulo",
+  "cenas": [
+    {
+      "tipo": "frase",
+      "etiqueta": "Site e Google",
+      "texto": "Seu site *não aparece?*",
+      "apoio": "4 coisas para conferir antes de desistir dele.",
+      "fundo": "biblioteca/noite-abstrato-vidro.jpg"
+    },
+    {
+      "tipo": "objeto",
+      "objeto": "biblioteca/objetos/lupa.png",
+      "etiqueta": "1 · Perfil da Empresa",
+      "texto": "Tem perfil *no Google?*",
+      "apoio": "É grátis e é ele que aparece no mapa."
+    },
+    {
+      "tipo": "site",
+      "etiqueta": "2 · Texto do site",
+      "texto": "Diz *o que faz e onde?*",
+      "paineis": [
+        "Serviço com nome",
+        "Bairro e cidade",
+        "Horário"
+      ]
+    },
+    {
+      "tipo": "objeto",
+      "objeto": "biblioteca/objetos/celular.png",
+      "etiqueta": "3 · Celular",
+      "texto": "Abre bem *no celular?*",
+      "apoio": "Quem procura um negócio perto costuma estar com o telefone na mão."
+    },
+    {
+      "tipo": "objeto",
+      "objeto": "biblioteca/objetos/escudo.png",
+      "etiqueta": "4 · Dados iguais",
+      "texto": "Endereço igual *em todo lugar?*",
+      "apoio": "Site, Google e Instagram com o mesmo endereço e telefone."
+    },
+    {
+      "tipo": "lista",
+      "etiqueta": "Para salvar",
+      "titulo": "Os *4 itens*",
+      "itens": [
+        "Perfil da Empresa preenchido",
+        "Serviço e bairro no texto",
+        "Bom no celular",
+        "Mesmos dados em todo lugar"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "2027-01-24-loja-volta-as-aulas",
+  "publicar_em": "2027-01-24T19:00:00-03:00",
+  "formato": "reel",
+  "tema": "noite",
+  "legenda": "Fim das férias: a lista de material aparece no domingo à noite.\n\nAs aulas voltam, falta o uniforme, o caderno, a mochila. A mãe manda mensagem para a loja às nove da noite para saber se tem o tamanho antes de sair de casa amanhã.\n\nCom a Origem Digital, a Aurora, atendente de inteligência artificial, se apresenta, responde em segundos, anota o pedido e passa para a equipe conferir o estoque.\n\nPeça seu diagnóstico gratuito: link na bio ou WhatsApp (11) 93929-9209.\n\nA conversa do vídeo é um exemplo.\n\n#voltaasaulas #loja #atendimentoaocliente #whatsappbusiness #saopaulo",
+  "musica": {
+    "clima": "animado"
+  },
+  "cenas": [
+    {
+      "tipo": "frase",
+      "etiqueta": "Loja · volta às aulas",
+      "texto": "As aulas voltam. *A lista também.*",
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_151752_6ea25b9c-0a6c-4322-9562-3fc8b12c52cc.mp4",
+      "veu": "leve",
+      "fala": "As aulas voltam... e a lista também."
+    },
+    {
+      "tipo": "digitando",
+      "etiqueta": "21h · mensagem nova",
+      "texto": "Oi! Tem o uniforme da escola no tamanho 10?",
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_150101_f71f1355-472d-4d73-b300-528ca5fbdf4a.png",
+      "veu": "leve",
+      "fala": "Nove da noite: tem o uniforme da escola no tamanho dez?"
+    },
+    {
+      "tipo": "conversa",
+      "nome": "Loja Exemplo",
+      "mensagens": [
+        {
+          "de": "cliente",
+          "texto": "Oi! Tem o uniforme da escola no tamanho 10?"
+        },
+        {
+          "de": "aurora",
+          "texto": "Oi! Sou a Aurora, atendente de IA da loja. Anotei: uniforme tamanho 10. A equipe confere o estoque e te responde às 9h."
+        }
+      ],
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_150100_17da8f17-7305-49ad-9bb9-6ae6dba04e93.png",
+      "veu": "leve",
+      "fala": "A Aurora responde, anota o tamanho e a equipe confere o estoque de manhã."
+    },
+    {
+      "tipo": "comparar",
+      "esquerda": {
+        "titulo": "Sem resposta",
+        "itens": [
+          "Ela passa em outra loja"
+        ]
+      },
+      "direita": {
+        "titulo": "Com a Aurora",
+        "itens": [
+          "Pedido anotado à noite"
+        ]
+      },
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_150059_baea5100-bf48-44d6-a91b-4691dd3e9134.png",
+      "veu": "leve",
+      "fala": "Sem resposta, ela passa em outra loja. Com a Aurora, o pedido fica anotado à noite."
+    },
+    {
+      "tipo": "frase",
+      "texto": "De manhã, a equipe *só confirma.*",
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_150137_20dff221-815c-49d2-a133-7972faea4eb4.png",
+      "veu": "leve",
+      "fala": "De manhã, a equipe só confirma."
+    }
+  ],
+  "narracao": {
+    "audio": "narracoes/2027-01-24-loja-volta-as-aulas.wav"
+  },
+  "falaFinal": "Pede o seu diagnóstico gratuito. O link tá na bio."
+}

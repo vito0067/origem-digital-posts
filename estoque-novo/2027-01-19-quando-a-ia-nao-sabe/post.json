@@ -1,0 +1,73 @@
+{
+  "id": "2027-01-19-quando-a-ia-nao-sabe",
+  "publicar_em": "2027-01-19T19:30:00-03:00",
+  "formato": "reel",
+  "tema": "gelo",
+  "legenda": "E quando a atendente de IA não sabe responder?\n\nÉ uma dúvida comum de quem pensa em colocar uma. A resposta certa não é inventar. É dizer que vai chamar alguém, anotar o que o cliente precisa e avisar a equipe.\n\nÉ assim que a Aurora, atendente de inteligência artificial da Origem Digital, funciona: responde o que está combinado e passa para uma pessoa o que não está.\n\nPeça seu diagnóstico gratuito: link na bio ou WhatsApp (11) 93929-9209.\n\nA conversa do vídeo é um exemplo.\n\n#inteligenciaartificial #atendimentoaocliente #whatsappbusiness #pequenosnegocios #saopaulo",
+  "musica": {
+    "clima": "calmo"
+  },
+  "cenas": [
+    {
+      "tipo": "frase",
+      "etiqueta": "Pergunta de todo dono",
+      "texto": "E quando a IA *não sabe?*",
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_151752_4844a72e-a326-4198-94c3-c874e25bffd0.mp4",
+      "veu": "leve",
+      "fala": "E quando a IA não sabe a resposta?"
+    },
+    {
+      "tipo": "conversa",
+      "nome": "Clínica Exemplo",
+      "mensagens": [
+        {
+          "de": "cliente",
+          "texto": "Meu convênio cobre esse exame?"
+        },
+        {
+          "de": "aurora",
+          "texto": "Oi! Sou a Aurora, atendente de IA da clínica. Isso eu não consigo confirmar. Já avisei a recepção, que te responde por aqui."
+        }
+      ],
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_150028_7812d317-49cb-4021-b3f0-2df8b396abca.png",
+      "veu": "leve",
+      "fala": "Meu convênio cobre esse exame? Isso a Aurora não confirma: ela avisa a recepção, que responde em seguida."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Ela *não*",
+      "riscar": true,
+      "itens": [
+        "Inventa resposta",
+        "Finge que é gente",
+        "Deixa sem retorno"
+      ],
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_150029_bc751142-1aca-4a13-beac-54220dca6048.png",
+      "veu": "leve",
+      "fala": "Ela não inventa resposta, não finge que é gente e não deixa ninguém sem retorno."
+    },
+    {
+      "tipo": "palavras",
+      "titulo": "O que ela faz",
+      "palavras": [
+        "Avisa.",
+        "Anota.",
+        "*Encaminha.*"
+      ],
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_150029_7bd1a765-4c8c-4988-a08f-849da64c6ec0.png",
+      "veu": "leve",
+      "fala": "Ela avisa, anota e encaminha."
+    },
+    {
+      "tipo": "frase",
+      "texto": "Resposta certa ou *uma pessoa.*",
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_150100_62ca1561-1e2f-4b2e-82a9-7141b44e2b1c.png",
+      "veu": "leve",
+      "fala": "Resposta certa... ou uma pessoa."
+    }
+  ],
+  "narracao": {
+    "audio": "narracoes/2027-01-19-quando-a-ia-nao-sabe.wav"
+  },
+  "falaFinal": "Pede o seu diagnóstico gratuito. O link tá na bio."
+}

@@ -1,0 +1,52 @@
+{
+  "id": "2027-01-03-primeira-segunda-do-ano",
+  "publicar_em": "2027-01-03T19:00:00-03:00",
+  "formato": "reel",
+  "tema": "noite",
+  "legenda": "Amanhã é a primeira segunda do ano.\n\nDomingo à noite muita gente decide que desta vez vai: marcar a consulta, começar o tratamento, cuidar da alimentação. A mensagem sai na hora. A recepção só abre às oito.\n\nCom a Origem Digital, a Aurora, atendente de inteligência artificial, se apresenta, responde em segundos, anota o pedido e avisa a recepção.\n\nPeça seu diagnóstico gratuito: link na bio ou WhatsApp (11) 93929-9209.\n\nA conversa do vídeo é um exemplo.\n\n#clinica #nutricionista #atendimentoaocliente #whatsappbusiness #saopaulo",
+  "musica": {
+    "clima": "calmo"
+  },
+  "cenas": [
+    {
+      "tipo": "frase",
+      "etiqueta": "Domingo · 3 de janeiro",
+      "texto": "Amanhã é a *primeira segunda do ano.*",
+      "fundo": "biblioteca/noite-celular-cabeceira.jpg",
+      "artefatos": [
+        "biblioteca/objetos/calendario.png"
+      ]
+    },
+    {
+      "tipo": "digitando",
+      "etiqueta": "22h10 · mensagem nova",
+      "texto": "Boa noite! Quero marcar uma consulta com a nutricionista."
+    },
+    {
+      "tipo": "conversa",
+      "nome": "Clínica Exemplo",
+      "mensagens": [
+        {
+          "de": "cliente",
+          "texto": "Boa noite! Quero marcar uma consulta com a nutricionista."
+        },
+        {
+          "de": "aurora",
+          "texto": "Boa noite! Sou a Aurora, atendente de IA da clínica. Anotei seu pedido. A recepção abre às 8h e te chama com os horários."
+        }
+      ]
+    },
+    {
+      "tipo": "numero",
+      "valor": 24,
+      "de": 24,
+      "sufixo": "h",
+      "texto": "por dia, até no *domingo.*"
+    },
+    {
+      "tipo": "frase",
+      "texto": "A vontade de começar *não espera a segunda.*",
+      "fundo": "biblioteca/noite-clinica-cidade.mp4"
+    }
+  ]
+}

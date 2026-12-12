@@ -1,0 +1,65 @@
+{
+  "id": "2026-12-29-janeiro-procura-no-google",
+  "publicar_em": "2026-12-29T19:30:00-03:00",
+  "formato": "reel",
+  "tema": "gelo",
+  "legenda": "Em janeiro, muita gente procura um lugar novo. A procura começa no Google.\n\nClínica, academia, salão, oficina: a pessoa digita o serviço e o bairro. Se o seu negócio só existe no Instagram, pode ficar de fora dessa busca.\n\nA Origem Digital faz o site do seu negócio, pensado para o celular, com o que você faz, onde fica, horário e botão de WhatsApp. A primeira versão fica pronta em até 15 dias úteis.\n\nPeça seu diagnóstico gratuito: link na bio ou WhatsApp (11) 93929-9209.\n\n#sitesprofissionais #google #pequenosnegocios #marketingdigital #saopaulo",
+  "musica": {
+    "clima": "animado"
+  },
+  "cenas": [
+    {
+      "tipo": "frase",
+      "etiqueta": "Janeiro",
+      "texto": "O cliente novo *procura no Google.*",
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_151458_5d928051-3aa4-4071-86ab-53bed5b3ba56.mp4",
+      "veu": "leve",
+      "fala": "Janeiro chegou. E o cliente novo procura onde? No Google."
+    },
+    {
+      "tipo": "digitando",
+      "etiqueta": "Na busca",
+      "texto": "clínica de estética perto de mim",
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_145657_bfcd28bd-b7f1-49e3-a9be-6ae0101b03d8.png",
+      "veu": "leve",
+      "fala": "Ele digita: clínica de estética perto de mim."
+    },
+    {
+      "tipo": "site",
+      "etiqueta": "O que ele quer achar",
+      "texto": "Um site que *responde rápido*",
+      "paineis": [
+        "O que você faz",
+        "Onde fica e horário",
+        "Botão de WhatsApp"
+      ],
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_145658_6262a574-5fee-457f-ae77-c195f0ee1633.png",
+      "veu": "leve",
+      "fala": "O que ele quer achar é um site que responde rápido."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Sem site, *falta*",
+      "riscar": true,
+      "itens": [
+        "Endereço fácil de achar",
+        "Horário atualizado",
+        "Um jeito de chamar"
+      ],
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_145656_8a20d8f5-f444-4b44-bf36-a152f99d16bc.png",
+      "veu": "leve",
+      "fala": "Sem site, falta endereço fácil, falta horário, falta um jeito de chamar."
+    },
+    {
+      "tipo": "frase",
+      "texto": "Primeira versão em até *15 dias úteis.*",
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_145657_782cfefc-3a9d-45a1-8370-36dd26453183.png",
+      "veu": "leve",
+      "fala": "E a primeira versão fica pronta em até quinze dias úteis."
+    }
+  ],
+  "narracao": {
+    "audio": "narracoes/2026-12-29-janeiro-procura-no-google.wav"
+  },
+  "falaFinal": "Pede o seu diagnóstico gratuito. O link tá na bio."
+}

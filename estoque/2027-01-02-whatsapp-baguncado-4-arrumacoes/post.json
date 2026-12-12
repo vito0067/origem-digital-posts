@@ -1,0 +1,55 @@
+{
+  "id": "2027-01-02-whatsapp-baguncado-4-arrumacoes",
+  "publicar_em": "2027-01-02T10:30:00-03:00",
+  "formato": "carrossel",
+  "tema": "gelo",
+  "legenda": "WhatsApp da empresa bagunçado? 4 arrumações que já vêm no aplicativo.\n\nConversa de cliente misturada com grupo da família, pedido perdido no meio, a mesma resposta digitada de novo. O WhatsApp Business tem etiquetas, respostas rápidas, mensagem de saudação e perfil comercial. Muita gente nunca ligou.\n\nQuando o volume passa do que dá para organizar na mão, a Origem Digital liga uma atendente de inteligência artificial no seu WhatsApp.\n\nPeça seu diagnóstico gratuito: link na bio ou WhatsApp (11) 93929-9209.\n\n#whatsappbusiness #atendimentoaocliente #pequenosnegocios #dicasdenegocio #saopaulo",
+  "cenas": [
+    {
+      "tipo": "frase",
+      "etiqueta": "Comece o ano arrumado",
+      "texto": "WhatsApp *bagunçado?*",
+      "apoio": "4 arrumações que já vêm no WhatsApp Business.",
+      "fundo": "biblioteca/dia-mesa-trabalho.jpg"
+    },
+    {
+      "tipo": "objeto",
+      "objeto": "biblioteca/objetos/estrela.png",
+      "etiqueta": "1 · Etiquetas",
+      "texto": "Separe por *etiqueta*",
+      "apoio": "Novo cliente, orçamento enviado, aguardando pagamento."
+    },
+    {
+      "tipo": "objeto",
+      "objeto": "biblioteca/objetos/raio.png",
+      "etiqueta": "2 · Respostas rápidas",
+      "texto": "Salve as *respostas rápidas*",
+      "apoio": "Digite a barra e a resposta pronta aparece."
+    },
+    {
+      "tipo": "objeto",
+      "objeto": "biblioteca/objetos/sino.png",
+      "etiqueta": "3 · Saudação",
+      "texto": "Ligue a *mensagem de saudação*",
+      "apoio": "Quem chama pela primeira vez já sabe que foi visto."
+    },
+    {
+      "tipo": "objeto",
+      "objeto": "biblioteca/objetos/celular.png",
+      "etiqueta": "4 · Perfil",
+      "texto": "Complete o *perfil comercial*",
+      "apoio": "Endereço, horário e site, sem o cliente precisar perguntar."
+    },
+    {
+      "tipo": "lista",
+      "etiqueta": "Para salvar",
+      "titulo": "As *4 arrumações*",
+      "itens": [
+        "Etiquetas nas conversas",
+        "Respostas rápidas salvas",
+        "Mensagem de saudação ligada",
+        "Perfil comercial completo"
+      ]
+    }
+  ]
+}

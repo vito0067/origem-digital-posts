@@ -1,0 +1,64 @@
+{
+  "id": "2026-12-31-tres-arrumacoes-antes-de-2027",
+  "publicar_em": "2026-12-31T12:30:00-03:00",
+  "formato": "carrossel",
+  "tema": "noite",
+  "legenda": "3 arrumações no atendimento antes de 2027 começar.\n\nNenhuma precisa de ferramenta nova: conferir o horário que aparece no Google, escrever as respostas das perguntas que mais chegam e combinar quem olha o WhatsApp em cada horário.\n\nQuando isso já não dá conta, a Origem Digital monta o site e a atendente de inteligência artificial que responde 24 horas por dia.\n\nPeça seu diagnóstico gratuito: link na bio ou WhatsApp (11) 93929-9209.\n\n#pequenosnegocios #anonovo #atendimentoaocliente #whatsappbusiness #saopaulo",
+  "cenas": [
+    {
+      "tipo": "frase",
+      "etiqueta": "Último dia do ano",
+      "texto": "*3 arrumações* antes de 2027",
+      "apoio": "Simples, de graça e dá para fazer hoje.",
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_150433_40bccc04-6f4c-4bcc-bfea-c5e09a8af917.png",
+      "veu": "leve",
+      "composicao": "alto"
+    },
+    {
+      "tipo": "frase",
+      "etiqueta": "Arrumação 1",
+      "texto": "Confira o *horário no Google*",
+      "apoio": "Horário errado faz o cliente ir até a porta à toa.",
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_150434_54a91e54-31f2-4b4c-8178-d2726aac75cd.png",
+      "veu": "leve",
+      "composicao": "alto"
+    },
+    {
+      "tipo": "frase",
+      "etiqueta": "Arrumação 2",
+      "texto": "Escreva as *respostas prontas*",
+      "apoio": "Preço, endereço, formas de pagamento, como marcar.",
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_150432_1c80e776-c154-4195-86a8-a74e41414a3b.png",
+      "veu": "leve",
+      "composicao": "alto"
+    },
+    {
+      "tipo": "frase",
+      "etiqueta": "Arrumação 3",
+      "texto": "Combine *quem responde*",
+      "apoio": "Em cada horário, uma pessoa cuida do WhatsApp.",
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_150433_30d8a01e-ddfe-4f40-9456-7f10a236a7a8.png",
+      "veu": "leve"
+    },
+    {
+      "tipo": "lista",
+      "etiqueta": "Para salvar",
+      "titulo": "Pronto para *2027?*",
+      "itens": [
+        "Horário certo no Google",
+        "Respostas prontas escritas",
+        "Alguém responsável pelo WhatsApp"
+      ],
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_150512_a67e15dd-0fc6-43a7-93f1-ba80e7006198.png",
+      "veu": "leve"
+    },
+    {
+      "tipo": "frase",
+      "etiqueta": "E depois",
+      "texto": "O que se repete, a atendente de IA *responde.*",
+      "apoio": "24 horas por dia, sempre se apresentando como IA.",
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_150511_97522591-abf1-4063-9e57-b615000d36ec.png",
+      "veu": "leve"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "2026-12-22-salao-semana-de-natal",
+  "publicar_em": "2026-12-22T19:30:00-03:00",
+  "formato": "reel",
+  "tema": "gelo",
+  "legenda": "Semana de Natal: o salão lota, e o WhatsApp também.\n\nMão ocupada, cadeira cheia e o celular vibrando no balcão. Uma cliente quer saber se ainda tem horário antes do dia 24. Se a resposta demora, ela tenta outro salão.\n\nCom a Origem Digital, a Aurora, atendente de inteligência artificial, se apresenta, responde em segundos, anota o pedido e passa para a sua equipe confirmar.\n\nPeça seu diagnóstico gratuito: link na bio ou WhatsApp (11) 93929-9209.\n\nA conversa do vídeo é um exemplo.\n\n#salaodebeleza #natal #atendimentoaocliente #whatsappbusiness #saopaulo",
+  "musica": {
+    "clima": "animado"
+  },
+  "cenas": [
+    {
+      "tipo": "frase",
+      "etiqueta": "Salão · semana de Natal",
+      "texto": "Cadeira cheia. *WhatsApp também.*",
+      "fundo": "biblioteca/dia-salao.jpg",
+      "artefatos": [
+        "biblioteca/objetos/sino.png"
+      ]
+    },
+    {
+      "tipo": "digitando",
+      "etiqueta": "Mensagem nova",
+      "texto": "Oi! Ainda tem horário para escova antes do dia 24?"
+    },
+    {
+      "tipo": "conversa",
+      "nome": "Salão Exemplo",
+      "mensagens": [
+        {
+          "de": "cliente",
+          "texto": "Oi! Ainda tem horário para escova antes do dia 24?"
+        },
+        {
+          "de": "aurora",
+          "texto": "Oi! Sou a Aurora, atendente de IA do salão. Anotei seu pedido: escova antes do dia 24. A equipe confirma o horário por aqui."
+        }
+      ]
+    },
+    {
+      "tipo": "palavras",
+      "titulo": "Enquanto você atende",
+      "palavras": [
+        "Responde.",
+        "Anota.",
+        "*Avisa.*"
+      ]
+    },
+    {
+      "tipo": "frase",
+      "texto": "Ninguém fica *sem resposta.*",
+      "artefatos": [
+        "biblioteca/objetos/balao-conversa.png"
+      ]
+    }
+  ]
+}

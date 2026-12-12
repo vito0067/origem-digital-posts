@@ -1,0 +1,59 @@
+{
+  "id": "2027-01-16-so-instagram-basta",
+  "publicar_em": "2027-01-16T10:30:00-03:00",
+  "formato": "carrossel",
+  "tema": "gelo",
+  "legenda": "Só o Instagram basta para o seu negócio?\n\nO Instagram é ótimo para mostrar o trabalho. Mas quem procura o serviço e o bairro no Google pode não chegar ao seu perfil, e quem chega precisa rolar os posts para achar o horário.\n\nO site junta tudo num lugar que é seu: o que você faz, onde fica, horário e botão de WhatsApp. A Origem Digital entrega a primeira versão em até 15 dias úteis.\n\nPeça seu diagnóstico gratuito: link na bio ou WhatsApp (11) 93929-9209.\n\n#sitesprofissionais #instagramparanegocios #pequenosnegocios #marketingdigital #saopaulo",
+  "cenas": [
+    {
+      "tipo": "frase",
+      "etiqueta": "Site ou Instagram?",
+      "texto": "Só o Instagram *basta?*",
+      "apoio": "3 coisas que o site faz pelo seu negócio.",
+      "fundo": "biblioteca/dia-dona-celular.jpg",
+      "foco": "cima"
+    },
+    {
+      "tipo": "objeto",
+      "objeto": "biblioteca/objetos/lupa.png",
+      "etiqueta": "1 · Busca",
+      "texto": "Uma página para *quem procura no Google*",
+      "apoio": "Com o serviço, o bairro e o horário escritos."
+    },
+    {
+      "tipo": "site",
+      "etiqueta": "2 · Tudo num lugar",
+      "texto": "A informação *não se perde*",
+      "paineis": [
+        "Serviços",
+        "Endereço e horário",
+        "Botão de WhatsApp"
+      ]
+    },
+    {
+      "tipo": "objeto",
+      "objeto": "biblioteca/objetos/escudo.png",
+      "etiqueta": "3 · É seu",
+      "texto": "O endereço *é seu*",
+      "apoio": "Não depende de alcance nem de mudança de rede social."
+    },
+    {
+      "tipo": "comparar",
+      "etiqueta": "Os dois juntos",
+      "esquerda": {
+        "titulo": "Só Instagram",
+        "itens": [
+          "Horário perdido entre os posts",
+          "Informação espalhada"
+        ]
+      },
+      "direita": {
+        "titulo": "Com o site",
+        "itens": [
+          "Tudo num lugar só",
+          "Um toque até o WhatsApp"
+        ]
+      }
+    }
+  ]
+}

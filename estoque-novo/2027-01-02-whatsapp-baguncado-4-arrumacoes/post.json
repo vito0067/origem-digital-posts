@@ -1,0 +1,66 @@
+{
+  "id": "2027-01-02-whatsapp-baguncado-4-arrumacoes",
+  "publicar_em": "2027-01-02T10:30:00-03:00",
+  "formato": "carrossel",
+  "tema": "gelo",
+  "legenda": "WhatsApp da empresa bagunçado? 4 arrumações que já vêm no aplicativo.\n\nConversa de cliente misturada com grupo da família, pedido perdido no meio, a mesma resposta digitada de novo. O WhatsApp Business tem etiquetas, respostas rápidas, mensagem de saudação e perfil comercial. Muita gente nunca ligou.\n\nQuando o volume passa do que dá para organizar na mão, a Origem Digital liga uma atendente de inteligência artificial no seu WhatsApp.\n\nPeça seu diagnóstico gratuito: link na bio ou WhatsApp (11) 93929-9209.\n\n#whatsappbusiness #atendimentoaocliente #pequenosnegocios #dicasdenegocio #saopaulo",
+  "cenas": [
+    {
+      "tipo": "frase",
+      "etiqueta": "Comece o ano arrumado",
+      "texto": "WhatsApp *bagunçado?*",
+      "apoio": "4 arrumações que já vêm no WhatsApp Business.",
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_150512_bd39dba0-febb-45b6-9a51-19c2749894a9.png",
+      "veu": "leve"
+    },
+    {
+      "tipo": "frase",
+      "etiqueta": "1 · Etiquetas",
+      "texto": "Separe por *etiqueta*",
+      "apoio": "Novo cliente, orçamento enviado, aguardando pagamento.",
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_150555_3d2d73ea-d265-4a6a-ace0-f619b3d925a4.png",
+      "veu": "leve",
+      "composicao": "alto"
+    },
+    {
+      "tipo": "frase",
+      "etiqueta": "2 · Respostas rápidas",
+      "texto": "Salve as *respostas rápidas*",
+      "apoio": "Digite a barra e a resposta pronta aparece.",
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_150550_bea03ff1-6a47-4f12-aa5f-c4d07d1d6683.png",
+      "veu": "leve",
+      "composicao": "alto"
+    },
+    {
+      "tipo": "frase",
+      "etiqueta": "3 · Saudação",
+      "texto": "Ligue a *mensagem de saudação*",
+      "apoio": "Quem chama pela primeira vez já sabe que foi visto.",
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_150630_aa93ec44-5a2b-4895-8d69-9049bb13bee5.png",
+      "veu": "leve",
+      "composicao": "alto"
+    },
+    {
+      "tipo": "frase",
+      "etiqueta": "4 · Perfil",
+      "texto": "Complete o *perfil comercial*",
+      "apoio": "Endereço, horário e site, sem o cliente precisar perguntar.",
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_150631_a79fb445-9ca4-4959-959e-46c329db5f4c.png",
+      "veu": "leve",
+      "composicao": "alto"
+    },
+    {
+      "tipo": "lista",
+      "etiqueta": "Para salvar",
+      "titulo": "As *4 arrumações*",
+      "itens": [
+        "Etiquetas nas conversas",
+        "Respostas rápidas salvas",
+        "Mensagem de saudação ligada",
+        "Perfil comercial completo"
+      ],
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_150630_f1238a83-2d42-484f-88fb-60e250d3daa5.png",
+      "veu": "leve"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "2027-01-05-voltou-das-ferias-whatsapp",
+  "publicar_em": "2027-01-05T19:30:00-03:00",
+  "formato": "reel",
+  "tema": "gelo",
+  "legenda": "Voltou das férias e o WhatsApp está cheio?\n\nMensagem do dia 28, do dia 30, do dia 2. Algumas já nem fazem sentido responder: a pessoa resolveu em outro lugar. Dá para descansar sem deixar a fila crescer.\n\nCom a Origem Digital, a Aurora, atendente de inteligência artificial, responde na hora quem chama e anota o que precisa de você, para a sua equipe retomar na volta.\n\nPeça seu diagnóstico gratuito: link na bio ou WhatsApp (11) 93929-9209.\n\n#pequenosnegocios #ferias #atendimentoaocliente #whatsappbusiness #saopaulo",
+  "musica": {
+    "clima": "animado"
+  },
+  "cenas": [
+    {
+      "tipo": "frase",
+      "etiqueta": "Volta das férias",
+      "texto": "Você descansou. *O WhatsApp não.*",
+      "fundo": "biblioteca/dia-cafe.jpg",
+      "artefatos": [
+        "biblioteca/objetos/celular.png"
+      ]
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Esperando *desde dezembro*",
+      "riscar": true,
+      "itens": [
+        "Pedido de orçamento",
+        "Dúvida sobre horário",
+        "Cliente querendo marcar"
+      ]
+    },
+    {
+      "tipo": "palavras",
+      "titulo": "Com a atendente de IA",
+      "palavras": [
+        "Responde.",
+        "Anota.",
+        "*Avisa.*"
+      ]
+    },
+    {
+      "tipo": "comparar",
+      "esquerda": {
+        "titulo": "Sem atendente",
+        "itens": [
+          "Fila de mensagens velhas"
+        ]
+      },
+      "direita": {
+        "titulo": "Com a Aurora",
+        "itens": [
+          "Respondido e anotado"
+        ]
+      }
+    },
+    {
+      "tipo": "frase",
+      "texto": "Na próxima folga, *descanse de verdade.*",
+      "artefatos": [
+        "biblioteca/objetos/estrela.png"
+      ]
+    }
+  ]
+}

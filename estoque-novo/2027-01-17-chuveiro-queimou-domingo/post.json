@@ -1,0 +1,67 @@
+{
+  "id": "2027-01-17-chuveiro-queimou-domingo",
+  "publicar_em": "2027-01-17T19:00:00-03:00",
+  "formato": "reel",
+  "tema": "noite",
+  "legenda": "Domingo, nove da noite. O chuveiro queimou.\n\nA pessoa procura um eletricista, acha três e manda mensagem para os três. Quem responde primeiro, nem que seja para combinar a visita de amanhã, sai na frente.\n\nCom a Origem Digital, a Aurora, atendente de inteligência artificial, se apresenta, responde em segundos, anota o problema e o bairro e avisa você.\n\nPeça seu diagnóstico gratuito: link na bio ou WhatsApp (11) 93929-9209.\n\nA conversa do vídeo é um exemplo.\n\n#eletricista #prestadordeservico #atendimentoaocliente #whatsappbusiness #saopaulo",
+  "musica": {
+    "clima": "calmo"
+  },
+  "cenas": [
+    {
+      "tipo": "frase",
+      "etiqueta": "Domingo · 21h",
+      "texto": "O chuveiro *queimou.*",
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_151905_157b6834-c3ef-4e5c-987e-7b0854ac47bb.mp4",
+      "veu": "leve",
+      "fala": "Domingo, nove da noite. O chuveiro queimou."
+    },
+    {
+      "tipo": "digitando",
+      "etiqueta": "Mensagem para 3 eletricistas",
+      "texto": "Boa noite! Meu chuveiro queimou. Consegue vir amanhã cedo?",
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_145956_9aaee040-f674-4361-abde-702c9de308db.png",
+      "veu": "leve",
+      "fala": "A pessoa manda mensagem pra três eletricistas: consegue vir amanhã cedo?"
+    },
+    {
+      "tipo": "conversa",
+      "nome": "Eletricista Exemplo",
+      "mensagens": [
+        {
+          "de": "cliente",
+          "texto": "Boa noite! Meu chuveiro queimou. Consegue vir amanhã cedo?"
+        },
+        {
+          "de": "aurora",
+          "texto": "Boa noite! Sou a Aurora, atendente de IA. Anotei: chuveiro queimado, visita amanhã cedo. Me passa o bairro? Já aviso o eletricista."
+        }
+      ],
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_145957_0f0ebcd2-5c79-4e52-ab7d-4c17c38b76da.png",
+      "veu": "leve",
+      "fala": "A Aurora responde na hora e anota: chuveiro queimado, visita amanhã cedo."
+    },
+    {
+      "tipo": "numero",
+      "valor": 24,
+      "de": 24,
+      "sufixo": "h",
+      "texto": "por dia, até *no domingo.*",
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_145956_793679d0-e6c2-467a-975c-5506d35028e5.png",
+      "veu": "leve",
+      "composicao": "alto",
+      "fala": "Ela atende vinte e quatro horas por dia, até no domingo."
+    },
+    {
+      "tipo": "frase",
+      "texto": "Três receberam a mensagem. *Um respondeu.*",
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_150028_30293af4-7bb1-4a40-981b-7e95a3014a19.png",
+      "veu": "leve",
+      "fala": "Três receberam a mensagem. Um respondeu."
+    }
+  ],
+  "narracao": {
+    "audio": "narracoes/2027-01-17-chuveiro-queimou-domingo.wav"
+  },
+  "falaFinal": "Pede o seu diagnóstico gratuito. O link tá na bio."
+}

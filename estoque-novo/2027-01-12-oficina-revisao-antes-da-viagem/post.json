@@ -1,0 +1,74 @@
+{
+  "id": "2027-01-12-oficina-revisao-antes-da-viagem",
+  "publicar_em": "2027-01-12T19:30:00-03:00",
+  "formato": "reel",
+  "tema": "gelo",
+  "legenda": "Férias de janeiro: muita gente lembra da revisão na véspera da viagem.\n\nO mecânico está embaixo de um carro, com a mão suja, e o celular toca de novo com a mesma pergunta: dá para revisar antes de sexta?\n\nCom a Origem Digital, a Aurora, atendente de inteligência artificial, se apresenta, responde em segundos, anota o carro e o prazo e passa para a oficina confirmar.\n\nPeça seu diagnóstico gratuito: link na bio ou WhatsApp (11) 93929-9209.\n\nA conversa do vídeo é um exemplo.\n\n#oficinamecanica #revisao #atendimentoaocliente #whatsappbusiness #saopaulo",
+  "musica": {
+    "clima": "animado"
+  },
+  "cenas": [
+    {
+      "tipo": "frase",
+      "etiqueta": "Oficina · janeiro",
+      "texto": "Mão na graxa. *Celular tocando.*",
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_151617_fd8ec050-69e3-4e56-99eb-56bc5a0752fa.mp4",
+      "veu": "leve",
+      "fala": "Mão na graxa... e o celular tocando."
+    },
+    {
+      "tipo": "digitando",
+      "etiqueta": "Mensagem nova",
+      "texto": "Bom dia! Dá para fazer a revisão antes de sexta? Vou viajar.",
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_145918_62ee761a-9262-4fcb-b674-5ab53e6df5c4.png",
+      "veu": "leve",
+      "fala": "Bom dia, dá pra fazer a revisão antes de sexta? Vou viajar."
+    },
+    {
+      "tipo": "conversa",
+      "nome": "Oficina Exemplo",
+      "mensagens": [
+        {
+          "de": "cliente",
+          "texto": "Bom dia! Dá para fazer a revisão antes de sexta? Vou viajar."
+        },
+        {
+          "de": "aurora",
+          "texto": "Bom dia! Sou a Aurora, atendente de IA da oficina. Me diz o modelo e o ano do carro? Passo para a equipe confirmar o dia."
+        }
+      ],
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_145919_68c10b5b-69fe-48f2-8edf-11a9ebe52e5c.png",
+      "veu": "leve",
+      "fala": "A Aurora responde, pede o modelo e o ano do carro e anota tudo pra você."
+    },
+    {
+      "tipo": "comparar",
+      "esquerda": {
+        "titulo": "Sem resposta",
+        "itens": [
+          "Cliente liga para outra"
+        ]
+      },
+      "direita": {
+        "titulo": "Com a Aurora",
+        "itens": [
+          "Pedido anotado na hora"
+        ]
+      },
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_145918_5b8e3060-2567-4224-a327-54ef2d36b43f.png",
+      "veu": "leve",
+      "fala": "Sem resposta, o cliente liga pra outra oficina. Com a Aurora, o pedido fica anotado na hora."
+    },
+    {
+      "tipo": "frase",
+      "texto": "Você termina o serviço. *Ela responde.*",
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_145919_6080ec65-0f19-4f88-8f30-92e286d3052a.png",
+      "veu": "leve",
+      "fala": "Você termina o serviço. Ela responde."
+    }
+  ],
+  "narracao": {
+    "audio": "narracoes/2027-01-12-oficina-revisao-antes-da-viagem.wav"
+  },
+  "falaFinal": "Pede o seu diagnóstico gratuito. O link tá na bio."
+}

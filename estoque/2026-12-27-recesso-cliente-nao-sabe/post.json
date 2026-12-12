@@ -1,0 +1,50 @@
+{
+  "id": "2026-12-27-recesso-cliente-nao-sabe",
+  "publicar_em": "2026-12-27T19:00:00-03:00",
+  "formato": "reel",
+  "tema": "noite",
+  "legenda": "Você está de recesso. O cliente não sabe.\n\nEntre o Natal e o Ano-Novo alguém manda mensagem querendo um orçamento para janeiro. Sem resposta, ele não sabe se você fechou por uma semana ou de vez.\n\nCom a Origem Digital, a Aurora, atendente de inteligência artificial, se apresenta, avisa a data de volta, anota o pedido e deixa tudo pronto para a sua equipe retomar.\n\nPeça seu diagnóstico gratuito: link na bio ou WhatsApp (11) 93929-9209.\n\nA conversa do vídeo é um exemplo.\n\n#pequenosnegocios #fimdeano #atendimentoaocliente #whatsappbusiness #saopaulo",
+  "musica": {
+    "clima": "calmo"
+  },
+  "cenas": [
+    {
+      "tipo": "frase",
+      "etiqueta": "27 de dezembro",
+      "texto": "Você de recesso. *O cliente não sabe.*",
+      "fundo": "biblioteca/noite-sofa-domingo.mp4",
+      "artefatos": [
+        "biblioteca/objetos/lua.png"
+      ]
+    },
+    {
+      "tipo": "digitando",
+      "etiqueta": "Mensagem nova",
+      "texto": "Boa noite! Vocês fazem orçamento para começar em janeiro?"
+    },
+    {
+      "tipo": "conversa",
+      "nome": "Empresa Exemplo",
+      "mensagens": [
+        {
+          "de": "cliente",
+          "texto": "Boa noite! Vocês fazem orçamento para começar em janeiro?"
+        },
+        {
+          "de": "aurora",
+          "texto": "Boa noite! Sou a Aurora, atendente de IA. A equipe volta dia 4. Já anotei seu pedido para ela te chamar na volta."
+        }
+      ]
+    },
+    {
+      "tipo": "objeto",
+      "objeto": "biblioteca/objetos/calendario.png",
+      "texto": "Na volta, o pedido *já está anotado.*"
+    },
+    {
+      "tipo": "frase",
+      "texto": "Descansar não é *sumir.*",
+      "fundo": "biblioteca/noite-cidade-janela.mp4"
+    }
+  ]
+}

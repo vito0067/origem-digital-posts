@@ -10,6 +10,10 @@ export type Extras = {
   fundo?: string;
   /** Que parte da foto mostrar quando ela é cortada: "cima" (rosto de pessoa), "centro" ou "baixo". Padrão: um pouco acima do centro. */
   foco?: "cima" | "centro" | "baixo";
+  /** "leve": a foto aparece forte, com véu só nas bordas e um halo atrás do texto (posts do estilo novo, dez/2026). */
+  veu?: "leve";
+  /** carrossel: foto com o objeto embaixo, texto sobe para a metade de cima */
+  composicao?: "alto";
   /** Até 3 objetos 3D da biblioteca (public/biblioteca/objetos/*.png) flutuando nas bordas da cena. */
   artefatos?: string[];
   /** O que a narração diz nesta cena (a gravação é uma só, cortada nas pausas). */

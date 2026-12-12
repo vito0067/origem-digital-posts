@@ -1,0 +1,61 @@
+{
+  "id": "2027-01-19-quando-a-ia-nao-sabe",
+  "publicar_em": "2027-01-19T19:30:00-03:00",
+  "formato": "reel",
+  "tema": "gelo",
+  "legenda": "E quando a atendente de IA não sabe responder?\n\nÉ uma dúvida comum de quem pensa em colocar uma. A resposta certa não é inventar. É dizer que vai chamar alguém, anotar o que o cliente precisa e avisar a equipe.\n\nÉ assim que a Aurora, atendente de inteligência artificial da Origem Digital, funciona: responde o que está combinado e passa para uma pessoa o que não está.\n\nPeça seu diagnóstico gratuito: link na bio ou WhatsApp (11) 93929-9209.\n\nA conversa do vídeo é um exemplo.\n\n#inteligenciaartificial #atendimentoaocliente #whatsappbusiness #pequenosnegocios #saopaulo",
+  "musica": {
+    "clima": "calmo"
+  },
+  "cenas": [
+    {
+      "tipo": "frase",
+      "etiqueta": "Pergunta de todo dono",
+      "texto": "E quando a IA *não sabe?*",
+      "fundo": "biblioteca/dia-abstrato-vidro.jpg",
+      "artefatos": [
+        "biblioteca/objetos/lupa.png"
+      ]
+    },
+    {
+      "tipo": "conversa",
+      "nome": "Clínica Exemplo",
+      "mensagens": [
+        {
+          "de": "cliente",
+          "texto": "Meu convênio cobre esse exame?"
+        },
+        {
+          "de": "aurora",
+          "texto": "Oi! Sou a Aurora, atendente de IA da clínica. Isso eu não consigo confirmar. Já avisei a recepção, que te responde por aqui."
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Ela *não*",
+      "riscar": true,
+      "itens": [
+        "Inventa resposta",
+        "Finge que é gente",
+        "Deixa sem retorno"
+      ]
+    },
+    {
+      "tipo": "palavras",
+      "titulo": "O que ela faz",
+      "palavras": [
+        "Avisa.",
+        "Anota.",
+        "*Encaminha.*"
+      ]
+    },
+    {
+      "tipo": "frase",
+      "texto": "Resposta certa ou *uma pessoa.*",
+      "artefatos": [
+        "biblioteca/objetos/escudo.png"
+      ]
+    }
+  ]
+}
