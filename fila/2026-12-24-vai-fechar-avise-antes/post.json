@@ -1,0 +1,69 @@
+{
+  "id": "2026-12-24-vai-fechar-avise-antes",
+  "publicar_em": "2026-12-24T12:30:00-03:00",
+  "formato": "carrossel",
+  "tema": "noite",
+  "legenda": "Vai fechar no fim de ano? Avise antes de fechar.\n\nO cliente passa na porta, encontra fechado e não sabe quando você volta. Ou manda mensagem no dia 26 e fica sem resposta até janeiro.\n\nQuatro lugares resolvem isso: o WhatsApp, o Google, o site e o Instagram. Na Origem Digital, o site mostra o horário certo e a atendente de inteligência artificial avisa a data de volta para quem chamar.\n\nPeça seu diagnóstico gratuito: link na bio ou WhatsApp (11) 93929-9209.\n\n#pequenosnegocios #fimdeano #atendimentoaocliente #whatsappbusiness #saopaulo",
+  "cenas": [
+    {
+      "tipo": "frase",
+      "etiqueta": "Fim de ano",
+      "texto": "Vai fechar? *Avise antes.*",
+      "apoio": "4 lugares onde o cliente procura o seu horário.",
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_150247_02665adb-e330-4e16-87be-8b9887d9a75d.png",
+      "veu": "leve"
+    },
+    {
+      "tipo": "frase",
+      "etiqueta": "1 · WhatsApp",
+      "texto": "Ligue a *mensagem de ausência*",
+      "apoio": "Diga o dia em que você volta e por onde pedir urgência.",
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_150247_827fd19e-39a7-4f37-94ce-32de0f47eb71.png",
+      "veu": "leve",
+      "composicao": "alto"
+    },
+    {
+      "tipo": "frase",
+      "etiqueta": "2 · Google",
+      "texto": "Marque o *horário especial*",
+      "apoio": "No Perfil da Empresa, para ninguém achar que está aberto.",
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_150248_482b0c2e-730b-4e83-bbc4-f5a37876a556.png",
+      "veu": "leve",
+      "composicao": "alto"
+    },
+    {
+      "tipo": "site",
+      "etiqueta": "3 · Site",
+      "texto": "Um aviso *logo no começo*",
+      "paineis": [
+        "Fechado de 24 a 1º",
+        "Voltamos dia 2",
+        "Botão de WhatsApp"
+      ],
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_150319_f9f545e7-e287-414e-94aa-80022840e5ca.png",
+      "veu": "leve"
+    },
+    {
+      "tipo": "frase",
+      "etiqueta": "4 · Instagram",
+      "texto": "Fixe um post com *as datas*",
+      "apoio": "E repita nos stories na véspera.",
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_150317_a0848d60-1e8f-4d26-8552-efe1cc707b6d.png",
+      "veu": "leve",
+      "composicao": "alto"
+    },
+    {
+      "tipo": "lista",
+      "etiqueta": "Para salvar",
+      "titulo": "Avisou nos *4 lugares?*",
+      "itens": [
+        "Mensagem de ausência no WhatsApp",
+        "Horário especial no Google",
+        "Aviso no começo do site",
+        "Post fixado no Instagram"
+      ],
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_150317_f891b0e8-120c-460a-b97f-109804c968d3.png",
+      "veu": "leve"
+    }
+  ]
+}
