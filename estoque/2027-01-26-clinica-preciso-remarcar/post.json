@@ -12,15 +12,17 @@
       "tipo": "frase",
       "etiqueta": "Clínica · 23h",
       "texto": "\"Preciso *remarcar.*\"",
-      "fundo": "biblioteca/dia-clinica-recepcao.mp4",
-      "artefatos": [
-        "biblioteca/objetos/calendario.png"
-      ]
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_151905_92deda95-9a77-4940-9cbd-6bb81c42666d.mp4",
+      "veu": "leve",
+      "fala": "Onze da noite: preciso remarcar."
     },
     {
       "tipo": "digitando",
       "etiqueta": "Mensagem nova",
-      "texto": "Boa noite! Não vou conseguir ir amanhã às 9h. Dá para remarcar?"
+      "texto": "Boa noite! Não vou conseguir ir amanhã às 9h. Dá para remarcar?",
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_150139_c8c96e63-21d3-403b-b35b-df367f10820e.png",
+      "veu": "leve",
+      "fala": "Não vou conseguir ir amanhã às nove. Dá pra remarcar?"
     },
     {
       "tipo": "conversa",
@@ -42,16 +44,28 @@
           "de": "aurora",
           "texto": "Pronto! Remarquei para sexta às 14h."
         }
-      ]
-    },
-    {
-      "tipo": "objeto",
-      "objeto": "biblioteca/objetos/relogio.png",
-      "texto": "O horário de amanhã *fica livre de novo.*"
+      ],
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_150140_5b847f9b-b265-4b20-b7fd-e469574e8309.png",
+      "veu": "leve",
+      "fala": "A Aurora oferece quinta às nove ou sexta às catorze, e já marca o horário escolhido."
     },
     {
       "tipo": "frase",
-      "texto": "Agenda que se ajusta *na conversa.*"
+      "texto": "O horário de amanhã *fica livre de novo.*",
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_150138_8a6f41f8-3702-4470-b1c1-968d3186b836.png",
+      "veu": "leve",
+      "fala": "E o horário de amanhã fica livre de novo."
+    },
+    {
+      "tipo": "frase",
+      "texto": "Agenda que se ajusta *na conversa.*",
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_150213_d0f388c5-03b3-4cf4-b5ce-b14b2acf025b.png",
+      "veu": "leve",
+      "fala": "Agenda que se ajusta na conversa."
     }
-  ]
+  ],
+  "narracao": {
+    "audio": "narracoes/2027-01-26-clinica-preciso-remarcar.mp3"
+  },
+  "falaFinal": "Pede o seu diagnóstico gratuito. O link tá na bio."
 }

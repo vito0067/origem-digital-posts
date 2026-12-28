@@ -12,15 +12,17 @@
       "tipo": "frase",
       "etiqueta": "Domingo · 3 de janeiro",
       "texto": "Amanhã é a *primeira segunda do ano.*",
-      "fundo": "biblioteca/noite-celular-cabeceira.jpg",
-      "artefatos": [
-        "biblioteca/objetos/calendario.png"
-      ]
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_151457_dc073425-e37e-40e5-9b21-73858c288ca4.mp4",
+      "veu": "leve",
+      "fala": "Domingo, três de janeiro. Amanhã é a primeira segunda do ano."
     },
     {
       "tipo": "digitando",
       "etiqueta": "22h10 · mensagem nova",
-      "texto": "Boa noite! Quero marcar uma consulta com a nutricionista."
+      "texto": "Boa noite! Quero marcar uma consulta com a nutricionista.",
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_145739_7e08602d-80c7-465f-8960-e4090b64d238.png",
+      "veu": "leve",
+      "fala": "Dez da noite, chega mensagem: alguém querendo marcar consulta com a nutricionista."
     },
     {
       "tipo": "conversa",
@@ -34,19 +36,32 @@
           "de": "aurora",
           "texto": "Boa noite! Sou a Aurora, atendente de IA da clínica. Anotei seu pedido. A recepção abre às 8h e te chama com os horários."
         }
-      ]
+      ],
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_145734_09340cfe-964e-4454-b7ab-3892eef7ff6d.png",
+      "veu": "leve",
+      "fala": "A Aurora responde na hora, anota o pedido e a recepção confirma de manhã."
     },
     {
       "tipo": "numero",
       "valor": 24,
       "de": 24,
       "sufixo": "h",
-      "texto": "por dia, até no *domingo.*"
+      "texto": "por dia, até no *domingo.*",
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_145739_8ea0566d-a03b-4d04-a733-68e1916d27e0.png",
+      "veu": "leve",
+      "composicao": "alto",
+      "fala": "Ela atende vinte e quatro horas por dia, até no domingo."
     },
     {
       "tipo": "frase",
       "texto": "A vontade de começar *não espera a segunda.*",
-      "fundo": "biblioteca/noite-clinica-cidade.mp4"
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_145736_c7b5ad34-4f4b-437b-bce6-2433ee9822ba.png",
+      "veu": "leve",
+      "fala": "A vontade de começar não espera a segunda."
     }
-  ]
+  ],
+  "narracao": {
+    "audio": "narracoes/2027-01-03-primeira-segunda-do-ano.mp3"
+  },
+  "falaFinal": "Pede o seu diagnóstico gratuito. O link tá na bio."
 }

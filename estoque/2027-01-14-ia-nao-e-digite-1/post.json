@@ -10,7 +10,8 @@
       "etiqueta": "Não confunda",
       "texto": "IA não é o robô do *\"digite 1\"*",
       "apoio": "3 diferenças que o seu cliente sente.",
-      "fundo": "biblioteca/noite-maos-celular.jpg"
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_150859_8973fcd5-72d8-41fb-9c01-fb3e403eca18.png",
+      "veu": "leve"
     },
     {
       "tipo": "lista",
@@ -21,28 +22,36 @@
         "Digite 1, digite 2, digite 3",
         "\"Opção inválida\"",
         "Voltar ao menu principal"
-      ]
+      ],
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_150859_93231b8b-312b-454d-9e0c-032d366ef4d8.png",
+      "veu": "leve"
     },
     {
-      "tipo": "objeto",
-      "objeto": "biblioteca/objetos/balao-conversa.png",
+      "tipo": "frase",
       "etiqueta": "Diferença 1",
       "texto": "Entende *frase normal*",
-      "apoio": "O cliente escreve do jeito dele, sem escolher número."
+      "apoio": "O cliente escreve do jeito dele, sem escolher número.",
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_150934_8e26ef3d-83bc-4992-ac44-471416044906.png",
+      "veu": "leve",
+      "composicao": "alto"
     },
     {
-      "tipo": "objeto",
-      "objeto": "biblioteca/objetos/lupa.png",
+      "tipo": "frase",
       "etiqueta": "Diferença 2",
       "texto": "Responde com *os seus dados*",
-      "apoio": "Horário, endereço e serviços do seu negócio, não frases genéricas."
+      "apoio": "Horário, endereço e serviços do seu negócio, não frases genéricas.",
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_150934_d4630fc9-e50f-4170-acba-dfd86658e22e.png",
+      "veu": "leve",
+      "composicao": "alto"
     },
     {
-      "tipo": "objeto",
-      "objeto": "biblioteca/objetos/sino.png",
+      "tipo": "frase",
       "etiqueta": "Diferença 3",
       "texto": "Sabe *chamar uma pessoa*",
-      "apoio": "Quando o assunto é delicado, avisa a sua equipe."
+      "apoio": "Quando o assunto é delicado, avisa a sua equipe.",
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_150934_1d8aed67-8eca-4705-9399-69adacd6c57b.png",
+      "veu": "leve",
+      "composicao": "alto"
     },
     {
       "tipo": "conversa",
@@ -56,7 +65,9 @@
           "de": "aurora",
           "texto": "Oi! Sou a Aurora, atendente de IA da loja. Abrimos sábado das 9h às 14h. Sobre a troca, já aviso a equipe para te explicar."
         }
-      ]
+      ],
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_151013_8a6033b3-fd3a-452d-a542-d31584babb7f.png",
+      "veu": "leve"
     }
   ]
 }

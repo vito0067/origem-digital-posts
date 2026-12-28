@@ -10,7 +10,9 @@
       "etiqueta": "Agenda",
       "texto": "Marcar horário *sem vai e vem*",
       "apoio": "Como funciona a atendente com agendamento.",
-      "fundo": "biblioteca/dia-clinica-recepcao.jpg"
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_150820_491bbc0e-4424-4959-9c92-9096d6cd261f.png",
+      "veu": "leve",
+      "composicao": "alto"
     },
     {
       "tipo": "lista",
@@ -22,7 +24,9 @@
         "De manhã ou à tarde?",
         "Pode ser às 10h?",
         "Confirmado? Alô?"
-      ]
+      ],
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_150821_51613569-51b6-4da2-ad66-f881e98a939f.png",
+      "veu": "leve"
     },
     {
       "tipo": "conversa",
@@ -44,14 +48,17 @@
           "de": "aurora",
           "texto": "Pronto! Ficou quinta às 10h30. A confirmação chega por aqui."
         }
-      ]
+      ],
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_150821_97403d01-a88b-463b-9e65-92534696bf36.png",
+      "veu": "leve"
     },
     {
-      "tipo": "objeto",
-      "objeto": "biblioteca/objetos/calendario.png",
+      "tipo": "frase",
       "etiqueta": "Para a equipe",
       "texto": "O horário *fica na agenda*",
-      "apoio": "Sem ninguém precisar copiar a conversa à mão."
+      "apoio": "Sem ninguém precisar copiar a conversa à mão.",
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_150821_425a8a99-acb2-4d25-9eeb-a1b2549b1295.png",
+      "veu": "leve"
     },
     {
       "tipo": "comparar",
@@ -69,7 +76,9 @@
           "Marca a qualquer hora",
           "Uma conversa só"
         ]
-      }
+      },
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_150900_2c49acfe-3e6f-47e3-854f-ab0216b2ce48.png",
+      "veu": "leve"
     }
   ]
 }

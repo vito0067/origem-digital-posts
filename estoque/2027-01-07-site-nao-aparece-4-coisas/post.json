@@ -10,14 +10,17 @@
       "etiqueta": "Site e Google",
       "texto": "Seu site *não aparece?*",
       "apoio": "4 coisas para conferir antes de desistir dele.",
-      "fundo": "biblioteca/noite-abstrato-vidro.jpg"
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_150706_a89f1f13-4ef6-4e70-b09d-42adeaeb96b2.png",
+      "veu": "leve"
     },
     {
-      "tipo": "objeto",
-      "objeto": "biblioteca/objetos/lupa.png",
+      "tipo": "frase",
       "etiqueta": "1 · Perfil da Empresa",
       "texto": "Tem perfil *no Google?*",
-      "apoio": "É grátis e é ele que aparece no mapa."
+      "apoio": "É grátis e é ele que aparece no mapa.",
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_150706_afb529d1-44e8-44d7-b715-1723f40c9f1c.png",
+      "veu": "leve",
+      "composicao": "alto"
     },
     {
       "tipo": "site",
@@ -27,21 +30,27 @@
         "Serviço com nome",
         "Bairro e cidade",
         "Horário"
-      ]
+      ],
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_150741_c62b009c-7cb5-46e8-b0c2-347b4c073d20.png",
+      "veu": "leve"
     },
     {
-      "tipo": "objeto",
-      "objeto": "biblioteca/objetos/celular.png",
+      "tipo": "frase",
       "etiqueta": "3 · Celular",
       "texto": "Abre bem *no celular?*",
-      "apoio": "Quem procura um negócio perto costuma estar com o telefone na mão."
+      "apoio": "Quem procura um negócio perto costuma estar com o telefone na mão.",
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_150741_1a3191ee-e082-4c8d-a5f3-15ab07546657.png",
+      "veu": "leve",
+      "composicao": "alto"
     },
     {
-      "tipo": "objeto",
-      "objeto": "biblioteca/objetos/escudo.png",
+      "tipo": "frase",
       "etiqueta": "4 · Dados iguais",
       "texto": "Endereço igual *em todo lugar?*",
-      "apoio": "Site, Google e Instagram com o mesmo endereço e telefone."
+      "apoio": "Site, Google e Instagram com o mesmo endereço e telefone.",
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_150740_97057844-04f1-4f3d-85b8-dd6874b86924.png",
+      "veu": "leve",
+      "composicao": "alto"
     },
     {
       "tipo": "lista",
@@ -52,7 +61,9 @@
         "Serviço e bairro no texto",
         "Bom no celular",
         "Mesmos dados em todo lugar"
-      ]
+      ],
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_150741_e40ea853-9c38-4ae5-b697-238ad97b6529.png",
+      "veu": "leve"
     }
   ]
 }

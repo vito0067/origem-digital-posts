@@ -10,7 +10,9 @@
       "etiqueta": "Antes de começar",
       "texto": "O que separar para *o seu site*",
       "apoio": "4 coisas. Você provavelmente já tem todas.",
-      "fundo": "biblioteca/dia-mesa-trabalho.jpg"
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_151237_9f26091b-41c1-4f62-83dd-3b2b77910a5c.png",
+      "veu": "leve",
+      "composicao": "alto"
     },
     {
       "tipo": "lista",
@@ -21,14 +23,18 @@
         "Fotos do lugar e do trabalho",
         "Lista dos serviços",
         "Perguntas que mais chegam"
-      ]
+      ],
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_151239_13795585-290d-42dd-898a-0bb7f69463bc.png",
+      "veu": "leve"
     },
     {
-      "tipo": "objeto",
-      "objeto": "biblioteca/objetos/balao-conversa.png",
+      "tipo": "frase",
       "etiqueta": "A mais importante",
       "texto": "As *perguntas que mais chegam*",
-      "apoio": "Elas viram o texto do site e as respostas da atendente."
+      "apoio": "Elas viram o texto do site e as respostas da atendente.",
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_151237_93565d4f-97b1-490c-b994-1cc44f1ad993.png",
+      "veu": "leve",
+      "composicao": "alto"
     },
     {
       "tipo": "site",
@@ -38,13 +44,18 @@
         "Seus serviços",
         "Suas fotos",
         "Seu WhatsApp"
-      ]
+      ],
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_151238_5a4dcaf6-957f-48d7-a4cd-185c1a0a15fe.png",
+      "veu": "leve"
     },
     {
       "tipo": "frase",
       "etiqueta": "Prazo",
       "texto": "Primeira versão em até *15 dias úteis*",
-      "apoio": "Contados depois do sinal pago e do material completo."
+      "apoio": "Contados depois do sinal pago e do material completo.",
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_151311_96cf2b5e-74f8-4169-b619-2e6c0d9db889.png",
+      "veu": "leve",
+      "composicao": "alto"
     }
   ]
 }
