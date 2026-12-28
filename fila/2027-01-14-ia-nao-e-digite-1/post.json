@@ -1,0 +1,73 @@
+{
+  "id": "2027-01-14-ia-nao-e-digite-1",
+  "publicar_em": "2027-01-14T12:30:00-03:00",
+  "formato": "carrossel",
+  "tema": "noite",
+  "legenda": "Atendente de IA não é o robô do \"digite 1\".\n\nTodo mundo já ficou preso num menu: digite 1 para isso, 2 para aquilo, opção inválida. A pessoa só queria saber se abre no sábado.\n\nA Aurora, atendente de inteligência artificial da Origem Digital, entende a pergunta escrita do jeito do cliente, responde com as informações do seu negócio e chama a sua equipe quando o assunto pede uma pessoa.\n\nPeça seu diagnóstico gratuito: link na bio ou WhatsApp (11) 93929-9209.\n\nA conversa do post é um exemplo.\n\n#inteligenciaartificial #chatbot #atendimentoaocliente #whatsappbusiness #saopaulo",
+  "cenas": [
+    {
+      "tipo": "frase",
+      "etiqueta": "Não confunda",
+      "texto": "IA não é o robô do *\"digite 1\"*",
+      "apoio": "3 diferenças que o seu cliente sente.",
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_150859_8973fcd5-72d8-41fb-9c01-fb3e403eca18.png",
+      "veu": "leve"
+    },
+    {
+      "tipo": "lista",
+      "etiqueta": "O menu antigo",
+      "titulo": "O que *irrita*",
+      "riscar": true,
+      "itens": [
+        "Digite 1, digite 2, digite 3",
+        "\"Opção inválida\"",
+        "Voltar ao menu principal"
+      ],
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_150859_93231b8b-312b-454d-9e0c-032d366ef4d8.png",
+      "veu": "leve"
+    },
+    {
+      "tipo": "frase",
+      "etiqueta": "Diferença 1",
+      "texto": "Entende *frase normal*",
+      "apoio": "O cliente escreve do jeito dele, sem escolher número.",
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_150934_8e26ef3d-83bc-4992-ac44-471416044906.png",
+      "veu": "leve",
+      "composicao": "alto"
+    },
+    {
+      "tipo": "frase",
+      "etiqueta": "Diferença 2",
+      "texto": "Responde com *os seus dados*",
+      "apoio": "Horário, endereço e serviços do seu negócio, não frases genéricas.",
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_150934_d4630fc9-e50f-4170-acba-dfd86658e22e.png",
+      "veu": "leve",
+      "composicao": "alto"
+    },
+    {
+      "tipo": "frase",
+      "etiqueta": "Diferença 3",
+      "texto": "Sabe *chamar uma pessoa*",
+      "apoio": "Quando o assunto é delicado, avisa a sua equipe.",
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_150934_1d8aed67-8eca-4705-9399-69adacd6c57b.png",
+      "veu": "leve",
+      "composicao": "alto"
+    },
+    {
+      "tipo": "conversa",
+      "nome": "Loja Exemplo",
+      "mensagens": [
+        {
+          "de": "cliente",
+          "texto": "vcs abrem sabado? queria trocar um presente"
+        },
+        {
+          "de": "aurora",
+          "texto": "Oi! Sou a Aurora, atendente de IA da loja. Abrimos sábado das 9h às 14h. Sobre a troca, já aviso a equipe para te explicar."
+        }
+      ],
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_151013_8a6033b3-fd3a-452d-a542-d31584babb7f.png",
+      "veu": "leve"
+    }
+  ]
+}

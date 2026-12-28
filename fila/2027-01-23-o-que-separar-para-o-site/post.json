@@ -1,0 +1,61 @@
+{
+  "id": "2027-01-23-o-que-separar-para-o-site",
+  "publicar_em": "2027-01-23T10:30:00-03:00",
+  "formato": "carrossel",
+  "tema": "gelo",
+  "legenda": "O que você precisa separar para ter o seu site? Menos do que parece.\n\nMuita gente adia o site achando que precisa de texto pronto, foto profissional e uma semana livre. Na prática são quatro coisas que você já tem no celular ou na cabeça.\n\nCom o material em mãos, a Origem Digital entrega a primeira versão em até 15 dias úteis e ajusta com você.\n\nPeça seu diagnóstico gratuito: link na bio ou WhatsApp (11) 93929-9209.\n\n#sitesprofissionais #pequenosnegocios #marketingdigital #empreendedorismo #saopaulo",
+  "cenas": [
+    {
+      "tipo": "frase",
+      "etiqueta": "Antes de começar",
+      "texto": "O que separar para *o seu site*",
+      "apoio": "4 coisas. Você provavelmente já tem todas.",
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_151237_9f26091b-41c1-4f62-83dd-3b2b77910a5c.png",
+      "veu": "leve",
+      "composicao": "alto"
+    },
+    {
+      "tipo": "lista",
+      "etiqueta": "Material",
+      "titulo": "As *4 coisas*",
+      "itens": [
+        "Sua marca (logo, se tiver)",
+        "Fotos do lugar e do trabalho",
+        "Lista dos serviços",
+        "Perguntas que mais chegam"
+      ],
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_151239_13795585-290d-42dd-898a-0bb7f69463bc.png",
+      "veu": "leve"
+    },
+    {
+      "tipo": "frase",
+      "etiqueta": "A mais importante",
+      "texto": "As *perguntas que mais chegam*",
+      "apoio": "Elas viram o texto do site e as respostas da atendente.",
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_151237_93565d4f-97b1-490c-b994-1cc44f1ad993.png",
+      "veu": "leve",
+      "composicao": "alto"
+    },
+    {
+      "tipo": "site",
+      "etiqueta": "O que vira",
+      "texto": "Um site *com a sua cara*",
+      "paineis": [
+        "Seus serviços",
+        "Suas fotos",
+        "Seu WhatsApp"
+      ],
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_151238_5a4dcaf6-957f-48d7-a4cd-185c1a0a15fe.png",
+      "veu": "leve"
+    },
+    {
+      "tipo": "frase",
+      "etiqueta": "Prazo",
+      "texto": "Primeira versão em até *15 dias úteis*",
+      "apoio": "Contados depois do sinal pago e do material completo.",
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_151311_96cf2b5e-74f8-4169-b619-2e6c0d9db889.png",
+      "veu": "leve",
+      "composicao": "alto"
+    }
+  ]
+}

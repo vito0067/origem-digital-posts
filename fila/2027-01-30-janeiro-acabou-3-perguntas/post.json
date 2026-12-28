@@ -1,0 +1,57 @@
+{
+  "id": "2027-01-30-janeiro-acabou-3-perguntas",
+  "publicar_em": "2027-01-30T10:30:00-03:00",
+  "formato": "carrossel",
+  "tema": "gelo",
+  "legenda": "Janeiro acabou. 3 perguntas para fazer sobre o seu atendimento.\n\nSem planilha: abra o WhatsApp da empresa e olhe o mês. Quantas conversas ficaram sem resposta? Qual pergunta mais se repetiu? Em que horário chegaram as mensagens que ninguém viu?\n\nAs respostas mostram por onde começar. Se quiser olhar isso com alguém, o diagnóstico gratuito da Origem Digital é uma conversa pelo WhatsApp sobre esses pontos.\n\nPeça seu diagnóstico gratuito: link na bio ou WhatsApp (11) 93929-9209.\n\n#pequenosnegocios #atendimentoaocliente #whatsappbusiness #dicasdenegocio #saopaulo",
+  "cenas": [
+    {
+      "tipo": "frase",
+      "etiqueta": "Fechamento do mês",
+      "texto": "Janeiro acabou. *3 perguntas*",
+      "apoio": "Abra o WhatsApp da empresa e responda com calma.",
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_151344_71544c0d-1f6a-46ac-a6b5-cc17b7b41b55.png",
+      "veu": "leve",
+      "composicao": "alto"
+    },
+    {
+      "tipo": "frase",
+      "etiqueta": "Pergunta 1",
+      "texto": "Quantas conversas ficaram *sem resposta?*",
+      "apoio": "Role a lista e conte as que terminam no cliente.",
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_151420_0fe50bc2-b541-421f-be58-f0017dfa190c.png",
+      "veu": "leve",
+      "composicao": "alto"
+    },
+    {
+      "tipo": "frase",
+      "etiqueta": "Pergunta 2",
+      "texto": "Qual pergunta *mais se repetiu?*",
+      "apoio": "Ela merece uma resposta pronta, no site e no WhatsApp.",
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_151422_cbc499fd-e490-4f83-b831-9b2ec3bedcd1.png",
+      "veu": "leve",
+      "composicao": "alto"
+    },
+    {
+      "tipo": "frase",
+      "etiqueta": "Pergunta 3",
+      "texto": "Em que horário *ninguém viu?*",
+      "apoio": "Noite, almoço, fim de semana: anote o padrão.",
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_151422_38b1d377-529f-4610-9ad1-a6f039ab7a7c.png",
+      "veu": "leve",
+      "composicao": "alto"
+    },
+    {
+      "tipo": "lista",
+      "etiqueta": "Para salvar",
+      "titulo": "Olhe *o seu mês*",
+      "itens": [
+        "Conversas sem resposta",
+        "A pergunta mais repetida",
+        "O horário que fica sem ninguém"
+      ],
+      "fundo": "https://d8j0ntlcm91z4.cloudfront.net/user_3GgWMZRkhxVIevwtKUWgnJ7JLDW/hf_20261212_151422_ea607ba2-adbb-4a3c-8a21-00bf451b267c.png",
+      "veu": "leve"
+    }
+  ]
+}
